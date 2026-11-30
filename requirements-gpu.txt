@@ -1,7 +1,4 @@
-# Stage 4's language model (Qwen3-32B, 4-bit QLoRA): fine-tuning, scoring and per-card timing
-# (experiments/gate/gpu/*.sh, src/relic/llm_scorer.py). One GPU with 40 GB or more per process.
-# The paper's runs used torch 2.5.1 built for CUDA 12.1:
-#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+
 torch==2.5.1
 transformers>=4.51,<5
 peft

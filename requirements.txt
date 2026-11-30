@@ -1,4 +1,4 @@
-# Python 3.10. Versions are the ones the paper's results were produced with.
+# Python 3.10
 numpy==1.26.4
 pandas==2.0.3
 pyarrow==20.0.0
@@ -6,7 +6,5 @@ scipy==1.15.3
 scikit-learn==1.7.2
 xgboost==3.2.0
 matplotlib==3.10.1
-google-re2==1.1.20251105      # imported as re2: RE2, the regex engine behind SQL Server's REGEXP_LIKE
-pyodbc==5.3.0                 # needs Microsoft ODBC Driver 18 for SQL Server
-# only for loading the datasets from PostgreSQL (experiments/setup/migrate_postgres_to_sqlserver.py)
-psycopg2-binary==2.9.11
+google-re2==1.1.20251105      
+pyodbc==5.3.0  
