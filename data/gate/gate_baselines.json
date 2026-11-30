@@ -1,0 +1,965 @@
+{
+ "n": 10000,
+ "tau": 1.0,
+ "threshold": 0.5,
+ "seeds": [
+  42,
+  7,
+  123,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8
+ ],
+ "reference": {
+  "never": 59911.14,
+  "always": 17082.343999999997,
+  "oracle": 13578.801,
+  "regret_budget": 3503.542999999998,
+  "captured_by_always_pct": 92.43823412411794,
+  "n_regress": 769,
+  "n_clear_tau": 8690,
+  "gate_overhead_s": 33.05800000000001,
+  "mean_orig_s": 5.991114,
+  "mean_rw_s": 1.7082343999999998
+ },
+ "rules": {
+  "decline if LIKE terms > 4": {
+   "total": 19719.586,
+   "regret_pct": 45.22332273666873
+  },
+  "decline if LIKE terms > 16": {
+   "total": 17442.165,
+   "regret_pct": 28.451436912581617
+  },
+  "decline if LIKE terms > 64": {
+   "total": 16651.368000000002,
+   "regret_pct": 22.627675300639602
+  },
+  "decline if LIKE terms > 128": {
+   "total": 16679.297,
+   "regret_pct": 22.833356199858876
+  },
+  "decline if LIKE terms > 256": {
+   "total": 16679.297,
+   "regret_pct": 22.833356199858876
+  },
+  "rewrite iff est. cost(orig)/cost(rw) > 1": {
+   "total": 19644.978,
+   "regret_pct": 44.67387805447623
+  },
+  "decline if original plan is parallel": {
+   "total": 19276.490999999998,
+   "regret_pct": 41.96018484989948
+  }
+ },
+ "cost_ratio_spearman": 0.11386543643592041,
+ "gate": {
+  "held-out patterns": {
+   "protocol": "pattern",
+   "n": 2000,
+   "n_features": 69,
+   "oracle": 3112.575,
+   "always": 4807.939,
+   "never": 11990.523000000001,
+   "gate_mean": 3240.1254999999996,
+   "gate_seeds": [
+    3236.672,
+    3231.283,
+    3263.881,
+    3237.656,
+    3242.464,
+    3232.9759999999997,
+    3229.3179999999998,
+    3242.261,
+    3248.119,
+    3236.625
+   ],
+   "always_regret": 1695.3640000000005,
+   "gate_regret": 127.55049999999983,
+   "gap_recovered_pct": 92.47651241857207,
+   "gap_recovered_range": [
+    91.07530890121532,
+    93.11398614102932
+   ],
+   "regret_pct_always": 54.46821361734258,
+   "regret_pct_gate": 4.097909287326405,
+   "regret_pct_gate_with_overhead": 4.300057026738304,
+   "declined_pct": 11.539999999999996,
+   "gap_recovered_median": 92.65119466969925,
+   "mcc": 0.6983227928982789,
+   "auc": 0.9735760801193898,
+   "acc": 0.9432,
+   "f1": 0.968366853276161,
+   "majority_acc": 0.911,
+   "pr_auc_minority": 0.8283586056614279,
+   "minority_rate": 0.08899999999999997,
+   "slower_n": 178,
+   "pays_n": 1694,
+   "slower_p": 0.6395703216416605,
+   "slower_r": 0.8292134831460674,
+   "slower_f1": 0.7221155304306133,
+   "slower_p_range": [
+    0.625531914893617,
+    0.6473214285714286
+   ],
+   "slower_r_range": [
+    0.8146067415730337,
+    0.8426966292134831
+   ],
+   "slower_left": 30.4,
+   "declined_paying_n": 56.7,
+   "saved_on_declined_slower_s": 1639.8638000000003,
+   "forfeited_on_declined_other_s": 72.05030000000002
+  },
+  "lodo": {
+   "protocol": "lodo",
+   "n": 10000,
+   "n_features": 69,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 14805.1733,
+   "gate_seeds": [
+    14735.597,
+    14779.332,
+    14773.218,
+    14855.582999999999,
+    14815.864000000001,
+    14794.981,
+    14875.822,
+    14784.956000000002,
+    14805.7,
+    14830.68
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 1226.372300000001,
+   "gap_recovered_pct": 64.99622524969719,
+   "gap_recovered_range": [
+    62.979732231058634,
+    66.9821092534043
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 9.031521266126523,
+   "regret_pct_gate_with_overhead": 9.274974277920428,
+   "declined_pct": 7.464999999999988,
+   "gap_recovered_median": 65.13416561463634,
+   "mcc": 0.5804566215593523,
+   "auc": 0.9470133922854789,
+   "acc": 0.9412100000000001,
+   "f1": 0.9681942425626622,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.6527817485258347,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.6216062693001622,
+   "slower_r": 0.6031209362808844,
+   "slower_f1": 0.6121045536117521,
+   "slower_p_range": [
+    0.6028833551769331,
+    0.6503496503496503
+   ],
+   "slower_r_range": [
+    0.5903771131339401,
+    0.6202860858257477
+   ],
+   "slower_left": 305.2,
+   "declined_paying_n": 181.0,
+   "saved_on_declined_slower_s": 2774.7961999999998,
+   "forfeited_on_declined_other_s": 497.6255,
+   "per_db": {
+    "bird": {
+     "always": 194.549,
+     "gate": 259.9107,
+     "oracle": 193.936
+    },
+    "dblp": {
+     "always": 1257.2089999999998,
+     "gate": 1099.7013,
+     "oracle": 731.345
+    },
+    "dsb": {
+     "always": 130.977,
+     "gate": 115.51419999999999,
+     "oracle": 100.245
+    },
+    "enron": {
+     "always": 190.74699999999999,
+     "gate": 178.1442,
+     "oracle": 170.95
+    },
+    "imdb": {
+     "always": 2367.045,
+     "gate": 2199.1921,
+     "oracle": 2132.985
+    },
+    "prosite": {
+     "always": 396.073,
+     "gate": 449.17639999999994,
+     "oracle": 385.049
+    },
+    "tpcds": {
+     "always": 131.701,
+     "gate": 116.57979999999998,
+     "oracle": 102.666
+    },
+    "tpch": {
+     "always": 5780.1900000000005,
+     "gate": 5373.6452,
+     "oracle": 5066.98
+    },
+    "us_acc": {
+     "always": 5770.892999999999,
+     "gate": 4177.3706,
+     "oracle": 3956.6569999999997
+    },
+    "webpages": {
+     "always": 862.96,
+     "gate": 835.9387999999999,
+     "oracle": 737.988
+    }
+   }
+  },
+  "lodo plan only": {
+   "protocol": "lodo",
+   "n": 10000,
+   "n_features": 42,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 15341.563699999999,
+   "gate_seeds": [
+    15257.602,
+    15295.744,
+    15443.323,
+    15309.321,
+    15398.897,
+    15382.861,
+    15312.781000000003,
+    15209.219,
+    15425.029999999999,
+    15380.859
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 1762.7626999999993,
+   "gap_recovered_pct": 49.686283285234396,
+   "gap_recovered_range": [
+    46.781814865694464,
+    53.46373656609893
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 12.981725706120882,
+   "regret_pct_gate_with_overhead": 13.225178717914787,
+   "declined_pct": 13.186999999999994,
+   "gap_recovered_median": 49.53625515656571,
+   "mcc": 0.44617022425986297,
+   "auc": 0.917970627890783,
+   "acc": 0.89191,
+   "f1": 0.9396475185646975,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.4736252811782138,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.3822571953718337,
+   "slower_r": 0.6546163849154747,
+   "slower_f1": 0.4824185230452504,
+   "slower_p_range": [
+    0.3732549595885378,
+    0.4066390041493776
+   ],
+   "slower_r_range": [
+    0.6293888166449935,
+    0.6644993498049415
+   ],
+   "slower_left": 265.6,
+   "declined_paying_n": 631.6,
+   "saved_on_declined_slower_s": 2821.8417,
+   "forfeited_on_declined_other_s": 1081.0614,
+   "per_db": {
+    "bird": {
+     "always": 194.549,
+     "gate": 218.15749999999997,
+     "oracle": 193.936
+    },
+    "dblp": {
+     "always": 1257.2089999999998,
+     "gate": 1066.5606000000002,
+     "oracle": 731.345
+    },
+    "dsb": {
+     "always": 130.977,
+     "gate": 142.74829999999997,
+     "oracle": 100.245
+    },
+    "enron": {
+     "always": 190.74699999999999,
+     "gate": 266.6925,
+     "oracle": 170.95
+    },
+    "imdb": {
+     "always": 2367.045,
+     "gate": 2751.752,
+     "oracle": 2132.985
+    },
+    "prosite": {
+     "always": 396.073,
+     "gate": 402.42369999999994,
+     "oracle": 385.049
+    },
+    "tpcds": {
+     "always": 131.701,
+     "gate": 130.20200000000003,
+     "oracle": 102.666
+    },
+    "tpch": {
+     "always": 5780.1900000000005,
+     "gate": 5320.0515,
+     "oracle": 5066.98
+    },
+    "us_acc": {
+     "always": 5770.892999999999,
+     "gate": 4173.589999999999,
+     "oracle": 3956.6569999999997
+    },
+    "webpages": {
+     "always": 862.96,
+     "gate": 869.3856,
+     "oracle": 737.988
+    }
+   }
+  },
+  "lodo no plan": {
+   "protocol": "lodo",
+   "n": 10000,
+   "n_features": 27,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 15919.8856,
+   "gate_seeds": [
+    15899.836,
+    15857.622,
+    15775.623,
+    15652.169,
+    15991.425,
+    16807.403,
+    15761.312,
+    15880.377000000002,
+    15746.301,
+    15826.788
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 2341.0846,
+   "gap_recovered_pct": 33.17950999887823,
+   "gap_recovered_range": [
+    7.84751321733454,
+    40.82082052368126
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 17.240731342921958,
+   "regret_pct_gate_with_overhead": 17.48418435471586,
+   "declined_pct": 5.539000000000005,
+   "gap_recovered_median": 35.396711271989474,
+   "mcc": 0.3687391383697997,
+   "auc": 0.8757134430980361,
+   "acc": 0.92117,
+   "f1": 0.9577928161766934,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.4377732021499786,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.4827619053135682,
+   "slower_r": 0.34759427828348505,
+   "slower_f1": 0.40405835345413676,
+   "slower_p_range": [
+    0.46563573883161513,
+    0.49619771863117873
+   ],
+   "slower_r_range": [
+    0.3250975292587776,
+    0.3589076723016905
+   ],
+   "slower_left": 501.7,
+   "declined_paying_n": 171.6,
+   "saved_on_declined_slower_s": 2430.4890000000005,
+   "forfeited_on_declined_other_s": 1268.0306,
+   "per_db": {
+    "bird": {
+     "always": 194.549,
+     "gate": 269.1168,
+     "oracle": 193.936
+    },
+    "dblp": {
+     "always": 1257.2089999999998,
+     "gate": 1090.6740000000002,
+     "oracle": 731.345
+    },
+    "dsb": {
+     "always": 130.977,
+     "gate": 123.60530000000001,
+     "oracle": 100.245
+    },
+    "enron": {
+     "always": 190.74699999999999,
+     "gate": 179.694,
+     "oracle": 170.95
+    },
+    "imdb": {
+     "always": 2367.045,
+     "gate": 2674.3966,
+     "oracle": 2132.985
+    },
+    "prosite": {
+     "always": 396.073,
+     "gate": 753.1138000000001,
+     "oracle": 385.049
+    },
+    "tpcds": {
+     "always": 131.701,
+     "gate": 121.5931,
+     "oracle": 102.666
+    },
+    "tpch": {
+     "always": 5780.1900000000005,
+     "gate": 5399.763500000001,
+     "oracle": 5066.98
+    },
+    "us_acc": {
+     "always": 5770.892999999999,
+     "gate": 4447.3927,
+     "oracle": 3956.6569999999997
+    },
+    "webpages": {
+     "always": 862.96,
+     "gate": 860.5358,
+     "oracle": 737.988
+    }
+   }
+  },
+  "lodo no sampled selectivity": {
+   "protocol": "lodo",
+   "n": 10000,
+   "n_features": 68,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 15041.3507,
+   "gate_seeds": [
+    15082.258000000002,
+    14939.356,
+    15007.744999999999,
+    15052.192,
+    15092.641,
+    14989.982,
+    15072.692,
+    15028.016000000003,
+    15103.714000000002,
+    15044.911
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 1462.5497000000014,
+   "gap_recovered_pct": 58.2551234564553,
+   "gap_recovered_range": [
+    56.47511676037648,
+    61.166310788821455
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 10.770830944499455,
+   "regret_pct_gate_with_overhead": 11.01428395629336,
+   "declined_pct": 7.450000000000012,
+   "gap_recovered_median": 58.04959436775856,
+   "mcc": 0.5827776064875282,
+   "auc": 0.9400921430150202,
+   "acc": 0.9416,
+   "f1": 0.9684084400371953,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.6473168048372889,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.6243102010317915,
+   "slower_r": 0.6046814044213265,
+   "slower_f1": 0.6141727203901127,
+   "slower_p_range": [
+    0.6114732724902217,
+    0.6408759124087591
+   ],
+   "slower_r_range": [
+    0.5708712613784135,
+    0.6319895968790638
+   ],
+   "slower_left": 304.0,
+   "declined_paying_n": 187.8,
+   "saved_on_declined_slower_s": 2749.2285999999995,
+   "forfeited_on_declined_other_s": 708.2353,
+   "per_db": {
+    "bird": {
+     "always": 194.549,
+     "gate": 267.0903,
+     "oracle": 193.936
+    },
+    "dblp": {
+     "always": 1257.2089999999998,
+     "gate": 1128.7023000000002,
+     "oracle": 731.345
+    },
+    "dsb": {
+     "always": 130.977,
+     "gate": 115.3365,
+     "oracle": 100.245
+    },
+    "enron": {
+     "always": 190.74699999999999,
+     "gate": 179.303,
+     "oracle": 170.95
+    },
+    "imdb": {
+     "always": 2367.045,
+     "gate": 2446.7786,
+     "oracle": 2132.985
+    },
+    "prosite": {
+     "always": 396.073,
+     "gate": 445.9768,
+     "oracle": 385.049
+    },
+    "tpcds": {
+     "always": 131.701,
+     "gate": 115.5121,
+     "oracle": 102.666
+    },
+    "tpch": {
+     "always": 5780.1900000000005,
+     "gate": 5343.491799999999,
+     "oracle": 5066.98
+    },
+    "us_acc": {
+     "always": 5770.892999999999,
+     "gate": 4177.056,
+     "oracle": 3956.6569999999997
+    },
+    "webpages": {
+     "always": 862.96,
+     "gate": 822.1033,
+     "oracle": 737.988
+    }
+   }
+  },
+  "lodo logistic regression": {
+   "protocol": "lodo",
+   "n": 10000,
+   "n_features": 69,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 29313.955000000005,
+   "gate_seeds": [
+    29313.955,
+    29313.955,
+    29313.955,
+    29313.955,
+    29313.955,
+    29313.955,
+    29313.955,
+    29313.955,
+    29313.955,
+    29313.955
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 15735.154000000006,
+   "gap_recovered_pct": -349.12118960720665,
+   "gap_recovered_range": [
+    -349.1211896072066,
+    -349.1211896072066
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 115.88029016700375,
+   "regret_pct_gate_with_overhead": 116.12374317879765,
+   "declined_pct": 36.71,
+   "gap_recovered_median": -349.1211896072066,
+   "mcc": 0.16951625258185704,
+   "auc": 0.6067416585066516,
+   "acc": 0.6559999999999999,
+   "f1": 0.7789203084832905,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.09564005929483689,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.13620266957232366,
+   "slower_r": 0.6501950585175552,
+   "slower_f1": 0.22522522522522523,
+   "slower_p_range": [
+    0.13620266957232363,
+    0.13620266957232363
+   ],
+   "slower_r_range": [
+    0.6501950585175552,
+    0.6501950585175552
+   ],
+   "slower_left": 269.0,
+   "declined_paying_n": 2939.0,
+   "saved_on_declined_slower_s": 2421.2770000000005,
+   "forfeited_on_declined_other_s": 14652.888,
+   "per_db": {
+    "bird": {
+     "always": 194.549,
+     "gate": 210.35500000000002,
+     "oracle": 193.936
+    },
+    "dblp": {
+     "always": 1257.2089999999998,
+     "gate": 1225.313,
+     "oracle": 731.345
+    },
+    "dsb": {
+     "always": 130.977,
+     "gate": 159.99499999999998,
+     "oracle": 100.245
+    },
+    "enron": {
+     "always": 190.74699999999999,
+     "gate": 587.3240000000002,
+     "oracle": 170.95
+    },
+    "imdb": {
+     "always": 2367.045,
+     "gate": 10414.630999999998,
+     "oracle": 2132.985
+    },
+    "prosite": {
+     "always": 396.073,
+     "gate": 1511.0679999999998,
+     "oracle": 385.049
+    },
+    "tpcds": {
+     "always": 131.701,
+     "gate": 161.88000000000002,
+     "oracle": 102.666
+    },
+    "tpch": {
+     "always": 5780.1900000000005,
+     "gate": 5464.2829999999985,
+     "oracle": 5066.98
+    },
+    "us_acc": {
+     "always": 5770.892999999999,
+     "gate": 4343.099,
+     "oracle": 3956.6569999999997
+    },
+    "webpages": {
+     "always": 862.96,
+     "gate": 5236.007,
+     "oracle": 737.988
+    }
+   }
+  },
+  "lodo unweighted": {
+   "protocol": "lodo",
+   "n": 10000,
+   "n_features": 69,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 14814.421100000001,
+   "gate_seeds": [
+    14812.01,
+    14789.272,
+    14815.062,
+    14820.064,
+    14816.195000000002,
+    14815.664,
+    14802.499000000002,
+    14816.67,
+    14842.727,
+    14814.047999999999
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 1235.620100000002,
+   "gap_recovered_pct": 64.73226959109671,
+   "gap_recovered_range": [
+    63.9243474391494,
+    65.45008866738607
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 9.09962595372008,
+   "regret_pct_gate_with_overhead": 9.343078965513987,
+   "declined_pct": 3.8579999999999948,
+   "gap_recovered_median": 64.70538537703115,
+   "mcc": 0.49507787675454723,
+   "auc": 0.9458611221108721,
+   "acc": 0.94126,
+   "f1": 0.9688305069787206,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.6252507865743704,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.7363553938156673,
+   "slower_r": 0.36892067620286084,
+   "slower_f1": 0.4908867528495448,
+   "slower_p_range": [
+    0.7008928571428571,
+    0.7532467532467533
+   ],
+   "slower_r_range": [
+    0.31859557867360205,
+    0.4083224967490247
+   ],
+   "slower_left": 485.3,
+   "declined_paying_n": 53.0,
+   "saved_on_declined_slower_s": 2614.0550000000003,
+   "forfeited_on_declined_other_s": 346.1321,
+   "per_db": {
+    "bird": {
+     "always": 194.549,
+     "gate": 225.1956,
+     "oracle": 193.936
+    },
+    "dblp": {
+     "always": 1257.2089999999998,
+     "gate": 1133.5594999999998,
+     "oracle": 731.345
+    },
+    "dsb": {
+     "always": 130.977,
+     "gate": 114.4127,
+     "oracle": 100.245
+    },
+    "enron": {
+     "always": 190.74699999999999,
+     "gate": 180.664,
+     "oracle": 170.95
+    },
+    "imdb": {
+     "always": 2367.045,
+     "gate": 2173.6724999999997,
+     "oracle": 2132.985
+    },
+    "prosite": {
+     "always": 396.073,
+     "gate": 455.5087,
+     "oracle": 385.049
+    },
+    "tpcds": {
+     "always": 131.701,
+     "gate": 117.809,
+     "oracle": 102.666
+    },
+    "tpch": {
+     "always": 5780.1900000000005,
+     "gate": 5329.5183,
+     "oracle": 5066.98
+    },
+    "us_acc": {
+     "always": 5770.892999999999,
+     "gate": 4221.1208,
+     "oracle": 3956.6569999999997
+    },
+    "webpages": {
+     "always": 862.96,
+     "gate": 862.96,
+     "oracle": 737.988
+    }
+   }
+  },
+  "lodo label tau 1.5": {
+   "protocol": "lodo",
+   "n": 10000,
+   "n_features": 69,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 16231.4848,
+   "gate_seeds": [
+    15954.715,
+    16880.993000000002,
+    15856.297999999999,
+    16003.891000000001,
+    15923.265000000001,
+    15946.828,
+    15974.780000000002,
+    16908.367,
+    16894.014,
+    15971.697
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 2652.6838000000007,
+   "gap_recovered_pct": 24.28567881142026,
+   "gap_recovered_range": [
+    4.9657446761749195,
+    34.99446132101131
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 19.535478868863315,
+   "regret_pct_gate_with_overhead": 19.778931880657222,
+   "declined_pct": 11.502,
+   "gap_recovered_median": 31.656682963502853,
+   "mcc": 0.578514206545844,
+   "auc": 0.9494665738037954,
+   "acc": 0.9241199999999999,
+   "f1": 0.9580324832935283,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.570812880803158,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.5044738841327894,
+   "slower_r": 0.7544863459037712,
+   "slower_f1": 0.604629716217995,
+   "slower_p_range": [
+    0.4926913155631986,
+    0.5118317265556529
+   ],
+   "slower_r_range": [
+    0.7321196358907672,
+    0.7698309492847855
+   ],
+   "slower_left": 188.8,
+   "declined_paying_n": 301.0,
+   "saved_on_declined_slower_s": 3066.6482000000005,
+   "forfeited_on_declined_other_s": 2215.789,
+   "per_db": {
+    "bird": {
+     "always": 194.549,
+     "gate": 304.5856,
+     "oracle": 193.936
+    },
+    "dblp": {
+     "always": 1257.2089999999998,
+     "gate": 1045.3587,
+     "oracle": 731.345
+    },
+    "dsb": {
+     "always": 130.977,
+     "gate": 119.06809999999999,
+     "oracle": 100.245
+    },
+    "enron": {
+     "always": 190.74699999999999,
+     "gate": 245.29730000000004,
+     "oracle": 170.95
+    },
+    "imdb": {
+     "always": 2367.045,
+     "gate": 2717.3358,
+     "oracle": 2132.985
+    },
+    "prosite": {
+     "always": 396.073,
+     "gate": 430.9017,
+     "oracle": 385.049
+    },
+    "tpcds": {
+     "always": 131.701,
+     "gate": 119.45330000000001,
+     "oracle": 102.666
+    },
+    "tpch": {
+     "always": 5780.1900000000005,
+     "gate": 5857.4308,
+     "oracle": 5066.98
+    },
+    "us_acc": {
+     "always": 5770.892999999999,
+     "gate": 4552.316499999999,
+     "oracle": 3956.6569999999997
+    },
+    "webpages": {
+     "always": 862.96,
+     "gate": 839.7370000000001,
+     "oracle": 737.988
+    }
+   }
+  },
+  "family hold-out": {
+   "protocol": "family",
+   "n": 10000,
+   "n_features": 69,
+   "oracle": 13578.801,
+   "always": 17082.343999999997,
+   "never": 59911.14,
+   "gate_mean": 15808.797199999997,
+   "gate_seeds": [
+    15462.333,
+    15637.239,
+    15261.884999999998,
+    15433.299,
+    16567.72,
+    15044.829,
+    15437.028,
+    16751.589,
+    16813.606,
+    15678.444
+   ],
+   "always_regret": 3503.542999999998,
+   "gate_regret": 2229.9961999999978,
+   "gap_recovered_pct": 36.35025458514426,
+   "gap_recovered_range": [
+    7.670463870430525,
+    58.15584395567569
+   ],
+   "regret_pct_always": 25.801563775770763,
+   "regret_pct_gate": 16.42262965632973,
+   "regret_pct_gate_with_overhead": 16.666082668123636,
+   "declined_pct": 9.30899999999999,
+   "gap_recovered_median": 43.74309092253179,
+   "mcc": 0.5690405378788626,
+   "auc": 0.9489877214491399,
+   "acc": 0.9324300000000001,
+   "f1": 0.9630766078906496,
+   "majority_acc": 0.9231,
+   "pr_auc_minority": 0.5740964224784049,
+   "minority_rate": 0.07689999999999997,
+   "slower_n": 769,
+   "pays_n": 8690,
+   "slower_p": 0.5501341381021068,
+   "slower_r": 0.6659297789336801,
+   "slower_f1": 0.60250464289589,
+   "slower_p_range": [
+    0.5380549682875264,
+    0.5574650912996778
+   ],
+   "slower_r_range": [
+    0.6514954486345904,
+    0.6775032509752926
+   ],
+   "slower_left": 256.9,
+   "declined_paying_n": 332.0,
+   "saved_on_declined_slower_s": 3089.3295000000003,
+   "forfeited_on_declined_other_s": 1815.7826999999997
+  }
+ },
+ "stale": {
+  "n_shared_features": 63,
+  "gate_mean": 17001.0735,
+  "regret_pct": 25.20305364221774,
+  "gap_recovered_pct": 2.3196661208382134,
+  "auc": 0.7741570038989164,
+  "mcc": 0.1174294833799874,
+  "declined_pct": 0.34,
+  "slower_n": 769,
+  "pays_n": 8690,
+  "slower_p": 0.6155064931945676,
+  "slower_r": 0.0270481144343303,
+  "slower_f1": 0.05178522206351129,
+  "slower_p_range": [
+   0.5384615384615384,
+   0.696969696969697
+  ],
+  "slower_r_range": [
+   0.022106631989596878,
+   0.031209362808842653
+  ],
+  "slower_left": 748.2,
+  "declined_paying_n": 6.4,
+  "saved_on_declined_slower_s": 82.6767,
+  "forfeited_on_declined_other_s": 1.4061999999999983
+ }
+}

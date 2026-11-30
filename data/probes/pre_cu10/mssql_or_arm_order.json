@@ -1,0 +1,50 @@
+{
+ "est": {
+  "%the%": 8100000.0,
+  "%furious%": 3350000.0,
+  "%zzzzq%": 1250.0
+ },
+ "cases": {
+  "common first": {
+   "written": [
+    "%the%",
+    "%furious%",
+    "%zzzzq%"
+   ],
+   "plan": [
+    "%the%",
+    "%furious%",
+    "%zzzzq%"
+   ],
+   "kept": true
+  },
+  "rare first": {
+   "written": [
+    "%zzzzq%",
+    "%furious%",
+    "%the%"
+   ],
+   "plan": [
+    "%zzzzq%",
+    "%furious%",
+    "%the%"
+   ],
+   "kept": true
+  },
+  "middle first": {
+   "written": [
+    "%furious%",
+    "%zzzzq%",
+    "%the%"
+   ],
+   "plan": [
+    "%furious%",
+    "%zzzzq%",
+    "%the%"
+   ],
+   "kept": true
+  }
+ },
+ "kept": 3,
+ "n": 3
+}

@@ -1,0 +1,186 @@
+{
+ "rows": 15000000,
+ "newline_rows": 0,
+ "patterns": [
+  {
+   "regex": ".",
+   "like": "_%",
+   "true_pct": 100.0,
+   "like_est_pct": 100.0,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0,
+   "regex_qerror": 11.11111111111111
+  },
+  {
+   "regex": "e",
+   "like": "%e%",
+   "true_pct": 98.90415333333333,
+   "like_est_pct": 99.16666666666667,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0026542195093526,
+   "regex_qerror": 10.98935037037037
+  },
+  {
+   "regex": "^[a-s]",
+   "like": "[a-s]%",
+   "true_pct": 69.49637333333334,
+   "like_est_pct": 69.5,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0000521849773263,
+   "regex_qerror": 7.721819259259259
+  },
+  {
+   "regex": "s ",
+   "like": "%s %",
+   "true_pct": 80.74918666666666,
+   "like_est_pct": 81.0,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0031060787567891,
+   "regex_qerror": 8.972131851851852
+  },
+  {
+   "regex": "^[a-l]",
+   "like": "[a-l]%",
+   "true_pct": 44.86202,
+   "like_est_pct": 44.833333333333336,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0006398513011152,
+   "regex_qerror": 4.984668888888889
+  },
+  {
+   "regex": "ly",
+   "like": "%ly%",
+   "true_pct": 82.62452,
+   "like_est_pct": 82.5,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0015093333333334,
+   "regex_qerror": 9.180502222222222
+  },
+  {
+   "regex": "^[a-f]",
+   "like": "[a-f]%",
+   "true_pct": 25.8952,
+   "like_est_pct": 25.833333333333332,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0023948387096773,
+   "regex_qerror": 2.8772444444444445
+  },
+  {
+   "regex": "the",
+   "like": "%the%",
+   "true_pct": 56.45900666666667,
+   "like_est_pct": 54.0,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0455371604938273,
+   "regex_qerror": 6.273222962962963
+  },
+  {
+   "regex": "^[a-c]",
+   "like": "[a-c]%",
+   "true_pct": 11.19694,
+   "like_est_pct": 11.166666666666666,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0027110447761194,
+   "regex_qerror": 1.2441044444444445
+  },
+  {
+   "regex": "slyly",
+   "like": "%slyly%",
+   "true_pct": 21.51492,
+   "like_est_pct": 21.666666666666668,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0070530899797288,
+   "regex_qerror": 2.390546666666667
+  },
+  {
+   "regex": "quickly",
+   "like": "%quickly%",
+   "true_pct": 12.882813333333333,
+   "like_est_pct": 12.0,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.073567777777778,
+   "regex_qerror": 1.4314237037037036
+  },
+  {
+   "regex": "furious",
+   "like": "%furious%",
+   "true_pct": 21.324086666666666,
+   "like_est_pct": 22.333333333333332,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0473289516424775,
+   "regex_qerror": 2.3693429629629628
+  },
+  {
+   "regex": "^b",
+   "like": "b%",
+   "true_pct": 1.2726266666666666,
+   "like_est_pct": 1.3333333333333333,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0477018659570232,
+   "regex_qerror": 7.071987595209907
+  },
+  {
+   "regex": "pending",
+   "like": "%pending%",
+   "true_pct": 9.26938,
+   "like_est_pct": 10.333333333333334,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.1147814992300815,
+   "regex_qerror": 1.0299311111111111
+  },
+  {
+   "regex": "ironic",
+   "like": "%ironic%",
+   "true_pct": 18.70232,
+   "like_est_pct": 17.75,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0536518309859155,
+   "regex_qerror": 2.0780355555555556
+  },
+  {
+   "regex": "x",
+   "like": "%x%",
+   "true_pct": 24.41494,
+   "like_est_pct": 21.083333333333332,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.1580208695652174,
+   "regex_qerror": 2.712771111111111
+  },
+  {
+   "regex": "q",
+   "like": "%q%",
+   "true_pct": 30.459686666666666,
+   "like_est_pct": 29.166666666666668,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.0443321142857143,
+   "regex_qerror": 3.3844096296296295
+  },
+  {
+   "regex": "deposits.*requests",
+   "like": "%deposits%requests%",
+   "true_pct": 0.7430533333333333,
+   "like_est_pct": 0.8333333333333334,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.121498681117551,
+   "regex_qerror": 12.11218575606955
+  },
+  {
+   "regex": "^quickly",
+   "like": "quickly%",
+   "true_pct": 0.3148666666666667,
+   "like_est_pct": 0.25,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1.2594666666666667,
+   "regex_qerror": 28.58352741901334
+  },
+  {
+   "regex": "zzzzzzzznotfound",
+   "like": "%zzzzzzzznotfound%",
+   "true_pct": 0.0,
+   "like_est_pct": 0.008333333333333333,
+   "regex_est_pct": 9.0,
+   "like_qerror": 1250.0,
+   "regex_qerror": 1350000.0
+  }
+ ]
+}

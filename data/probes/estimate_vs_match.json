@@ -1,0 +1,231 @@
+{
+ "orders": {
+  "rows": 15000000,
+  "patterns": [
+   {
+    "pattern": ".",
+    "matches": 15000000,
+    "true_pct": 100.0,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "e",
+    "matches": 14835623,
+    "true_pct": 98.90415333333333,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "^[a-s]",
+    "matches": 10424456,
+    "true_pct": 69.49637333333334,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "s ",
+    "matches": 12112378,
+    "true_pct": 80.74918666666666,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "^[a-l]",
+    "matches": 6729303,
+    "true_pct": 44.86202,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "ly",
+    "matches": 12393678,
+    "true_pct": 82.62452,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "^[a-f]",
+    "matches": 3884280,
+    "true_pct": 25.8952,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "the",
+    "matches": 8468851,
+    "true_pct": 56.45900666666667,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "^[a-c]",
+    "matches": 1679541,
+    "true_pct": 11.19694,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "slyly",
+    "matches": 3227238,
+    "true_pct": 21.51492,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "quickly",
+    "matches": 1932422,
+    "true_pct": 12.882813333333333,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "furious",
+    "matches": 3198613,
+    "true_pct": 21.324086666666666,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "^b",
+    "matches": 190894,
+    "true_pct": 1.2726266666666666,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "pending",
+    "matches": 1390407,
+    "true_pct": 9.26938,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "ironic",
+    "matches": 2805348,
+    "true_pct": 18.70232,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "x",
+    "matches": 3662241,
+    "true_pct": 24.41494,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "q",
+    "matches": 4568953,
+    "true_pct": 30.459686666666666,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "deposits.*requests",
+    "matches": 111458,
+    "true_pct": 0.7430533333333333,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "^quickly",
+    "matches": 47230,
+    "true_pct": 0.3148666666666667,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   },
+   {
+    "pattern": "zzzzzzzznotfound",
+    "matches": 0,
+    "true_pct": 0.0,
+    "est_rows": 1350000.0,
+    "est_pct": 9.0
+   }
+  ]
+ },
+ "workload": {
+  "n": 10000,
+  "failed": [],
+  "bins": [
+   {
+    "bin": "0 (no match)",
+    "n": 5426,
+    "est_pct_values": [
+     [
+      9.0,
+      5426
+     ]
+    ],
+    "true_pct_min": 0.0,
+    "true_pct_max": 0.0
+   },
+   {
+    "bin": "(0, 1%]",
+    "n": 2519,
+    "est_pct_values": [
+     [
+      9.0,
+      2519
+     ]
+    ],
+    "true_pct_min": 3.3341084023999446e-06,
+    "true_pct_max": 1.0
+   },
+   {
+    "bin": "(1, 10%]",
+    "n": 953,
+    "est_pct_values": [
+     [
+      9.0,
+      953
+     ]
+    ],
+    "true_pct_min": 1.000712117236985,
+    "true_pct_max": 9.97713728870732
+   },
+   {
+    "bin": "(10, 50%]",
+    "n": 663,
+    "est_pct_values": [
+     [
+      9.0,
+      663
+     ]
+    ],
+    "true_pct_min": 10.059592968779281,
+    "true_pct_max": 49.58022562872456
+   },
+   {
+    "bin": "(50, 90%]",
+    "n": 256,
+    "est_pct_values": [
+     [
+      9.0,
+      256
+     ]
+    ],
+    "true_pct_min": 50.294,
+    "true_pct_max": 89.86544732206438
+   },
+   {
+    "bin": "(90, 100%]",
+    "n": 183,
+    "est_pct_values": [
+     [
+      9.0,
+      183
+     ]
+    ],
+    "true_pct_min": 90.16716015141861,
+    "true_pct_max": 100.0
+   }
+  ],
+  "all_est_pct": [
+   [
+    9.0,
+    10000
+   ]
+  ]
+ }
+}

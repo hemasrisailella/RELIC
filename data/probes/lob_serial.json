@@ -1,0 +1,22 @@
+{
+ "dblp:dblp_large:title": {
+  "lob_columns": [
+   "authors"
+  ],
+  "parallel": {
+   "target only": true,
+   "+ authors (MAX)": false,
+   "SELECT *": false
+  }
+ },
+ "enron:emails:subject": {
+  "lob_columns": [
+   "body"
+  ],
+  "parallel": {
+   "target only": false,
+   "+ body (MAX)": false,
+   "SELECT *": false
+  }
+ }
+}

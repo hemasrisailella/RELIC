@@ -1,0 +1,3870 @@
+{
+ "summary": {
+  "inverted": 385,
+  "estimated": 385,
+  "errors": 0,
+  "prefilter_more_selective": 346,
+  "most_extreme": {
+   "ds": "tpch",
+   "qid": "tpch_0345",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE ':;%') OR (l_comment LIKE '#;;%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  }
+ },
+ "rows": [
+  {
+   "ds": "dsb",
+   "qid": "dsb_0345",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE ':;%') OR (i_item_desc LIKE '#;;%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0353",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'Ei%L\u00f6%L\u00f6%g') OR (i_item_desc LIKE 'Ei%L\u00f6%nL\u00f6%g') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%L\u00f6%g') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%nL\u00f6%g') OR (i_item_desc LIKE 'Ei%L\u00f6%L\u00f6%g%') OR (i_item_desc LIKE 'Ei%L\u00f6%nL\u00f6%g%') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%L\u00f6%g%') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%nL\u00f6%g%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0359",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%reconsider%seldom%') OR (i_item_desc LIKE '%flash%shape%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0361",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%#\\[%other%(%)%' ESCAPE '\\') OR (i_item_desc LIKE '%#\\[%to%(%)%' ESCAPE '\\') OR (i_item_desc LIKE '%#\\[%new%(%)%' ESCAPE '\\') OR (i_item_desc LIKE '%#\\[%must%(%)%' ESCAPE '\\'))",
+   "est_prefilter": 16528.6,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0375",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%course://rather/%') OR (i_item_desc LIKE '%course://so/%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0381",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%') OR (i_item_desc LIKE '<%') OR (i_item_desc LIKE '%>') OR (i_item_desc LIKE '<%>'))",
+   "est_prefilter": 101808.0,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0385",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%/new/%') OR (i_item_desc LIKE '%/would/%') OR (i_item_desc LIKE '%/might/%') OR (i_item_desc LIKE '%/ui-not/%') OR (i_item_desc LIKE '%/shall/%') OR (i_item_desc LIKE '%pg-%[acdinorstu]%') OR (i_item_desc LIKE '%s-%/%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0393",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '\"%\"') OR (i_item_desc LIKE '''%'''))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0395",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'necessar.%.at%720p%wom%') OR (i_item_desc LIKE 'necessar.%.at%720p%sl%') OR (i_item_desc LIKE 'necessar.%.at%720p%720suppliers%') OR (i_item_desc LIKE 'necessar.%.at%720p%subscribe%') OR (i_item_desc LIKE 'necessar.%.at%1080p%wom%') OR (i_item_desc LIKE 'necessar.%.at%1080p%sl%')",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0406",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'describe://_%') OR (i_item_desc LIKE 'describes://_%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0407",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'rid/dwell') OR (i_item_desc LIKE 'rid/_%+dwell'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0409",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'would.%.at.%720p%not.[hH]264-may%') OR (i_item_desc LIKE 'would.%.at.%720p%not.[hH]264-could%') OR (i_item_desc LIKE 'would.%.at.%820p%not.[hH]264-may%') OR (i_item_desc LIKE 'would.%.at.%820p%not.[hH]264-could%') OR (i_item_desc LIKE 'would.%.vs.%720p%not.[hH]264-may%') OR (i_it",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0414",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '[aA]operator') OR (i_item_desc LIKE '[aA]operator.<_%>') OR (i_item_desc LIKE '_%\\[]' ESCAPE '\\'))",
+   "est_prefilter": 9181.89,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0423",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%<\\%_%\\%>%' ESCAPE '\\') OR (i_item_desc LIKE '%<\\%=_%\\%>%' ESCAPE '\\'))",
+   "est_prefilter": 13452.5,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0440",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%^%') OR (i_item_desc LIKE '%\\\\_%[a-zA-Z]\\\\%' ESCAPE '\\') OR (i_item_desc LIKE '%\\\\!_%[a-zA-Z]\\\\%' ESCAPE '\\'))",
+   "est_prefilter": 13454.3,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0451",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE N'%[os]' + NCHAR(10) + N'%') OR (i_item_desc LIKE N'%[os]_%' + NCHAR(10) + N'%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0460",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%\"ou\":\"originall://%.accommodate%') OR (i_item_desc LIKE '%\"ou\":\"originally://%.accommodate%') OR (i_item_desc LIKE '%\"ou\":\"originall://%.mentally%') OR (i_item_desc LIKE '%\"ou\":\"originally://%.mentally%') OR (i_item_desc LIKE '%\"ou\":\"originall://%.situations%') OR (i_item_desc L",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0473",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%letter%si%list%') OR (i_item_desc LIKE '%letter%plug%list%') OR (i_item_desc LIKE '%soften%si%list%') OR (i_item_desc LIKE '%soften%plug%list%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0476",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%could%should%') OR (i_item_desc LIKE '%not%might%should%') OR (i_item_desc LIKE '%will%could%should%') OR (i_item_desc LIKE '%will%might%should%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0495",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%high%types%royal%') OR (i_item_desc LIKE '%following%books%english%') OR (i_item_desc LIKE '%difficult%things%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0501",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'high%[shl]conditions%available') OR (i_item_desc LIKE 'high%[shl]conditions%at') OR (i_item_desc LIKE 'similar%[shl]conditions%available') OR (i_item_desc LIKE 'similar%[shl]conditions%at'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0511",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%to%must%shall%') OR (i_item_desc LIKE '%to%not%shall%') OR (i_item_desc LIKE '%other%must%shall%') OR (i_item_desc LIKE '%other%not%shall%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0514",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%versions%academic%managerial%') OR (i_item_desc LIKE '%versions%cl%managerial%') OR (i_item_desc LIKE '%gently%academic%managerial%') OR (i_item_desc LIKE '%gently%cl%managerial%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0517",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%would%will%to%') OR (i_item_desc LIKE '%would%new%to%') OR (i_item_desc LIKE '%must%will%to%') OR (i_item_desc LIKE '%must%new%to%'))",
+   "est_prefilter": 85.0525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0529",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%new%could%') OR (i_item_desc LIKE '%shall%to%must%'))",
+   "est_prefilter": 85.0525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0539",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'uphold%[hce]suspect%simplify') OR (i_item_desc LIKE 'uphold%[hce]suspect%superb') OR (i_item_desc LIKE 'corp%[hce]suspect%simplify') OR (i_item_desc LIKE 'corp%[hce]suspect%superb'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0541",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%to%could%') OR (i_item_desc LIKE '%might%must%not%'))",
+   "est_prefilter": 1020.63,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0564",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%vuln%satisfact%ancie%') OR (i_item_desc LIKE '%pressure%incred%diplo%') OR (i_item_desc LIKE '%combi%tee%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0577",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%must%other%') OR (i_item_desc LIKE '%might%not%') OR (i_item_desc LIKE '%will%would%'))",
+   "est_prefilter": 2296.42,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0583",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%should%would%') OR (i_item_desc LIKE '%will%might%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0586",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%tonight%realise%managerial%') OR (i_item_desc LIKE '%visits%dogs%galleries%') OR (i_item_desc LIKE '%stands%connections%standard%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0600",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%desig%whi%') OR (i_item_desc LIKE '%ena%measur%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0609",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%good%various%free%') OR (i_item_desc LIKE '%good%meet%free%') OR (i_item_desc LIKE '%modern%various%free%') OR (i_item_desc LIKE '%modern%meet%free%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0626",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%should%will%not%') OR (i_item_desc LIKE '%should%new%not%') OR (i_item_desc LIKE '%might%will%not%') OR (i_item_desc LIKE '%might%new%not%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0644",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'should%[mls]new%not') OR (i_item_desc LIKE 'should%[mls]new%to') OR (i_item_desc LIKE 'could%[mls]new%not') OR (i_item_desc LIKE 'could%[mls]new%to'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0648",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'frustrate%[irc]clothe%tot') OR (i_item_desc LIKE 'frustrate%[irc]clothe%ina') OR (i_item_desc LIKE 'cli%[irc]clothe%tot') OR (i_item_desc LIKE 'cli%[irc]clothe%ina'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0671",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%rea%followi%') OR (i_item_desc LIKE '%bet%wea%beli%') OR (i_item_desc LIKE '%congratulate%resu%'))",
+   "est_prefilter": 85.0525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0685",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%other%might%') OR (i_item_desc LIKE '%not%will%might%') OR (i_item_desc LIKE '%new%other%might%') OR (i_item_desc LIKE '%new%will%might%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0698",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'might%[oep]could%not') OR (i_item_desc LIKE 'might%[oep]could%must') OR (i_item_desc LIKE 'would%[oep]could%not') OR (i_item_desc LIKE 'would%[oep]could%must'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0703",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%must%may%might%') OR (i_item_desc LIKE '%must%would%might%') OR (i_item_desc LIKE '%other%may%might%') OR (i_item_desc LIKE '%other%would%might%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0706",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%bedrooms%pilots%') OR (i_item_desc LIKE '%radical%clever%losses%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0730",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%anyway%vegetables%techniques%') OR (i_item_desc LIKE '%bills%bits%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0739",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%must%may%other%') OR (i_item_desc LIKE '%must%could%other%') OR (i_item_desc LIKE '%will%may%other%') OR (i_item_desc LIKE '%will%could%other%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0744",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%solv%volunt%projec%') OR (i_item_desc LIKE '%solv%chri%projec%') OR (i_item_desc LIKE '%directl%volunt%projec%') OR (i_item_desc LIKE '%directl%chri%projec%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0754",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%essentially%persuade%enemies%') OR (i_item_desc LIKE '%generate%trends%') OR (i_item_desc LIKE '%attitudes%gentle%wonder%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0803",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%objective%separa%safeguard%') OR (i_item_desc LIKE '%objective%grimly%safeguard%') OR (i_item_desc LIKE '%bla%separa%safeguard%') OR (i_item_desc LIKE '%bla%grimly%safeguard%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0821",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'ob%[oha]resign%buses') OR (i_item_desc LIKE 'ob%[oha]resign%consume') OR (i_item_desc LIKE 'fina%[oha]resign%buses') OR (i_item_desc LIKE 'fina%[oha]resign%consume'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0822",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'targ%[pra]tonig%altern') OR (i_item_desc LIKE 'targ%[pra]tonig%figh') OR (i_item_desc LIKE 'securiti%[pra]tonig%altern') OR (i_item_desc LIKE 'securiti%[pra]tonig%figh'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0836",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'should%[uro]new%other') OR (i_item_desc LIKE 'should%[uro]new%not') OR (i_item_desc LIKE 'will%[uro]new%other') OR (i_item_desc LIKE 'will%[uro]new%not'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0852",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%rob%ed%') OR (i_item_desc LIKE '%australia%chu%remaini%'))",
+   "est_prefilter": 255.158,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0871",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'new%[cun]may%shall') OR (i_item_desc LIKE 'new%[cun]may%might') OR (i_item_desc LIKE 'must%[cun]may%shall') OR (i_item_desc LIKE 'must%[cun]may%might'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0880",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%lexical%consequently%') OR (i_item_desc LIKE '%names%wait%') OR (i_item_desc LIKE '%unhappy%increase%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0887",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'bla%[ohu]haunt%legitimate') OR (i_item_desc LIKE 'bla%[ohu]haunt%suspend') OR (i_item_desc LIKE 'ban%[ohu]haunt%legitimate') OR (i_item_desc LIKE 'ban%[ohu]haunt%suspend'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0919",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'may%[dpr]must%could') OR (i_item_desc LIKE 'may%[dpr]must%would') OR (i_item_desc LIKE 'other%[dpr]must%could') OR (i_item_desc LIKE 'other%[dpr]must%would'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0923",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'redress%[ats]condit%contrast') OR (i_item_desc LIKE 'redress%[ats]condit%diplomatic') OR (i_item_desc LIKE 'greek%[ats]condit%contrast') OR (i_item_desc LIKE 'greek%[ats]condit%diplomatic'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0931",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%should%new%') OR (i_item_desc LIKE '%would%other%'))",
+   "est_prefilter": 170.105,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0958",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'alternative%[ado]designers%prisons') OR (i_item_desc LIKE 'alternative%[ado]designers%creatures') OR (i_item_desc LIKE 'assess%[ado]designers%prisons') OR (i_item_desc LIKE 'assess%[ado]designers%creatures'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0964",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'detect%[ilh]pretty%tables') OR (i_item_desc LIKE 'detect%[ilh]pretty%manage') OR (i_item_desc LIKE 'relationships%[ilh]pretty%tables') OR (i_item_desc LIKE 'relationships%[ilh]pretty%manage'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0974",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%shall%new%will%') OR (i_item_desc LIKE '%to%must%could%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0977",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%detail%figur%underground%') OR (i_item_desc LIKE '%detail%rela%underground%') OR (i_item_desc LIKE '%thirdly%figur%underground%') OR (i_item_desc LIKE '%thirdly%rela%underground%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1000",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'reach%[uoh]soldiers%strangers') OR (i_item_desc LIKE 'reach%[uoh]soldiers%observations') OR (i_item_desc LIKE 'respondents%[uoh]soldiers%strangers') OR (i_item_desc LIKE 'respondents%[uoh]soldiers%observations'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0033",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%more_special%') OR (i_item_desc LIKE '%tell%') AND (i_item_desc LIKE '%ljobs%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0247",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%a%a%') OR (i_item_desc LIKE '%4xf8[ex]%'))",
+   "est_prefilter": 84542.2,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0257",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%polici[^jx]%') OR (i_item_desc LIKE '%507f926pg%m64o69%'))",
+   "est_prefilter": 680.42,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0258",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'm9chea[^ws]%') OR (i_item_desc LIKE '%t_5%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0261",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%ly%') OR (i_item_desc LIKE '\\_ko[^yp]%' ESCAPE '\\'))",
+   "est_prefilter": 31809.7,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0263",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%1_0%') OR (i_item_desc LIKE '\\_9wz\\_reap[^ve]%' ESCAPE '\\'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0267",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%y%y%') OR (i_item_desc LIKE '%5_p%'))",
+   "est_prefilter": 26451.3,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0273",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%h%h%') OR (i_item_desc LIKE '8l[tu]'))",
+   "est_prefilter": 40314.9,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0278",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%8_6%') OR (i_item_desc LIKE 'zy4to[^yp]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0471",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%get%various%') OR (i_item_desc LIKE '%[^tar]industrial%groups%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0483",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%single%true%') OR (i_item_desc LIKE '%once%true%') OR (i_item_desc LIKE '%now[idr][idr]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0487",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%must%to%') OR (i_item_desc LIKE '%shall%to%') OR (i_item_desc LIKE '%will[ldm][ldm]%'))",
+   "est_prefilter": 1616.0,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0506",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%might%could%') OR (i_item_desc LIKE '%[^rsh]to%should%'))",
+   "est_prefilter": 510.315,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0509",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%inadvertently%likel%') OR (i_item_desc LIKE '%duly%likel%') OR (i_item_desc LIKE '%est[upm][upm]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0515",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%lack%int%') OR (i_item_desc LIKE '%[^ori]thrive%atomic%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0534",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%reassess%remem%') OR (i_item_desc LIKE '%[^iut]firstl%celebrat%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0540",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%mildl%duti%') OR (i_item_desc LIKE '%[^ieu]fundamen%distinguishe%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0549",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%as%true%') OR (i_item_desc LIKE '%[^poe]levels%too%'))",
+   "est_prefilter": 85.0525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0574",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%brown%investigate%') OR (i_item_desc LIKE '%[^cmh]hide%mo%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0582",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%unlock%committe%') OR (i_item_desc LIKE '%behin%committe%') OR (i_item_desc LIKE '%unus[emt][emt]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0587",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%verify%interfere%') OR (i_item_desc LIKE '%[^tea]absently%arg%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0590",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%could%') OR (i_item_desc LIKE '%[^sie]will%should%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0595",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%new%may%') OR (i_item_desc LIKE '%[^nre]will%could%'))",
+   "est_prefilter": 255.158,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0596",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%new%other%') OR (i_item_desc LIKE '%[^pen]would%will%'))",
+   "est_prefilter": 255.158,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0630",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%minera%associat%') OR (i_item_desc LIKE '%symp%associat%') OR (i_item_desc LIKE '%legislate[luc][luc]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0632",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%would%shall%') OR (i_item_desc LIKE '%[^aoc]may%to%'))",
+   "est_prefilter": 935.578,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0670",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%famous%complain%') OR (i_item_desc LIKE '%[^hmn]obvious%watch%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0691",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%new%should%') OR (i_item_desc LIKE '%[^sem]may%not%'))",
+   "est_prefilter": 1956.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0695",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%encompass%profit%') OR (i_item_desc LIKE '%[^snr]accidentally%capture%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0696",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%outstan%exag%') OR (i_item_desc LIKE '%businesse%exag%') OR (i_item_desc LIKE '%convinc[hnr][hnr]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0709",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%will%might%') OR (i_item_desc LIKE '%[^csr]must%should%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0722",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%would%shall%') OR (i_item_desc LIKE '%new%shall%') OR (i_item_desc LIKE '%could[dis][dis]%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0736",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%spirits%aspirations%') OR (i_item_desc LIKE '%sets%aspirations%') OR (i_item_desc LIKE '%comply[pec][pec]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0740",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%must%may%') OR (i_item_desc LIKE '%[^dtp]not%shall%'))",
+   "est_prefilter": 255.158,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0741",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%areas%special%') OR (i_item_desc LIKE '%[^orh]forces%numbers%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0745",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%should%') OR (i_item_desc LIKE '%[^mld]new%to%'))",
+   "est_prefilter": 765.473,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0767",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%requirem%deteriorate%') OR (i_item_desc LIKE '%wel%deteriorate%') OR (i_item_desc LIKE '%classify[olt][olt]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0772",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%le%depend%') OR (i_item_desc LIKE '%truly%depend%') OR (i_item_desc LIKE '%witnesses[chr][chr]%'))",
+   "est_prefilter": 170.105,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0780",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%prope%occupati%') OR (i_item_desc LIKE '%[^enp]genero%brother%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0789",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%good%able%') OR (i_item_desc LIKE '%less%able%') OR (i_item_desc LIKE '%live[npe][npe]%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0790",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%com%medium%') OR (i_item_desc LIKE '%[^heu]compare%into%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0796",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%wide%pale%') OR (i_item_desc LIKE '%[^ahl]mass%arts%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0806",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%could%not%') OR (i_item_desc LIKE '%[^tps]must%may%'))",
+   "est_prefilter": 2296.42,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0814",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%writers%apart%') OR (i_item_desc LIKE '%definitions%apart%') OR (i_item_desc LIKE '%theoretical[ucp][ucp]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0817",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%could%new%') OR (i_item_desc LIKE '%other%new%') OR (i_item_desc LIKE '%not[unp][unp]%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0827",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%dis%suspend%') OR (i_item_desc LIKE '%twin%suspend%') OR (i_item_desc LIKE '%politi[olm][olm]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0830",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%will%must%') OR (i_item_desc LIKE '%other%must%') OR (i_item_desc LIKE '%should[dpi][dpi]%'))",
+   "est_prefilter": 340.21,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0832",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%terrible%climb%') OR (i_item_desc LIKE '%forward%climb%') OR (i_item_desc LIKE '%pieces[rae][rae]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0837",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%more%teachers%') OR (i_item_desc LIKE '%[^nai]cannot%likely%'))",
+   "est_prefilter": 85.0525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0844",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%notice%channels%') OR (i_item_desc LIKE '%[^ote]representations%metres%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0845",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%nec%export%') OR (i_item_desc LIKE '%sup%export%') OR (i_item_desc LIKE '%engl[hcr][hcr]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0862",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%tight%increasingly%') OR (i_item_desc LIKE '%edges%increasingly%') OR (i_item_desc LIKE '%gentle[dci][dci]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_0879",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%as%current%') OR (i_item_desc LIKE '%play%current%') OR (i_item_desc LIKE '%far[are][are]%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1005",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%amer%') OR (i_item_desc LIKE '%faintly%') OR (i_item_desc LIKE '%reside%') OR (i_item_desc LIKE '%mi%') OR (i_item_desc LIKE '%liaise%') OR (i_item_desc LIKE '%km%') OR (i_item_desc LIKE '%occupy%') OR (i_item_desc LIKE '%convincing%') OR (i_item_desc LIKE '%ft%'))",
+   "est_prefilter": 20752.8,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1009",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "(((i_item_desc LIKE '%probably%') OR (i_item_desc LIKE '%single%')) AND (i_item_desc LIKE '%in%') OR (i_item_desc LIKE '%groups%') OR (i_item_desc LIKE '%p/c%')) AND (((i_item_desc LIKE '%#%') OR (i_item_desc LIKE '%general%')) OR (i_item_desc LIKE '%:%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1010",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%chapters%') OR (i_item_desc LIKE '%provinces%') OR (i_item_desc LIKE '%occasions%') OR (i_item_desc LIKE '%secrets%') OR (i_item_desc LIKE '%completely%') OR (i_item_desc LIKE '%matches%') OR (i_item_desc LIKE '%solicitors%') OR (i_item_desc LIKE '%anywhere%') OR (i_item_desc LI",
+   "est_prefilter": 2721.68,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1014",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE N'%sure[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE '%yet%') OR (i_item_desc LIKE '%therefore%')) OR (i_item_desc LIKE N'%ca%[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE '%say%') OR (i_item_desc LIKE '%to%",
+   "est_prefilter": 7229.47,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1017",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%ostensibly%') OR (i_item_desc LIKE '%sink%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1018",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%objectiv%') OR (i_item_desc LIKE '%newspaper%')) AND ((i_item_desc LIKE '%phenome%') OR (i_item_desc LIKE '%detectiv%')) AND ((i_item_desc LIKE '%hono%') OR (i_item_desc LIKE '%on%') OR (i_item_desc LIKE '%to%') OR (i_item_desc LIKE '%at%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1030",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%concen:%\\[customer:%]%' ESCAPE '\\') OR (i_item_desc LIKE '%spectacul:%To:%'))",
+   "est_prefilter": 9181.89,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1047",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%sensibly%') OR (i_item_desc LIKE '%T/L%') OR (i_item_desc LIKE '%TL%') OR (i_item_desc LIKE '%PC%') OR (i_item_desc LIKE '%weep%') OR (i_item_desc LIKE '%polic%') OR (i_item_desc LIKE '%exceed%') OR (i_item_desc LIKE '%bot%') OR (i_item_desc LIKE '%conduct%') OR (i_item_desc LIK",
+   "est_prefilter": 5868.63,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1049",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%other%') OR (i_item_desc LIKE '%new%') OR (i_item_desc LIKE '%could%') OR (i_item_desc LIKE '%not%'))",
+   "est_prefilter": 30789.0,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1053",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%My%') OR (i_item_desc LIKE '%my%')) AND (((i_item_desc LIKE '%#%') OR (i_item_desc LIKE '%interact%')) OR (i_item_desc LIKE '%pro%') AND ((i_item_desc LIKE '%posal%') OR (i_item_desc LIKE '%duc%')))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1056",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%shall:%') OR (i_item_desc LIKE '%new%'))",
+   "est_prefilter": 4082.52,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1060",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%tragi%') OR (i_item_desc LIKE '%mathematica%'))",
+   "est_prefilter": 85.0525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1065",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%divorce:%') OR (i_item_desc LIKE '%are:%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1067",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%poor%') OR (i_item_desc LIKE '%questions%') OR (i_item_desc LIKE '%various%') OR (i_item_desc LIKE '%get%') OR (i_item_desc LIKE '%good%') OR (i_item_desc LIKE '%in%') OR (i_item_desc LIKE '%prices%') OR (i_item_desc LIKE '%make%') OR (i_item_desc LIKE '%likely%') OR (i_item_des",
+   "est_prefilter": 74846.2,
+   "est_regex": 9178.02,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "dsb",
+   "qid": "dsb_1076",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE N'%civil%' + NCHAR(10) + N'%') OR (i_item_desc LIKE N'%emotions%' + NCHAR(10) + N'%'))",
+   "est_prefilter": 8.50525,
+   "est_regex": 9178.02,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0345",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE ':;%') OR (i_item_desc LIKE '#;;%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0353",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'Ei%L\u00f6%L\u00f6%g') OR (i_item_desc LIKE 'Ei%L\u00f6%nL\u00f6%g') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%L\u00f6%g') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%nL\u00f6%g') OR (i_item_desc LIKE 'Ei%L\u00f6%L\u00f6%g%') OR (i_item_desc LIKE 'Ei%L\u00f6%nL\u00f6%g%') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%L\u00f6%g%') OR (i_item_desc LIKE 'Au%Ei%L\u00f6%nL\u00f6%g%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0359",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%gro%importantly%') OR (i_item_desc LIKE '%halt%anticipate%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0361",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%#\\[%stn%(%)%' ESCAPE '\\') OR (i_product_name LIKE '%#\\[%station%(%)%' ESCAPE '\\') OR (i_product_name LIKE '%#\\[%stpri%(%)%' ESCAPE '\\') OR (i_product_name LIKE '%#\\[%stese%(%)%' ESCAPE '\\'))",
+   "est_prefilter": 16532.1,
+   "est_regex": 9180.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0375",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%williams://johnson/%') OR (c_last_name LIKE '%williams://smith/%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0381",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%') OR (c_last_name LIKE '<%') OR (c_last_name LIKE '%>') OR (c_last_name LIKE '<%>'))",
+   "est_prefilter": 482718.0,
+   "est_regex": 45000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0385",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%/stese/%') OR (i_product_name LIKE '%/steing/%') OR (i_product_name LIKE '%/stcally/%') OR (i_product_name LIKE '%/ui-stpri/%') OR (i_product_name LIKE '%/stable/%') OR (i_product_name LIKE '%pg-%[abghlnorst]%') OR (i_product_name LIKE '%s-%/%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0393",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '\"%\"') OR (c_last_name LIKE '''%'''))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0395",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'excessive.%.at%720p%la%') OR (i_item_desc LIKE 'excessive.%.at%720p%correctly%') OR (i_item_desc LIKE 'excessive.%.at%720p%720or%') OR (i_item_desc LIKE 'excessive.%.at%720p%twin%') OR (i_item_desc LIKE 'excessive.%.at%1080p%la%') OR (i_item_desc LIKE 'excessive.%.at%1080p%correc",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0406",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE 'stbarought://_%') OR (i_product_name LIKE 'stbaroughts://_%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0407",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'emigrate/secretly') OR (i_item_desc LIKE 'emigrate/_%+secretly'))",
+   "est_prefilter": 13.8564,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0409",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE 'stcally.%.at.%720p%stable.[hH]264-stn%') OR (i_product_name LIKE 'stcally.%.at.%720p%stable.[hH]264-steing%') OR (i_product_name LIKE 'stcally.%.at.%820p%stable.[hH]264-stn%') OR (i_product_name LIKE 'stcally.%.at.%820p%stable.[hH]264-steing%') OR (i_product_name LIKE 'stcally",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0414",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '[aA]crider') OR (c_last_name LIKE '[aA]crider.<_%>') OR (c_last_name LIKE '_%\\[]' ESCAPE '\\'))",
+   "est_prefilter": 45010.8,
+   "est_regex": 45000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0423",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%<\\%_%\\%>%' ESCAPE '\\') OR (c_last_name LIKE '%<\\%=_%\\%>%' ESCAPE '\\'))",
+   "est_prefilter": 65957.7,
+   "est_regex": 45000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0440",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%^%') OR (i_item_desc LIKE '%\\\\_%[a-zA-Z]\\\\%' ESCAPE '\\') OR (i_item_desc LIKE '%\\\\!_%[a-zA-Z]\\\\%' ESCAPE '\\'))",
+   "est_prefilter": 13458.1,
+   "est_regex": 9180.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0451",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE N'%[ms]' + NCHAR(10) + N'%') OR (c_last_name LIKE N'%[ms]_%' + NCHAR(10) + N'%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0460",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%\"ou\":\"morale://%.long%') OR (c_last_name LIKE '%\"ou\":\"morales://%.long%') OR (c_last_name LIKE '%\"ou\":\"morale://%.torres%') OR (c_last_name LIKE '%\"ou\":\"morales://%.torres%') OR (c_last_name LIKE '%\"ou\":\"morale://%.bell%') OR (c_last_name LIKE '%\"ou\":\"morales://%.bell%') OR (c_l",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0473",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%stacy%ernst%boone%') OR (c_last_name LIKE '%stacy%jernigan%boone%') OR (c_last_name LIKE '%wilcox%ernst%boone%') OR (c_last_name LIKE '%wilcox%jernigan%boone%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0476",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%turner%morris%hill%') OR (c_last_name LIKE '%turner%mason%hill%') OR (c_last_name LIKE '%stewart%morris%hill%') OR (c_last_name LIKE '%stewart%mason%hill%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0495",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%steing%stese%prin%') OR (i_product_name LIKE '%stable%stought%stn%') OR (i_product_name LIKE '%stcally%stanti%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0501",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE 'stcally%[lru]stese%stought') OR (i_product_name LIKE 'stcally%[lru]stese%stanti') OR (i_product_name LIKE 'steing%[lru]stese%stought') OR (i_product_name LIKE 'steing%[lru]stese%stanti'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0511",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%shall%will%should%') OR (i_item_desc LIKE '%shall%could%should%') OR (i_item_desc LIKE '%would%will%should%') OR (i_item_desc LIKE '%would%could%should%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0514",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%corporate%chronic%dual%') OR (i_item_desc LIKE '%corporate%honours%dual%') OR (i_item_desc LIKE '%uses%chronic%dual%') OR (i_item_desc LIKE '%uses%honours%dual%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0517",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%may%might%shall%') OR (i_item_desc LIKE '%may%to%shall%') OR (i_item_desc LIKE '%not%might%shall%') OR (i_item_desc LIKE '%not%to%shall%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0529",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%to%must%') OR (i_item_desc LIKE '%may%could%will%'))",
+   "est_prefilter": 748.166,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0539",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'emery%[hlw]swartz%winkler') OR (c_last_name LIKE 'emery%[hlw]swartz%blue') OR (c_last_name LIKE 'douglas%[hlw]swartz%winkler') OR (c_last_name LIKE 'douglas%[hlw]swartz%blue'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0541",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%will%') OR (i_item_desc LIKE '%would%shall%should%'))",
+   "est_prefilter": 1246.94,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0564",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%baroughtcallyn%barpricallyn%ationationationn%') OR (i_product_name LIKE '%barcallyesen%barationbarn%ationoughtablen%') OR (i_product_name LIKE '%esebarablen%oughtbarationn%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0577",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%would%could%') OR (i_item_desc LIKE '%shall%must%') OR (i_item_desc LIKE '%might%will%'))",
+   "est_prefilter": 249.389,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0583",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%to%will%') OR (i_item_desc LIKE '%would%may%'))",
+   "est_prefilter": 1371.64,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0586",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%complicated%owners%probable%') OR (i_item_desc LIKE '%mass%believe%fires%') OR (i_item_desc LIKE '%gifts%bags%philosophical%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0600",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%ableationablen%antiationablen%') OR (i_product_name LIKE '%oughtationablen%stcallyationation%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0609",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%stn%stanti%stable%') OR (i_product_name LIKE '%stn%stpri%stable%') OR (i_product_name LIKE '%station%stanti%stable%') OR (i_product_name LIKE '%station%stpri%stable%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0626",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%myers%coleman%mason%') OR (c_last_name LIKE '%myers%miller%mason%') OR (c_last_name LIKE '%price%coleman%mason%') OR (c_last_name LIKE '%price%miller%mason%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0644",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'patterson%[tro]price%carter') OR (c_last_name LIKE 'patterson%[tro]price%graham') OR (c_last_name LIKE 'myers%[tro]price%carter') OR (c_last_name LIKE 'myers%[tro]price%graham'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0648",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE 'prieingprin%[ipa]prioughtoughtn%eingeseantin') OR (i_product_name LIKE 'prieingprin%[ipa]prioughtoughtn%eingeingantin') OR (i_product_name LIKE 'esepriesen%[ipa]prioughtoughtn%eingeseantin') OR (i_product_name LIKE 'esepriesen%[ipa]prioughtoughtn%eingeingantin'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0671",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%roth%montes%') OR (c_last_name LIKE '%burrows%lofton%barker%') OR (c_last_name LIKE '%escobar%lackey%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0685",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%could%might%will%') OR (i_item_desc LIKE '%could%to%will%') OR (i_item_desc LIKE '%shall%might%will%') OR (i_item_desc LIKE '%shall%to%will%'))",
+   "est_prefilter": 124.694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0698",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'webb%[ign]peterson%hall') OR (c_last_name LIKE 'webb%[ign]peterson%reed') OR (c_last_name LIKE 'mcdonald%[ign]peterson%hall') OR (c_last_name LIKE 'mcdonald%[ign]peterson%reed'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0703",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%to%will%') OR (i_item_desc LIKE '%not%must%will%') OR (i_item_desc LIKE '%would%to%will%') OR (i_item_desc LIKE '%would%must%will%'))",
+   "est_prefilter": 249.389,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0706",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%kill%managers%') OR (i_item_desc LIKE '%continue%phases%budgets%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0730",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%total%preserve%directions%') OR (i_item_desc LIKE '%complicated%techniques%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0739",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%could%to%') OR (i_item_desc LIKE '%not%would%to%') OR (i_item_desc LIKE '%will%could%to%') OR (i_item_desc LIKE '%will%would%to%'))",
+   "est_prefilter": 124.694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0744",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%eingprieingn%esepriesen%ationpriationn%') OR (i_product_name LIKE '%eingprieingn%oughtableeingn%ationpriationn%') OR (i_product_name LIKE '%ationesecallyn%esepriesen%ationpriationn%') OR (i_product_name LIKE '%ationesecallyn%oughtableeingn%ationpriationn%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0754",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%exercises%trials%senior%') OR (i_item_desc LIKE '%museums%boys%') OR (i_item_desc LIKE '%markets%monthly%northern%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0803",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%houck%mcintyre%morse%') OR (c_last_name LIKE '%houck%burt%morse%') OR (c_last_name LIKE '%barber%mcintyre%morse%') OR (c_last_name LIKE '%barber%burt%morse%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0821",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'mclean%[coh]petersen%herbert') OR (c_last_name LIKE 'mclean%[coh]petersen%mcconnell') OR (c_last_name LIKE 'conley%[coh]petersen%herbert') OR (c_last_name LIKE 'conley%[coh]petersen%mcconnell'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0822",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE 'anticallyablen%[sby]eingoughteingn%oughtpriprin') OR (i_product_name LIKE 'anticallyablen%[sby]eingoughteingn%ablepriationn') OR (i_product_name LIKE 'antibarprin%[sby]eingoughteingn%oughtpriprin') OR (i_product_name LIKE 'antibarprin%[sby]eingoughteingn%ablepriationn'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0836",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'clark%[aol]perez%bell') OR (c_last_name LIKE 'clark%[aol]perez%carter') OR (c_last_name LIKE 'ellis%[aol]perez%bell') OR (c_last_name LIKE 'ellis%[aol]perez%carter'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0852",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%prioughtablen%oughteingablen%') OR (i_product_name LIKE '%callypricallyn%oughtationantin%eingpriprin%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0871",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'shall%[ips]must%could') OR (i_item_desc LIKE 'shall%[ips]must%other') OR (i_item_desc LIKE 'to%[ips]must%could') OR (i_item_desc LIKE 'to%[ips]must%other'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0880",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%faces%bits%') OR (i_item_desc LIKE '%packages%shortly%') OR (i_item_desc LIKE '%exactly%lift%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0887",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'baggett%[nst]hampton%peralta') OR (c_last_name LIKE 'baggett%[nst]hampton%easley') OR (c_last_name LIKE 'bonner%[nst]hampton%peralta') OR (c_last_name LIKE 'bonner%[nst]hampton%easley'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0919",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'could%[dan]may%to') OR (i_item_desc LIKE 'could%[dan]may%would') OR (i_item_desc LIKE 'other%[dan]may%to') OR (i_item_desc LIKE 'other%[dan]may%would'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0923",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'greene%[amt]bridges%rankin') OR (c_last_name LIKE 'greene%[amt]bridges%dawkins') OR (c_last_name LIKE 'ivey%[amt]bridges%rankin') OR (c_last_name LIKE 'ivey%[amt]bridges%dawkins'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0931",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%other%would%') OR (i_item_desc LIKE '%may%not%'))",
+   "est_prefilter": 2244.5,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0958",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'offenders%[thl]nearly%tough') OR (i_item_desc LIKE 'offenders%[thl]nearly%enhance') OR (i_item_desc LIKE 'limits%[thl]nearly%tough') OR (i_item_desc LIKE 'limits%[thl]nearly%enhance'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0964",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'appropriate%[epu]matters%fans') OR (i_item_desc LIKE 'appropriate%[epu]matters%cou') OR (i_item_desc LIKE 'theories%[epu]matters%fans') OR (i_item_desc LIKE 'theories%[epu]matters%cou'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0974",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%tucker%powell%hughes%') OR (c_last_name LIKE '%west%kelly%marshall%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0977",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%orr%byers%morrison%') OR (c_last_name LIKE '%orr%bates%morrison%') OR (c_last_name LIKE '%weber%byers%morrison%') OR (c_last_name LIKE '%weber%bates%morrison%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1000",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE 'definitions%[lhi]operate%redundant') OR (i_item_desc LIKE 'definitions%[lhi]operate%assess') OR (i_item_desc LIKE 'state%[lhi]operate%redundant') OR (i_item_desc LIKE 'state%[lhi]operate%assess'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0247",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%a%a%') OR (i_product_name LIKE '%4xf8[ex]%'))",
+   "est_prefilter": 78557.5,
+   "est_regex": 9180.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0257",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%campaign[^jx]%') OR (i_item_desc LIKE '%507f926pg%m64o69%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0258",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE 'm9lujan[^ws]%') OR (c_last_name LIKE '%t_5%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0261",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%ly%') OR (c_last_name LIKE '\\_ko[^yp]%' ESCAPE '\\'))",
+   "est_prefilter": 46294.5,
+   "est_regex": 45000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0263",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%1_0%') OR (i_item_desc LIKE '\\_9wz\\_rig[^ve]%' ESCAPE '\\'))",
+   "est_prefilter": 9185.67,
+   "est_regex": 9180.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0267",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%y%y%') OR (c_last_name LIKE '%5_p%'))",
+   "est_prefilter": 236.742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0273",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%h%h%') OR (c_last_name LIKE '8l[tu]'))",
+   "est_prefilter": 473.485,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0278",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%8_6%') OR (i_item_desc LIKE 'zy4not[^yp]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0471",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%station%stable%') OR (i_product_name LIKE '%[^lpn]stn%steing%'))",
+   "est_prefilter": 124.694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0483",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%steing%stese%') OR (i_product_name LIKE '%stought%stese%') OR (i_product_name LIKE '%station[pya][pya]%'))",
+   "est_prefilter": 374.083,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0487",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%should%shall%') OR (i_item_desc LIKE '%would%shall%') OR (i_item_desc LIKE '%must[tso][tso]%'))",
+   "est_prefilter": 124.694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0506",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%west%sanders%') OR (c_last_name LIKE '%[^lmd]thomas%woods%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0509",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%benton%trevino%') OR (c_last_name LIKE '%grace%trevino%') OR (c_last_name LIKE '%kimball[tre][tre]%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0515",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%heller%goins%') OR (c_last_name LIKE '%[^ise]calvert%langley%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0534",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%prieingoughtn%esebarablen%') OR (i_product_name LIKE '%[^lpy]prieseationn%oughtoughtoughtn%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0540",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%barpriablen%stablebarable%') OR (i_product_name LIKE '%[^uht]baroughtesen%callyableesen%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0549",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%steing%stpri%') OR (i_product_name LIKE '%[^unp]stese%stn%'))",
+   "est_prefilter": 124.694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0574",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%extra%fill%') OR (i_item_desc LIKE '%[^phd]sweet%crops%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0582",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%pribarbarn%eingableesen%') OR (i_product_name LIKE '%eingoughtbarn%eingableesen%') OR (i_product_name LIKE '%ationpriablen[bty][bty]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0587",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%ingram%rollins%') OR (c_last_name LIKE '%[^noi]mccall%betts%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0590",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%mcdonald%carter%') OR (c_last_name LIKE '%[^ied]washington%price%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0595",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%will%should%') OR (i_item_desc LIKE '%[^han]other%may%'))",
+   "est_prefilter": 374.083,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0596",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%graham%wells%') OR (c_last_name LIKE '%[^glm]burns%sullivan%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0630",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%eseoughtprin%antieseantin%') OR (i_product_name LIKE '%ablebaresen%antieseantin%') OR (i_product_name LIKE '%ableeingablen[bet][bet]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0632",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%wells%rose%') OR (c_last_name LIKE '%[^iem]wood%garcia%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0670",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%acquire%machines%') OR (i_item_desc LIKE '%[^osd]thick%deny%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0691",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%will%must%') OR (i_item_desc LIKE '%[^pdt]not%to%'))",
+   "est_prefilter": 2992.67,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0695",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%blank%ragland%') OR (c_last_name LIKE '%[^ght]calloway%browning%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0696",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%ablecallybarn%eseoughtablen%') OR (i_product_name LIKE '%priableeingn%eseoughtablen%') OR (i_product_name LIKE '%oughteingprin[euo][euo]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0709",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%would%shall%') OR (i_item_desc LIKE '%[^apd]to%should%'))",
+   "est_prefilter": 872.861,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0722",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%hunter%ortiz%') OR (c_last_name LIKE '%hamilton%ortiz%') OR (c_last_name LIKE '%lopez[nrw][nrw]%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0736",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%ordinary%libraries%') OR (i_item_desc LIKE '%guards%libraries%') OR (i_item_desc LIKE '%definite[nrm][nrm]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0740",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%lee%campbell%') OR (c_last_name LIKE '%[^wmi]edwards%wallace%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0741",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%stcally%stable%') OR (i_product_name LIKE '%[^hbo]stese%stanti%'))",
+   "est_prefilter": 124.694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0745",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%not%other%') OR (i_item_desc LIKE '%[^dcp]may%would%'))",
+   "est_prefilter": 997.555,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0767",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%estrada%polk%') OR (c_last_name LIKE '%souza%polk%') OR (c_last_name LIKE '%pierce[rnw][rnw]%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0772",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%include%weak%') OR (i_item_desc LIKE '%armies%weak%') OR (i_item_desc LIKE '%part[pht][pht]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0780",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%barantiprin%callyeingationn%') OR (i_product_name LIKE '%[^oyg]barablecallyn%oughtantieingn%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0789",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%stought%station%') OR (i_product_name LIKE '%steing%station%') OR (i_product_name LIKE '%stcally[bgo][bgo]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0790",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%static%sites%') OR (i_item_desc LIKE '%[^shc]dry%gastric%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0796",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%associations%awards%') OR (i_item_desc LIKE '%[^tci]decisions%religious%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0806",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%wright%miller%') OR (c_last_name LIKE '%[^gnt]cruz%bryant%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0814",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%satisfactory%classical%') OR (i_item_desc LIKE '%sensitive%classical%') OR (i_item_desc LIKE '%prevent[ern][ern]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0817",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%must%would%') OR (i_item_desc LIKE '%other%would%') OR (i_item_desc LIKE '%might[ncs][ncs]%'))",
+   "est_prefilter": 249.389,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0827",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%gilliam%wang%') OR (c_last_name LIKE '%dotson%wang%') OR (c_last_name LIKE '%ervin[rto][rto]%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0830",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%davis%stewart%') OR (c_last_name LIKE '%james%stewart%') OR (c_last_name LIKE '%wells[amd][amd]%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0832",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%collect%ot%') OR (i_item_desc LIKE '%working%ot%') OR (i_item_desc LIKE '%photographs[nat][nat]%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0837",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%steing%station%') OR (i_product_name LIKE '%[^tus]stanti%stable%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0844",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%broad%islands%') OR (i_item_desc LIKE '%[^urh]grounds%ye%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0845",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%jernigan%butcher%') OR (c_last_name LIKE '%louis%butcher%') OR (c_last_name LIKE '%bauer[tro][tro]%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0862",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%speak%exciting%') OR (i_item_desc LIKE '%behind%exciting%') OR (i_item_desc LIKE '%wi[ola][ola]%'))",
+   "est_prefilter": 8479.22,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_0879",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%stcally%stanti%') OR (i_product_name LIKE '%stable%stanti%') OR (i_product_name LIKE '%stese[aeb][aeb]%'))",
+   "est_prefilter": 249.389,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1005",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%mclean%') OR (c_last_name LIKE '%shields%') OR (c_last_name LIKE '%bliss%') OR (c_last_name LIKE '%mi%') OR (c_last_name LIKE '%painter%') OR (c_last_name LIKE '%km%') OR (c_last_name LIKE '%acker%') OR (c_last_name LIKE '%gabriel%') OR (c_last_name LIKE '%ft%'))",
+   "est_prefilter": 12547.3,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1009",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "(((c_last_name LIKE '%sullivan%') OR (c_last_name LIKE '%wright%')) AND (c_last_name LIKE '%in%') OR (c_last_name LIKE '%patterson%') OR (c_last_name LIKE '%p/c%')) AND (((c_last_name LIKE '%#%') OR (c_last_name LIKE '%ford%')) OR (c_last_name LIKE '%:%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1010",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%stationeing%') OR (i_product_name LIKE '%stablecally%') OR (i_product_name LIKE '%stbarpri%') OR (i_product_name LIKE '%anticallyn%') OR (i_product_name LIKE '%steingpri%') OR (i_product_name LIKE '%ationesen%') OR (i_product_name LIKE '%steseese%') OR (i_product_name LIKE '%",
+   "est_prefilter": 6234.72,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1014",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE N'%normal[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE '%most%') OR (i_item_desc LIKE '%well%')) OR (i_item_desc LIKE N'%lat%[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE '%later%') OR (i_item_desc LIKE '%to",
+   "est_prefilter": 1246.94,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1017",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%scot%') OR (i_item_desc LIKE '%borrow%'))",
+   "est_prefilter": 249.389,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1030",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%liab:%\\[cultu:%]%' ESCAPE '\\') OR (i_item_desc LIKE '%ign:%To:%'))",
+   "est_prefilter": 9185.67,
+   "est_regex": 9180.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1047",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%abl%') OR (i_item_desc LIKE '%T/L%') OR (i_item_desc LIKE '%TL%') OR (i_item_desc LIKE '%PC%') OR (i_item_desc LIKE '%recov%') OR (i_item_desc LIKE '%arrang%') OR (i_item_desc LIKE '%briskly%') OR (i_item_desc LIKE '%partic%') OR (i_item_desc LIKE '%accountants%') OR (i_item_des",
+   "est_prefilter": 29802.0,
+   "est_regex": 9180.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1049",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%eseesen%') OR (i_product_name LIKE '%stantianti%') OR (i_product_name LIKE '%stcallyeing%') OR (i_product_name LIKE '%ableationn%'))",
+   "est_prefilter": 1246.94,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1053",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%My%') OR (i_item_desc LIKE '%my%')) AND (((i_item_desc LIKE '%#%') OR (i_item_desc LIKE '%repair%')) OR ((i_item_desc LIKE '%soo%') OR (i_item_desc LIKE '%import%')))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1056",
+   "table": "item",
+   "column": "i_item_desc",
+   "prefilter": "((i_item_desc LIKE '%may:%') OR (i_item_desc LIKE '%should%'))",
+   "est_prefilter": 7606.36,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1060",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%eseeseoughtn%') OR (i_product_name LIKE '%ationoughtcallyn%'))",
+   "est_prefilter": 249.389,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1065",
+   "table": "item",
+   "column": "i_product_name",
+   "prefilter": "((i_product_name LIKE '%stprieseeing:%') OR (i_product_name LIKE '%stableablepri:%'))",
+   "est_prefilter": 12.4694,
+   "est_regex": 9180.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1067",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE '%kelly%') OR (c_last_name LIKE '%marshall%') OR (c_last_name LIKE '%rose%') OR (c_last_name LIKE '%murray%') OR (c_last_name LIKE '%cooper%') OR (c_last_name LIKE '%gomez%') OR (c_last_name LIKE '%martin%') OR (c_last_name LIKE '%jordan%') OR (c_last_name LIKE '%nelson%') OR (c_l",
+   "est_prefilter": 2840.91,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpcds",
+   "qid": "tpcds_1076",
+   "table": "customer",
+   "column": "c_last_name",
+   "prefilter": "((c_last_name LIKE N'%peters%' + NCHAR(10) + N'%') OR (c_last_name LIKE N'%warren%' + NCHAR(10) + N'%'))",
+   "est_prefilter": 23.6742,
+   "est_regex": 45000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0345",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE ':;%') OR (l_comment LIKE '#;;%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0353",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'Ei%L\u00f6%L\u00f6%g') OR (l_comment LIKE 'Ei%L\u00f6%nL\u00f6%g') OR (l_comment LIKE 'Au%Ei%L\u00f6%L\u00f6%g') OR (l_comment LIKE 'Au%Ei%L\u00f6%nL\u00f6%g') OR (l_comment LIKE 'Ei%L\u00f6%L\u00f6%g%') OR (l_comment LIKE 'Ei%L\u00f6%nL\u00f6%g%') OR (l_comment LIKE 'Au%Ei%L\u00f6%L\u00f6%g%') OR (l_comment LIKE 'Au%Ei%L\u00f6%nL\u00f6%g%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0359",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%oggedly%ould%') OR (l_comment LIKE '%thy%da%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0361",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%#\\[%cream%(%)%' ESCAPE '\\') OR (p_name LIKE '%#\\[%medium%(%)%' ESCAPE '\\') OR (p_name LIKE '%#\\[%cyan%(%)%' ESCAPE '\\') OR (p_name LIKE '%#\\[%goldenrod%(%)%' ESCAPE '\\'))",
+   "est_prefilter": 324160.0,
+   "est_regex": 180000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0375",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%alongside://wake/%') OR (o_comment LIKE '%alongside://pending/%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0381",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%') OR (o_comment LIKE '<%') OR (o_comment LIKE '%>') OR (o_comment LIKE '<%>'))",
+   "est_prefilter": 15000000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0385",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%/grey/%') OR (p_name LIKE '%/peach/%') OR (p_name LIKE '%/floral/%') OR (p_name LIKE '%/ui-firebrick/%') OR (p_name LIKE '%/coral/%') OR (p_name LIKE '%pg-%[adelmnorst]%') OR (p_name LIKE '%s-%/%'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0393",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '\"%\"') OR (o_comment LIKE '''%'''))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0395",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'oggedly.%.at%720p%agai%') OR (l_comment LIKE 'oggedly.%.at%720p%alongsid%') OR (l_comment LIKE 'oggedly.%.at%720p%720plate%') OR (l_comment LIKE 'oggedly.%.at%720p%hind%') OR (l_comment LIKE 'oggedly.%.at%1080p%agai%') OR (l_comment LIKE 'oggedly.%.at%1080p%alongsid%') OR (l_commen",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0406",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE 'spring://_%') OR (p_name LIKE 'springs://_%'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0407",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'omas/saute') OR (l_comment LIKE 'omas/_%+saute'))",
+   "est_prefilter": 2500.29,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0409",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE 'light.%.at.%720p%firebrick.[hH]264-sky%') OR (p_name LIKE 'light.%.at.%720p%firebrick.[hH]264-mint%') OR (p_name LIKE 'light.%.at.%820p%firebrick.[hH]264-sky%') OR (p_name LIKE 'light.%.at.%820p%firebrick.[hH]264-mint%') OR (p_name LIKE 'light.%.vs.%720p%firebrick.[hH]264-sky%') OR (p",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0414",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '[aA]ndle') OR (o_comment LIKE '[aA]ndle.<_%>') OR (o_comment LIKE '_%\\[]' ESCAPE '\\'))",
+   "est_prefilter": 1350570.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0423",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%<\\%_%\\%>%' ESCAPE '\\') OR (o_comment LIKE '%<\\%=_%\\%>%' ESCAPE '\\'))",
+   "est_prefilter": 1978730.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0440",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%^%') OR (l_comment LIKE '%\\\\_%[a-zA-Z]\\\\%' ESCAPE '\\') OR (l_comment LIKE '%\\\\!_%[a-zA-Z]\\\\%' ESCAPE '\\'))",
+   "est_prefilter": 7913620.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0451",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE N'%[lu]' + NCHAR(10) + N'%') OR (o_comment LIKE N'%[lu]_%' + NCHAR(10) + N'%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0460",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%\"ou\":\"a://%.pains%') OR (o_comment LIKE '%\"ou\":\"ac://%.pains%') OR (o_comment LIKE '%\"ou\":\"a://%.acc%') OR (o_comment LIKE '%\"ou\":\"ac://%.acc%') OR (o_comment LIKE '%\"ou\":\"a://%.enticingly%') OR (o_comment LIKE '%\"ou\":\"ac://%.enticingly%') OR (o_comment LIKE '%\"ou\":\"a://%.blithe%'",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0473",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%ilently%nally%with%') OR (o_comment LIKE '%ilently%dolph%with%') OR (o_comment LIKE '%som%nally%with%') OR (o_comment LIKE '%som%dolph%with%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0476",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%ironic%carefully%deposits%') OR (o_comment LIKE '%ironic%packages%deposits%') OR (o_comment LIKE '%quickly%carefully%deposits%') OR (o_comment LIKE '%quickly%packages%deposits%'))",
+   "est_prefilter": 37500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0495",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%almond%yellow%navajo%') OR (p_name LIKE '%burlywood%lace%blush%') OR (p_name LIKE '%bisque%linen%'))",
+   "est_prefilter": 833.681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0501",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE 'papaya%[mcl]navy%chiffon') OR (p_name LIKE 'papaya%[mcl]navy%purple') OR (p_name LIKE 'steel%[mcl]navy%chiffon') OR (p_name LIKE 'steel%[mcl]navy%purple'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0511",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%to%sleep%ironic%') OR (l_comment LIKE '%to%affix%ironic%') OR (l_comment LIKE '%platelets%sleep%ironic%') OR (l_comment LIKE '%platelets%affix%ironic%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0514",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%ilent%exc%leep%') OR (l_comment LIKE '%ilent%instruction%leep%') OR (l_comment LIKE '%patterns%exc%leep%') OR (l_comment LIKE '%patterns%instruction%leep%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0517",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%after%asymptotes%es%') OR (l_comment LIKE '%after%ideas%es%') OR (l_comment LIKE '%nag%asymptotes%es%') OR (l_comment LIKE '%nag%ideas%es%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0529",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%bold%silent%') OR (l_comment LIKE '%are%special%cajole%'))",
+   "est_prefilter": 74982.6,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0539",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'mptotes%[upi]ways%maintai') OR (o_comment LIKE 'mptotes%[upi]ways%encies') OR (o_comment LIKE 'ingly%[upi]ways%maintai') OR (o_comment LIKE 'ingly%[upi]ways%encies'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0541",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%are%dependencies%') OR (l_comment LIKE '%according%special%after%'))",
+   "est_prefilter": 49988.4,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0564",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%coral%thistle%dim%') OR (p_name LIKE '%honeydew%sky%tan%') OR (p_name LIKE '%ivory%seashell%'))",
+   "est_prefilter": 1667.36,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0577",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%to%deposits%') OR (l_comment LIKE '%instructions%ts%') OR (l_comment LIKE '%detect%asymptotes%'))",
+   "est_prefilter": 99976.8,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0583",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%even%to%') OR (l_comment LIKE '%es%asymptotes%'))",
+   "est_prefilter": 499884.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0586",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%bove%ptotes%uests%') OR (l_comment LIKE '%le%odolites%nto%') OR (l_comment LIKE '%iron%bl%nic%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0600",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%orchid%light%') OR (p_name LIKE '%cornflower%orange%'))",
+   "est_prefilter": 8336.81,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0609",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%firebrick%pink%metallic%') OR (p_name LIKE '%firebrick%saddle%metallic%') OR (p_name LIKE '%chiffon%pink%metallic%') OR (p_name LIKE '%chiffon%saddle%metallic%'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0626",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%final%even%accounts%') OR (o_comment LIKE '%final%quickly%accounts%') OR (o_comment LIKE '%packages%even%accounts%') OR (o_comment LIKE '%packages%quickly%accounts%'))",
+   "est_prefilter": 12500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0644",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'furiously%[fir]slyly%even') OR (o_comment LIKE 'furiously%[fir]slyly%final') OR (o_comment LIKE 'regular%[fir]slyly%even') OR (o_comment LIKE 'regular%[fir]slyly%final'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0648",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE 'goldenrod%[mrc]smoke%cream') OR (p_name LIKE 'goldenrod%[mrc]smoke%khaki') OR (p_name LIKE 'royal%[mrc]smoke%cream') OR (p_name LIKE 'royal%[mrc]smoke%khaki'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0671",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%gs%elets%') OR (o_comment LIKE '%nwind%near%entic%') OR (o_comment LIKE '%ious%pr%'))",
+   "est_prefilter": 275000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0685",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%al%carefully%quickly%') OR (l_comment LIKE '%al%even%quickly%') OR (l_comment LIKE '%silent%carefully%quickly%') OR (l_comment LIKE '%silent%even%quickly%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0698",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'the%[nyr]regular%packages') OR (o_comment LIKE 'the%[nyr]regular%blithely') OR (o_comment LIKE 'quickly%[nyr]regular%packages') OR (o_comment LIKE 'quickly%[nyr]regular%blithely'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0703",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%platelets%are%express%') OR (l_comment LIKE '%platelets%ideas%express%') OR (l_comment LIKE '%re%are%express%') OR (l_comment LIKE '%re%ideas%express%'))",
+   "est_prefilter": 24994.2,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0706",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%quickl%uctions%') OR (l_comment LIKE '%sheaves%deas%pla%'))",
+   "est_prefilter": 24994.2,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0730",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%un%daring%depo%') OR (l_comment LIKE '%ual%ns%'))",
+   "est_prefilter": 274936.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0739",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%cajole%ideas%unusual%') OR (l_comment LIKE '%cajole%of%unusual%') OR (l_comment LIKE '%platelets%ideas%unusual%') OR (l_comment LIKE '%platelets%of%unusual%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0744",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%violet%rose%dim%') OR (p_name LIKE '%violet%smoke%dim%') OR (p_name LIKE '%cornsilk%rose%dim%') OR (p_name LIKE '%cornsilk%smoke%dim%'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0754",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%speci%busy%telets%') OR (l_comment LIKE '%expre%nic%') OR (l_comment LIKE '%ending%eat%furio%'))",
+   "est_prefilter": 24994.2,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0803",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%ironica%urious%osely%') OR (o_comment LIKE '%ironica%thi%osely%') OR (o_comment LIKE '%hoc%urious%osely%') OR (o_comment LIKE '%hoc%thi%osely%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0821",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'ndencies%[aif]mu%ays') OR (o_comment LIKE 'ndencies%[aif]mu%outs') OR (o_comment LIKE 'some%[aif]mu%ays') OR (o_comment LIKE 'some%[aif]mu%outs'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0822",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE 'green%[dna]cornflower%honeydew') OR (p_name LIKE 'green%[dna]cornflower%aquamarine') OR (p_name LIKE 'navy%[dna]cornflower%honeydew') OR (p_name LIKE 'navy%[dna]cornflower%aquamarine'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0836",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'accounts%[yut]slyly%deposits') OR (o_comment LIKE 'accounts%[yut]slyly%regular') OR (o_comment LIKE 'even%[yut]slyly%deposits') OR (o_comment LIKE 'even%[yut]slyly%regular'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0852",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%olive%thistle%') OR (p_name LIKE '%blue%medium%violet%'))",
+   "est_prefilter": 2501.04,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0871",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'boost%[las]blithely%sly') OR (l_comment LIKE 'boost%[las]blithely%th') OR (l_comment LIKE 'asymptotes%[las]blithely%sly') OR (l_comment LIKE 'asymptotes%[las]blithely%th'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0880",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%instruc%bli%') OR (l_comment LIKE '%requ%dolites%') OR (l_comment LIKE '%must%ide%'))",
+   "est_prefilter": 174959.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0887",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'cl%[cyu]outs%sias') OR (o_comment LIKE 'cl%[cyu]outs%der') OR (o_comment LIKE 'long%[cyu]outs%sias') OR (o_comment LIKE 'long%[cyu]outs%der'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0919",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'final%[gui]detect%affix') OR (l_comment LIKE 'final%[gui]detect%even') OR (l_comment LIKE 'unusual%[gui]detect%affix') OR (l_comment LIKE 'unusual%[gui]detect%even'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0923",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'dependen%[ert]hless%believ') OR (o_comment LIKE 'dependen%[ert]hless%besides') OR (o_comment LIKE 'place%[ert]hless%believ') OR (o_comment LIKE 'place%[ert]hless%besides'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0931",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%even%about%') OR (l_comment LIKE '%of%final%'))",
+   "est_prefilter": 99976.8,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0958",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'must%[lcs]ong%notornis') OR (l_comment LIKE 'must%[lcs]ong%er') OR (l_comment LIKE 'idly%[lcs]ong%notornis') OR (l_comment LIKE 'idly%[lcs]ong%er'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0964",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'pecial%[gef]ha%st') OR (l_comment LIKE 'pecial%[gef]ha%iron') OR (l_comment LIKE 'forges%[gef]ha%st') OR (l_comment LIKE 'forges%[gef]ha%iron'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0974",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%furiously%final%accounts%') OR (o_comment LIKE '%ironic%quickly%even%'))",
+   "est_prefilter": 25000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0977",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%epitap%thi%ould%') OR (o_comment LIKE '%epitap%ents%ould%') OR (o_comment LIKE '%ayers%thi%ould%') OR (o_comment LIKE '%ayers%ents%ould%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1000",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE 'gifts%[ipa]finally%ptotes') OR (l_comment LIKE 'gifts%[ipa]finally%ckages') OR (l_comment LIKE 'regu%[ipa]finally%ptotes') OR (l_comment LIKE 'regu%[ipa]finally%ckages'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0033",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%floral_grey%') OR (p_name LIKE '%cornflower%') AND (p_name LIKE '%rrose%'))",
+   "est_prefilter": 2501.04,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0247",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%a%a%') OR (p_name LIKE '%4xf8[ex]%'))",
+   "est_prefilter": 1496460.0,
+   "est_regex": 180000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0257",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%atelets[^jx]%') OR (l_comment LIKE '%507f926pg%m64o69%'))",
+   "est_prefilter": 799814.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0258",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE 'm9is[^ws]%') OR (o_comment LIKE '%t_5%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0261",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%ly%') OR (o_comment LIKE '\\_ko[^yp]%' ESCAPE '\\'))",
+   "est_prefilter": 12375000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0263",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%1_0%') OR (l_comment LIKE '\\_9wz\\_itaphs[^ve]%' ESCAPE '\\'))",
+   "est_prefilter": 2499.43,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0267",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%y%y%') OR (o_comment LIKE '%5_p%'))",
+   "est_prefilter": 7862500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0273",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%h%h%') OR (o_comment LIKE '8l[tu]'))",
+   "est_prefilter": 3862500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0278",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%8_6%') OR (l_comment LIKE 'zy4regular[^yp]%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0471",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%drab%peach%') OR (p_name LIKE '%[^msd]lace%smoke%'))",
+   "est_prefilter": 7503.13,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0483",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%tomato%sienna%') OR (p_name LIKE '%magenta%sienna%') OR (p_name LIKE '%brown[chu][chu]%'))",
+   "est_prefilter": 6669.45,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0487",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%accounts%wake%') OR (l_comment LIKE '%foxes%wake%') OR (l_comment LIKE '%theodolites[rpu][rpu]%'))",
+   "est_prefilter": 424901.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0506",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%regular%final%') OR (o_comment LIKE '%[^frn]blithely%accounts%'))",
+   "est_prefilter": 525000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0509",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%plat%saute%') OR (o_comment LIKE '%uld%saute%') OR (o_comment LIKE '%ay[otn][otn]%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0515",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%da%endencies%') OR (o_comment LIKE '%[^cto]manently%agains%'))",
+   "est_prefilter": 12500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0534",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%drab%purple%') OR (p_name LIKE '%[^tah]royal%seashell%'))",
+   "est_prefilter": 1667.36,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0540",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%magenta%floral%') OR (p_name LIKE '%[^nsm]smoke%coral%'))",
+   "est_prefilter": 4168.4,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0549",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%antique%slate%') OR (p_name LIKE '%[^nys]dark%goldenrod%'))",
+   "est_prefilter": 2501.04,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0574",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%nto%gifts%') OR (l_comment LIKE '%[^cya]pla%quic%'))",
+   "est_prefilter": 74982.6,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0582",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%wheat%royal%') OR (p_name LIKE '%navajo%royal%') OR (p_name LIKE '%khaki[tmd][tmd]%'))",
+   "est_prefilter": 5002.08,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0587",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%ise%ealthily%') OR (o_comment LIKE '%[^eau]di%pat%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0590",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%accounts%regular%') OR (o_comment LIKE '%[^yiu]final%slyly%'))",
+   "est_prefilter": 475000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0595",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%to%about%') OR (l_comment LIKE '%[^ngf]affix%final%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0596",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%deposits%packages%') OR (o_comment LIKE '%[^ncs]even%requests%'))",
+   "est_prefilter": 387500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0630",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%slate%ghost%') OR (p_name LIKE '%green%ghost%') OR (p_name LIKE '%bisque[lhi][lhi]%'))",
+   "est_prefilter": 8336.81,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0632",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%quickly%accounts%') OR (o_comment LIKE '%[^yrn]carefully%slyly%'))",
+   "est_prefilter": 375000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0670",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%lets%unus%') OR (l_comment LIKE '%[^son]multipliers%fi%'))",
+   "est_prefilter": 24994.2,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0691",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%beans%alongside%') OR (l_comment LIKE '%[^olp]ts%boost%'))",
+   "est_prefilter": 674843.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0695",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%patte%doz%') OR (o_comment LIKE '%[^cio]ay%xcuses%'))",
+   "est_prefilter": 12500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0696",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%chartreuse%green%') OR (p_name LIKE '%navajo%green%') OR (p_name LIKE '%brown[tdu][tdu]%'))",
+   "est_prefilter": 5835.76,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0709",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%against%use%') OR (l_comment LIKE '%[^iuy]haggle%al%'))",
+   "est_prefilter": 199954.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0722",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%requests%quickly%') OR (o_comment LIKE '%carefully%quickly%') OR (o_comment LIKE '%blithely[plu][plu]%'))",
+   "est_prefilter": 325000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0736",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%serve%er%') OR (l_comment LIKE '%nto%er%') OR (l_comment LIKE '%ilent[fcp][fcp]%'))",
+   "est_prefilter": 24994.2,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0740",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%requests%regular%') OR (o_comment LIKE '%[^tif]blithely%furiously%'))",
+   "est_prefilter": 400000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0741",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%papaya%tomato%') OR (p_name LIKE '%[^anu]purple%pale%'))",
+   "est_prefilter": 4168.4,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0745",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%dependencies%sly%') OR (l_comment LIKE '%[^noy]re%boost%'))",
+   "est_prefilter": 474890.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0767",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%nments%saute%') OR (o_comment LIKE '%olphins%saute%') OR (o_comment LIKE '%thily[pci][pci]%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0772",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%ular%ab%') OR (l_comment LIKE '%print%ab%') OR (l_comment LIKE '%posits[nur][nur]%'))",
+   "est_prefilter": 49988.4,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0780",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%rose%antique%') OR (p_name LIKE '%[^uon]frosted%brown%'))",
+   "est_prefilter": 4168.4,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0789",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%snow%firebrick%') OR (p_name LIKE '%steel%firebrick%') OR (p_name LIKE '%brown[urh][urh]%'))",
+   "est_prefilter": 3334.72,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0790",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%play%excu%') OR (l_comment LIKE '%[^cya]nt%le%'))",
+   "est_prefilter": 1224720.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0796",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%into%regu%') OR (l_comment LIKE '%[^rue]dep%hagg%'))",
+   "est_prefilter": 199954.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0806",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%final%deposits%') OR (o_comment LIKE '%[^ptn]requests%blithely%'))",
+   "est_prefilter": 437500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0814",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%eans%excu%') OR (l_comment LIKE '%ove%excu%') OR (l_comment LIKE '%ages[coe][coe]%'))",
+   "est_prefilter": 24994.2,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0817",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%ts%according%') OR (l_comment LIKE '%affix%according%') OR (l_comment LIKE '%furiously[nis][nis]%'))",
+   "est_prefilter": 199954.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0827",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%tly%integrat%') OR (o_comment LIKE '%osely%integrat%') OR (o_comment LIKE '%dolp[tlf][tlf]%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0830",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%blithely%even%') OR (o_comment LIKE '%carefully%even%') OR (o_comment LIKE '%slyly[nut][nut]%'))",
+   "est_prefilter": 562500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0832",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%ress%abou%') OR (l_comment LIKE '%ironically%abou%') OR (l_comment LIKE '%acr[lrt][lrt]%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0837",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%tomato%cornsilk%') OR (p_name LIKE '%[^olt]smoke%sandy%'))",
+   "est_prefilter": 3334.72,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0844",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%ac%furious%') OR (l_comment LIKE '%[^nyl]expres%fur%'))",
+   "est_prefilter": 824808.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0845",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%urts%ne%') OR (o_comment LIKE '%bus%ne%') OR (o_comment LIKE '%hoc[sga][sga]%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0862",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%fluff%epitaphs%') OR (l_comment LIKE '%odolites%epitaphs%') OR (l_comment LIKE '%eat[gpl][gpl]%'))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_0879",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%grey%mint%') OR (p_name LIKE '%blush%mint%') OR (p_name LIKE '%light[ina][ina]%'))",
+   "est_prefilter": 1667.36,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1005",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%sublat%') OR (o_comment LIKE '%no%') OR (o_comment LIKE '%ooze%') OR (o_comment LIKE '%mi%') OR (o_comment LIKE '%plat%') OR (o_comment LIKE '%km%') OR (o_comment LIKE '%platelet%') OR (o_comment LIKE '%dar%') OR (o_comment LIKE '%ft%'))",
+   "est_prefilter": 1812500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1009",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "(((o_comment LIKE '%courts%') OR (o_comment LIKE '%sleep%')) AND (o_comment LIKE '%in%') OR (o_comment LIKE '%wake%') OR (o_comment LIKE '%p/c%')) AND (((o_comment LIKE '%#%') OR (o_comment LIKE '%integrate%')) OR (o_comment LIKE '%:%'))",
+   "est_prefilter": 50000.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1010",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%blue%') OR (p_name LIKE '%hot%') OR (p_name LIKE '%purple%') OR (p_name LIKE '%goldenrod%') OR (p_name LIKE '%medium%') OR (p_name LIKE '%bisque%') OR (p_name LIKE '%orange%') OR (p_name LIKE '%metallic%') OR (p_name LIKE '%steel%') OR (p_name LIKE '%azure%') OR (p_name LIKE '%grey%'",
+   "est_prefilter": 1553150.0,
+   "est_regex": 180000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1014",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE N'%ts[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((l_comment LIKE '%accounts%') OR (l_comment LIKE '%instructions%')) OR (l_comment LIKE N'%haggl%[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((l_comment LIKE '%beans%') OR (l_comment LIKE '%to%'",
+   "est_prefilter": 3274240.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1017",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%und%') OR (l_comment LIKE '%slo%'))",
+   "est_prefilter": 974773.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1018",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%ealms%') OR (o_comment LIKE '%ov%')) AND ((o_comment LIKE '%uring%') OR (o_comment LIKE '%duri%')) AND ((o_comment LIKE '%ndle%') OR (o_comment LIKE '%on%') OR (o_comment LIKE '%to%') OR (o_comment LIKE '%at%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1030",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%manent:%\\[besi:%]%' ESCAPE '\\') OR (l_comment LIKE '%ad:%To:%'))",
+   "est_prefilter": 5399880.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1047",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%unwi%') OR (l_comment LIKE '%T/L%') OR (l_comment LIKE '%TL%') OR (l_comment LIKE '%PC%') OR (l_comment LIKE '%entici%') OR (l_comment LIKE '%sentime%') OR (l_comment LIKE '%ls%') OR (l_comment LIKE '%dugout%') OR (l_comment LIKE '%epitaph%') OR (l_comment LIKE N'%losely-in[' + NC",
+   "est_prefilter": 1399670.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1049",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%azure%') OR (p_name LIKE '%thistle%') OR (p_name LIKE '%peru%') OR (p_name LIKE '%white%'))",
+   "est_prefilter": 409337.0,
+   "est_regex": 180000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1053",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%My%') OR (l_comment LIKE '%my%')) AND (((l_comment LIKE '%#%') OR (l_comment LIKE '%ave%')) OR ((l_comment LIKE '%thr%') OR (l_comment LIKE '%omas%')))",
+   "est_prefilter": 2499.42,
+   "est_regex": 5398740.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1056",
+   "table": "lineitem",
+   "column": "l_comment",
+   "prefilter": "((l_comment LIKE '%slyly:%') OR (l_comment LIKE '%regular%'))",
+   "est_prefilter": 7023370.0,
+   "est_regex": 5398740.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1060",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%rosy%') OR (p_name LIKE '%midnight%'))",
+   "est_prefilter": 206753.0,
+   "est_regex": 180000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1065",
+   "table": "part",
+   "column": "p_name",
+   "prefilter": "((p_name LIKE '%lemon:%') OR (p_name LIKE '%sandy:%'))",
+   "est_prefilter": 83.3681,
+   "est_regex": 180000.0,
+   "pf_more_selective": true
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1067",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE '%along%') OR (o_comment LIKE '%around%') OR (o_comment LIKE '%asymptotes%') OR (o_comment LIKE '%according%') OR (o_comment LIKE '%affix%') OR (o_comment LIKE '%sleep%') OR (o_comment LIKE '%re%') OR (o_comment LIKE '%ly%') OR (o_comment LIKE '%al%') OR (o_comment LIKE '%th%') OR (",
+   "est_prefilter": 14962500.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": false
+  },
+  {
+   "ds": "tpch",
+   "qid": "tpch_1076",
+   "table": "orders",
+   "column": "o_comment",
+   "prefilter": "((o_comment LIKE N'%ely%' + NCHAR(10) + N'%') OR (o_comment LIKE N'%afte%' + NCHAR(10) + N'%'))",
+   "est_prefilter": 1250.0,
+   "est_regex": 1350000.0,
+   "pf_more_selective": true
+  }
+ ]
+}

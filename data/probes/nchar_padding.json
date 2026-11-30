@@ -1,0 +1,49 @@
+[
+ {
+  "regex": "REGEXP_LIKE(c, 'abc$')",
+  "like": "c LIKE '%abc'",
+  "regex_rows": [],
+  "like_rows": [],
+  "agree": true
+ },
+ {
+  "regex": "REGEXP_LIKE(c, '^abc$')",
+  "like": "c LIKE 'abc'",
+  "regex_rows": [],
+  "like_rows": [],
+  "agree": true
+ },
+ {
+  "regex": "REGEXP_LIKE(c, 'abc ')",
+  "like": "c LIKE '%abc %'",
+  "regex_rows": [
+   1,
+   2
+  ],
+  "like_rows": [
+   1,
+   2
+  ],
+  "agree": true
+ },
+ {
+  "regex": "REGEXP_LIKE(c, '^abc')",
+  "like": "c LIKE 'abc%'",
+  "regex_rows": [
+   1,
+   3
+  ],
+  "like_rows": [
+   1,
+   3
+  ],
+  "agree": true
+ },
+ {
+  "regex": "REGEXP_LIKE(c, 'c.$')",
+  "like": "c LIKE '%c_'",
+  "regex_rows": [],
+  "like_rows": [],
+  "agree": true
+ }
+]

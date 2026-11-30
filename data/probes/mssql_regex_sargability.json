@@ -1,0 +1,37 @@
+{
+ "REGEXP_LIKE anchored  '^quickly'": {
+  "est_rows": 1350000.0,
+  "subtree_cost": 287.446,
+  "ops": [
+   "Parallelism",
+   "Table Scan"
+  ]
+ },
+ "REGEXP_LIKE anchored+quantifier": {
+  "est_rows": 1350000.0,
+  "subtree_cost": 287.446,
+  "ops": [
+   "Parallelism",
+   "Table Scan"
+  ]
+ },
+ "REGEXP_LIKE unanchored": {
+  "est_rows": 1350000.0,
+  "subtree_cost": 287.446,
+  "ops": [
+   "Parallelism",
+   "Table Scan"
+  ]
+ },
+ "LIKE prefix (known sargable)": {
+  "est_rows": 37500.0,
+  "subtree_cost": 118.042,
+  "ops": [
+   "Parallelism",
+   "Nested Loops",
+   "Compute Scalar",
+   "Index Seek",
+   "RID Lookup"
+  ]
+ }
+}

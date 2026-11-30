@@ -1,0 +1,275 @@
+[
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x\\p{L}y",
+  "status": "complete",
+  "rewrite_chars": 994,
+  "original": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "A (L)"
+  ],
+  "lost": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)"
+  ],
+  "extra": []
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x\\p{Nd}y",
+  "status": "complete",
+  "rewrite_chars": 129,
+  "original": [
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "5 (Nd)"
+  ],
+  "lost": [
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)"
+  ],
+  "extra": []
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x\\p{So}y",
+  "status": "complete",
+  "rewrite_chars": 290,
+  "original": [
+   "U+1F600 GRINNING FACE (So)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [
+   "U+1F600 GRINNING FACE (So)"
+  ],
+  "extra": []
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "\\p{So}",
+  "status": "complete",
+  "rewrite_chars": 288,
+  "original": [
+   "U+1F600 GRINNING FACE (So)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [
+   "U+1F600 GRINNING FACE (So)"
+  ],
+  "extra": []
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x\\P{L}y",
+  "status": "complete",
+  "rewrite_chars": 995,
+  "original": [
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)",
+   "5 (Nd)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)"
+  ],
+  "extra": []
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x[^a-z]y",
+  "status": "complete",
+  "rewrite_chars": 22,
+  "original": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)",
+   "A (L)",
+   "5 (Nd)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)"
+  ],
+  "extra": []
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x.y",
+  "status": "complete",
+  "rewrite_chars": 37,
+  "original": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)",
+   "A (L)",
+   "5 (Nd)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)"
+  ],
+  "extra": []
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x..y",
+  "status": "complete",
+  "rewrite_chars": 58,
+  "original": [],
+  "lost": [],
+  "extra": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)"
+  ]
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x[^a-z]{2}y",
+  "status": "complete",
+  "rewrite_chars": 28,
+  "original": [],
+  "lost": [],
+  "extra": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)"
+  ]
+ },
+ {
+  "mode": "BMP-only (as measured)",
+  "pattern": "x[0-9]y",
+  "status": "complete",
+  "rewrite_chars": 21,
+  "original": [
+   "5 (Nd)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x\\p{L}y",
+  "status": "partial",
+  "rewrite_chars": 72,
+  "original": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "A (L)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x\\p{Nd}y",
+  "status": "partial",
+  "rewrite_chars": 73,
+  "original": [
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "5 (Nd)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x\\p{So}y",
+  "status": "partial",
+  "rewrite_chars": 73,
+  "original": [
+   "U+1F600 GRINNING FACE (So)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "\\p{So}",
+  "status": "partial",
+  "rewrite_chars": 65,
+  "original": [
+   "U+1F600 GRINNING FACE (So)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x\\P{L}y",
+  "status": "partial",
+  "rewrite_chars": 72,
+  "original": [
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)",
+   "5 (Nd)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x[^a-z]y",
+  "status": "partial",
+  "rewrite_chars": 73,
+  "original": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)",
+   "A (L)",
+   "5 (Nd)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x.y",
+  "status": "partial",
+  "rewrite_chars": 68,
+  "original": [
+   "U+1D400 MATHEMATICAL BOLD CAPITAL A (L)",
+   "U+1D7CE MATHEMATICAL BOLD DIGIT ZERO (Nd)",
+   "U+1F600 GRINNING FACE (So)",
+   "A (L)",
+   "5 (Nd)",
+   "U+00A9 COPYRIGHT SIGN (So)"
+  ],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x..y",
+  "status": "partial",
+  "rewrite_chars": 95,
+  "original": [],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x[^a-z]{2}y",
+  "status": "partial",
+  "rewrite_chars": 102,
+  "original": [],
+  "lost": [],
+  "extra": []
+ },
+ {
+  "mode": "supplementary flag on",
+  "pattern": "x[0-9]y",
+  "status": "complete",
+  "rewrite_chars": 21,
+  "original": [
+   "5 (Nd)"
+  ],
+  "lost": [],
+  "extra": []
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "postgres": {
+  "n": 8013,
+  "complete": 10.108573567952078,
+  "partial": 51.878197928366404,
+  "none": 37.913390740047426,
+  "timeout": 0.09983776363409459,
+  "declined": 0.0
+ },
+ "sqlserver, column may hold a newline": {
+  "n": 8013,
+  "complete": 4.355422438537377,
+  "partial": 57.09472107824785,
+  "none": 38.48745788094347,
+  "timeout": 0.062398602271309125,
+  "declined": 0.0
+ },
+ "sqlserver, newline-free column": {
+  "n": 8013,
+  "complete": 10.108573567952078,
+  "partial": 51.878197928366404,
+  "none": 37.913390740047426,
+  "timeout": 0.09983776363409459,
+  "declined": 0.0
+ }
+}

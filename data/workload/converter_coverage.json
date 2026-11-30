@@ -1,0 +1,40 @@
+{
+ "branch_cap": 10000,
+ "per_source": {
+  "regex101 / HuggingFace (community)": {
+   "partial": 3232,
+   "complete": 2214,
+   "re2-rejects": 2045,
+   "impossible": 409,
+   "impossible, engine rejects": 143,
+   "partial, engine rejects": 46,
+   "complete, engine rejects": 14
+  },
+  "n-gram paper: Enron": {
+   "partial": 64,
+   "complete": 30,
+   "impossible": 9
+  },
+  "n-gram paper: Webpages": {
+   "partial": 9,
+   "complete": 1
+  },
+  "StructuredRegex benchmark": {
+   "complete": 3351,
+   "partial": 170,
+   "re2-rejects": 3
+  }
+ },
+ "combined": {
+  "partial": 3475,
+  "complete": 5596,
+  "re2-rejects": 2048,
+  "impossible": 418,
+  "impossible, engine rejects": 143,
+  "partial, engine rejects": 46,
+  "complete, engine rejects": 14
+ },
+ "n": 11537,
+ "rewritable": 9071,
+ "rewritable_pct": 78.6
+}

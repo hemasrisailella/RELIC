@@ -1,0 +1,25 @@
+{
+ "plans_operators": 49005,
+ "scan_regex_per_row": [
+  1.1007686274509804e-06,
+  1.1007686274509804e-06,
+  1.1007686274509804e-06
+ ],
+ "scan_like_per_row": [
+  1.1007686274509804e-06,
+  1.1007686274509804e-06
+ ],
+ "filter_regex_per_row": [
+  8.800004061449734e-07,
+  8.800005508178767e-07,
+  8.800007495970916e-07
+ ],
+ "filter_one_like_per_row": 8.8e-07,
+ "filter_or_model": "(2.8 + 7.0 n) x 1e-7 per row",
+ "filter_or_exact_share": 0.999828060522696,
+ "filter_or_n": 11632,
+ "max_like_terms": 3840,
+ "or_near500_terms": 486,
+ "or_near500_ratio_to_one_like": 386.9093936717074,
+ "or_max_ratio_to_one_like": 3054.8655706290724
+}

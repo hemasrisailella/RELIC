@@ -1,0 +1,28 @@
+{
+ "note": "not a workload query; estimates from the statistics recorded in stats_at_compile",
+ "row": {
+  "qid": "extra_prosite_RKF_MP",
+  "dataset": "prosite",
+  "table": "protein_seq",
+  "column": "sequence",
+  "pattern": "[RK]F|MP",
+  "rows": 100000,
+  "actual": 68965,
+  "regex_est": 9000.0,
+  "like_est": 30252.1,
+  "regex_disp": 9000,
+  "like_disp": 30252,
+  "rewrite": "select * from protein_seq where (sequence LIKE N'%[RK]F%') OR (sequence LIKE N'%MP%')",
+  "orig_stmt": "DECLARE @c0 NVARCHAR(max); SELECT @c0=[sequence] FROM [protein_seq] WITH (INDEX(0)) where regexp_like(sequence,N'[RK]F|MP');",
+  "rw_stmt": "DECLARE @c0 NVARCHAR(max); SELECT @c0=[sequence] FROM [protein_seq] WITH (INDEX(0)) where (sequence LIKE N'%[RK]F%') OR (sequence LIKE N'%MP%');",
+  "stats_at_compile": [
+   {
+    "name": "_WA_Sys_00000001_49C3F6B7",
+    "rows": 100000,
+    "rows_sampled": 100000,
+    "last_updated": "2026-11-28 19:15:21"
+   }
+  ],
+  "compiled": "2026-11-28 21:16:28"
+ }
+}

@@ -1,0 +1,192 @@
+{
+  "prosite.protein_seq.sequence": {
+    "reltuples": 100000.0,
+    "avg_len": 457.98664,
+    "max_len": 9036,
+    "alphabet": 22,
+    "char_entropy": 4.1535262908479895,
+    "n_distinct": 97080.0,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "bird.bird_text.content": {
+    "reltuples": 98487.0,
+    "avg_len": 306.61158325464277,
+    "max_len": 8000,
+    "alphabet": 153,
+    "char_entropy": 4.934851402767976,
+    "n_distinct": 94744.49399999999,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "webpages.pages.content": {
+    "reltuples": 53362.0,
+    "avg_len": 5205.312394587909,
+    "max_len": 20012,
+    "alphabet": 2654,
+    "char_entropy": 5.24415918633278,
+    "n_distinct": 52401.484,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "dsb.item.i_item_desc": {
+    "reltuples": 101978.0,
+    "avg_len": 101.05016120787953,
+    "max_len": 200,
+    "alphabet": 55,
+    "char_entropy": 4.424973307081809,
+    "n_distinct": 76259.1484,
+    "null_frac": 0.00241228500264763,
+    "n_sample": 5000
+  },
+  "tpcds.item.i_item_desc": {
+    "reltuples": 102000.0,
+    "avg_len": 100.49475649909087,
+    "max_len": 200,
+    "alphabet": 55,
+    "char_entropy": 4.423112396673025,
+    "n_distinct": 75357.6,
+    "null_frac": 0.0025,
+    "n_sample": 5000
+  },
+  "tpcds.customer.c_last_name": {
+    "reltuples": 500000.0,
+    "avg_len": 30.0,
+    "max_len": 30,
+    "alphabet": 34,
+    "char_entropy": 1.5922685201088438,
+    "n_distinct": 10000.0,
+    "null_frac": 0.035034,
+    "n_sample": 5000
+  },
+  "tpcds.item.i_product_name": {
+    "reltuples": 102000.0,
+    "avg_len": 50.0,
+    "max_len": 50,
+    "alphabet": 17,
+    "char_entropy": 2.4206298965504596,
+    "n_distinct": 102000.0,
+    "null_frac": 0.0024411764705882352,
+    "n_sample": 5000
+  },
+  "tpcds.customer.c_email_address": {
+    "reltuples": 500000.0,
+    "avg_len": 50.0,
+    "max_len": 50,
+    "alphabet": 65,
+    "char_entropy": 4.004416557818683,
+    "n_distinct": 500000.0,
+    "null_frac": 0.035074,
+    "n_sample": 5000
+  },
+  "enron.emails.body": {
+    "reltuples": 517401.0,
+    "avg_len": 1492.702992456528,
+    "max_len": 10000,
+    "alphabet": 97,
+    "char_entropy": 5.090705805174917,
+    "n_distinct": 506121.6582,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "enron.emails.subject": {
+    "reltuples": 517401.0,
+    "avg_len": 28.437635412378405,
+    "max_len": 261,
+    "alphabet": 93,
+    "char_entropy": 5.197671328446372,
+    "n_distinct": 434513.3598,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "dblp.dblp_large.title": {
+    "reltuples": 1614200.0,
+    "avg_len": 68.64990893321769,
+    "max_len": 666,
+    "alphabet": 92,
+    "char_entropy": 4.74889256525994,
+    "n_distinct": 1612262.96,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "dblp.dblp_large.authors": {
+    "reltuples": 1614200.0,
+    "avg_len": 38.112163920208154,
+    "max_len": 1965,
+    "alphabet": 95,
+    "char_entropy": 5.002273684281131,
+    "n_distinct": 1528324.56,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "us_acc.us_accidents.description": {
+    "reltuples": 7728394.0,
+    "avg_len": 68.83715545374334,
+    "max_len": 679,
+    "alphabet": 76,
+    "char_entropy": 4.832755075420986,
+    "n_distinct": 7660384.1328,
+    "null_frac": 6.469649451102002e-07,
+    "n_sample": 5000
+  },
+  "imdb.title_basics.primarytitle": {
+    "reltuples": 12687304.0,
+    "avg_len": 20.031830324235944,
+    "max_len": 482,
+    "alphabet": 112,
+    "char_entropy": 5.1458191562424,
+    "n_distinct": 11121690.6864,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "imdb.name_basics.primaryname": {
+    "reltuples": 15542711.0,
+    "avg_len": 13.52149109719068,
+    "max_len": 105,
+    "alphabet": 83,
+    "char_entropy": 4.879029949276163,
+    "n_distinct": 15396609.5166,
+    "null_frac": 5.726156781786652e-06,
+    "n_sample": 5000
+  },
+  "tpch.lineitem.l_comment": {
+    "reltuples": 59986052.0,
+    "avg_len": 26.50119734500947,
+    "max_len": 43,
+    "alphabet": 35,
+    "char_entropy": 4.269717974821533,
+    "n_distinct": 31084772.1464,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "tpch.orders.o_comment": {
+    "reltuples": 15000000.0,
+    "avg_len": 48.4923682,
+    "max_len": 78,
+    "alphabet": 35,
+    "char_entropy": 4.259597465382921,
+    "n_distinct": 13872000.0,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "tpch.part.p_name": {
+    "reltuples": 2000000.0,
+    "avg_len": 32.747832,
+    "max_len": 51,
+    "alphabet": 26,
+    "char_entropy": 4.283742882646752,
+    "n_distinct": 2000000.0,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  },
+  "tpch.customer.c_phone": {
+    "reltuples": 1500000.0,
+    "avg_len": 15.0,
+    "max_len": 15,
+    "alphabet": 11,
+    "char_entropy": 3.3120497454834688,
+    "n_distinct": 1499700.0,
+    "null_frac": 0.0,
+    "n_sample": 5000
+  }
+}

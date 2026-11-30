@@ -1,0 +1,62 @@
+__pycache__/
+*.pyc
+# credentials: copy src/relic/config.example.ini, never commit the copy
+src/relic/config.ini
+src/relic_verify/
+relic_pipeline.log
+*.log
+# unpacked from data/large/ by experiments/setup/unpack_large_data.py
+data/campaign/plans/
+data/gate/stack/cards_*
+data/gate/column_samples/
+# the papers' sources stay out of the repository for now
+paper/
+# the cap experiments (LIKE-count cap, expansion-width cap, the gate's LIKE-term cap scan, the cap example) are not
+# part of the repository; data/overhead holds the uncapped run only
+experiments/overhead/like_cap.py
+experiments/overhead/run_cap_sweep_like.sh
+experiments/overhead/run_cap_sweep_expansion.sh
+experiments/overhead/check_capped_soundness.py
+experiments/overhead/find_cap_changed_queries.py
+experiments/overhead/figure_caps.py
+experiments/gate/scan_like_term_caps.py
+experiments/optimizer_probes/44_cap_example.py
+data/overhead/likecap*/
+data/overhead/cap[0-9]*/
+data/overhead/like_cap_soundness.json
+data/overhead/overhead_caps_summary.json
+data/overhead/soundness_parts/
+data/overhead/smoke*/
+data/overhead/overhead_summary.xgb_gate.json
+data/gate/like_term_cap_scan.json
+data/probes/cap_example.json
+# the repository carries the pipeline and its experimental data, not the material for re-checking the papers
+data/motivation/
+data/protocol_checks/
+data/setup/
+data/analysis/
+data/correctness/
+experiments/correctness/
+experiments/analysis/
+experiments/motivation/
+experiments/paper_claims/
+experiments/reproduce_paper.sh
+# the scripts that only write the papers' tables and figures (paper/ is not in the repository)
+experiments/gate/figure_gate_boxplot.py
+experiments/gate/table_feature_ablation.py
+experiments/baselines/table_blare.py
+experiments/overhead/table_overhead.py
+# the LLM-rewrite recheck needs src/relic_verify/, which is not in the repository
+experiments/optimizer_probes/10_llm_rewrite_recheck.py
+# probes 16 and 17 pick their queries from an earlier campaign that is not in the repository (their outputs are)
+experiments/optimizer_probes/16_conjunct_placement.py
+experiments/optimizer_probes/17_regexp_selectivity_hints.py
+# experiments/setup/: the engine checks stay out; the pipeline needs the T-SQL helpers, the LFS unpacking, the
+# dataset loading and the generator of the converter's Unicode classes, so those are kept
+experiments/setup/*
+!experiments/setup/tsql_compat.py
+!experiments/setup/unpack_large_data.py
+!experiments/setup/migrate_postgres_to_sqlserver.py
+!experiments/setup/narrow_and_index_columns.py
+!experiments/setup/build_unicode_classes.py
+!experiments/setup/re2_unicode_names.txt

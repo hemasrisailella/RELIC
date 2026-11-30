@@ -1,0 +1,174 @@
+{
+ "stage2": {
+  "prosite_1002": {
+   "status": "partial",
+   "mechanism": "case",
+   "total_ms": 7698.9,
+   "compiles": 3,
+   "compile_wall_ms": 7678.4,
+   "log": [
+    {
+     "sql": "SELECT * FROM [protein_seq] WHERE (sequence LIKE N'%[A-Z][ACDEFGHIKLMNPQRSTVWY]%L%T%[A-Z][A-Z]%') AND REGEXP_LIKE(sequence, N'(([A-Z][ACDEFGHIKLMNPQRSTVWY](.){0,10}))?(([A-Z]\\.?){1,2}\\s+)?([A-Z][ACDEFGHIKLMNPQRSTVWY](.){0,20}([PR].(.){1,8})?[ACDEFGHIKLMNPQRSTVWY]{0,2}\\s*[L]\\s*)(([A-Z](.){1,20}\\s*){1",
+     "wall_ms": 2583.9,
+     "server_ms": 2566
+    },
+    {
+     "sql": "SELECT * FROM [protein_seq] WHERE CASE WHEN ((sequence LIKE N'%[A-Z][ACDEFGHIKLMNPQRSTVWY]%L%T%[A-Z][A-Z]%')) THEN (CASE WHEN (REGEXP_LIKE(sequence, N'(([A-Z][ACDEFGHIKLMNPQRSTVWY](.){0,10}))?(([A-Z]\\.?){1,2}\\s+)?([A-Z][ACDEFGHIKLMNPQRSTVWY](.){0,20}([PR].(.){1,8})?[ACDEFGHIKLMNPQRSTVWY]{0,2}\\s*[L]\\",
+     "wall_ms": 2566.2,
+     "server_ms": 2563
+    },
+    {
+     "sql": "SELECT * FROM (SELECT * FROM protein_seq WHERE (sequence LIKE N'%[A-Z][ACDEFGHIKLMNPQRSTVWY]%L%T%[A-Z][A-Z]%') ORDER BY (SELECT NULL) OFFSET 0 ROWS) _pf WHERE REGEXP_LIKE(sequence, N'(([A-Z][ACDEFGHIKLMNPQRSTVWY](.){0,10}))?(([A-Z]\\.?){1,2}\\s+)?([A-Z][ACDEFGHIKLMNPQRSTVWY](.){0,20}([PR].(.){1,8})?[A",
+     "wall_ms": 2528.3,
+     "server_ms": 2524
+    }
+   ]
+  },
+  "prosite_1067": {
+   "status": "partial",
+   "mechanism": "plain",
+   "total_ms": 1998.0,
+   "compiles": 3,
+   "compile_wall_ms": 1995.7,
+   "log": [
+    {
+     "sql": "SELECT * FROM [protein_seq] WHERE ((sequence LIKE N'%VAK%') OR (sequence LIKE N'%EKE%') OR (sequence LIKE N'%TLK%') OR (sequence LIKE N'%GKS%') OR (sequence LIKE N'%QGL%') OR (sequence LIKE N'%GLL%') OR (sequence LIKE N'%VAA%') OR (sequence LIKE N'%DGS%') OR (sequence LIKE N'%GVD%') OR (sequence LIK",
+     "wall_ms": 539.5,
+     "server_ms": 534
+    },
+    {
+     "sql": "SELECT * FROM [protein_seq] WHERE CASE WHEN (((sequence LIKE N'%VAK%') OR (sequence LIKE N'%EKE%') OR (sequence LIKE N'%TLK%') OR (sequence LIKE N'%GKS%') OR (sequence LIKE N'%QGL%') OR (sequence LIKE N'%GLL%') OR (sequence LIKE N'%VAA%') OR (sequence LIKE N'%DGS%') OR (sequence LIKE N'%GVD%') OR (s",
+     "wall_ms": 933.2,
+     "server_ms": 929
+    },
+    {
+     "sql": "SELECT * FROM (SELECT * FROM protein_seq WHERE ((sequence LIKE N'%VAK%') OR (sequence LIKE N'%EKE%') OR (sequence LIKE N'%TLK%') OR (sequence LIKE N'%GKS%') OR (sequence LIKE N'%QGL%') OR (sequence LIKE N'%GLL%') OR (sequence LIKE N'%VAA%') OR (sequence LIKE N'%DGS%') OR (sequence LIKE N'%GVD%') OR ",
+     "wall_ms": 523.0,
+     "server_ms": 518
+    }
+   ]
+  },
+  "dsb_1014": {
+   "status": "partial",
+   "mechanism": "case",
+   "total_ms": 1335.6,
+   "compiles": 3,
+   "compile_wall_ms": 1324.7,
+   "log": [
+    {
+     "sql": "SELECT * FROM [item] WHERE ((i_item_desc LIKE N'%sure[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE N'%yet%') OR (i_item_desc LIKE N'%therefore%')) OR (i_item_desc LIKE N'%ca%[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE N'%say",
+     "wall_ms": 385.3,
+     "server_ms": 378
+    },
+    {
+     "sql": "SELECT * FROM [item] WHERE CASE WHEN (((i_item_desc LIKE N'%sure[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE N'%yet%') OR (i_item_desc LIKE N'%therefore%')) OR (i_item_desc LIKE N'%ca%[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc ",
+     "wall_ms": 763.0,
+     "server_ms": 663
+    },
+    {
+     "sql": "SELECT * FROM (SELECT * FROM item WHERE ((i_item_desc LIKE N'%sure[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_desc LIKE N'%yet%') OR (i_item_desc LIKE N'%therefore%')) OR (i_item_desc LIKE N'%ca%[' + NCHAR(9) + NCHAR(10) + NCHAR(12) + NCHAR(13) + N' ]%') AND ((i_item_des",
+     "wall_ms": 176.4,
+     "server_ms": 170
+    }
+   ]
+  },
+  "webpages_1002": {
+   "status": "partial",
+   "mechanism": "plain",
+   "total_ms": 28.9,
+   "compiles": 3,
+   "compile_wall_ms": 17.5,
+   "log": [
+    {
+     "sql": "SELECT * FROM [pages] WHERE (content LIKE N'%[0123abcdefghiklmnoprstuvwy][a-z]%n%c%[0123abcdefghiklmnoprstuvwy][0123abcdefghiklmnoprstuvwy]%') AND REGEXP_LIKE(content, N'(([0123abcdefghiklmnoprstuvwy][a-z](.){0,10}))?(([0123abcdefghiklmnoprstuvwy]\\.?){1,2}\\s+)?([0123abcdefghiklmnoprstuvwy][a-z](.){0",
+     "wall_ms": 8.2,
+     "server_ms": 5
+    },
+    {
+     "sql": "SELECT * FROM [pages] WHERE CASE WHEN ((content LIKE N'%[0123abcdefghiklmnoprstuvwy][a-z]%n%c%[0123abcdefghiklmnoprstuvwy][0123abcdefghiklmnoprstuvwy]%')) THEN (CASE WHEN (REGEXP_LIKE(content, N'(([0123abcdefghiklmnoprstuvwy][a-z](.){0,10}))?(([0123abcdefghiklmnoprstuvwy]\\.?){1,2}\\s+)?([0123abcdefgh",
+     "wall_ms": 4.0,
+     "server_ms": 2
+    },
+    {
+     "sql": "SELECT * FROM (SELECT * FROM pages WHERE (content LIKE N'%[0123abcdefghiklmnoprstuvwy][a-z]%n%c%[0123abcdefghiklmnoprstuvwy][0123abcdefghiklmnoprstuvwy]%') ORDER BY (SELECT NULL) OFFSET 0 ROWS) _pf WHERE REGEXP_LIKE(content, N'(([0123abcdefghiklmnoprstuvwy][a-z](.){0,10}))?(([0123abcdefghiklmnoprstu",
+     "wall_ms": 5.3,
+     "server_ms": 3
+    }
+   ]
+  }
+ },
+ "probes": [
+  {
+   "probe": "LIKE alone",
+   "rep": 0,
+   "wall_ms": 2495.1,
+   "server_ms": 2487
+  },
+  {
+   "probe": "LIKE alone",
+   "rep": 1,
+   "wall_ms": 2582.1,
+   "server_ms": 2580
+  },
+  {
+   "probe": "REGEXP alone",
+   "rep": 0,
+   "wall_ms": 4.5,
+   "server_ms": 1
+  },
+  {
+   "probe": "REGEXP alone",
+   "rep": 1,
+   "wall_ms": 2.8,
+   "server_ms": 1
+  },
+  {
+   "probe": "LIKE, classes as _",
+   "rep": 0,
+   "wall_ms": 1198.8,
+   "server_ms": 1197
+  },
+  {
+   "probe": "LIKE, classes as _",
+   "rep": 1,
+   "wall_ms": 1119.8,
+   "server_ms": 1118
+  },
+  {
+   "probe": "LIKE, one class",
+   "rep": 0,
+   "wall_ms": 736.5,
+   "server_ms": 735
+  },
+  {
+   "probe": "LIKE, one class",
+   "rep": 1,
+   "wall_ms": 736.7,
+   "server_ms": 735
+  },
+  {
+   "probe": "LIKE, no classes",
+   "rep": 0,
+   "wall_ms": 27.7,
+   "server_ms": 26
+  },
+  {
+   "probe": "LIKE, no classes",
+   "rep": 1,
+   "wall_ms": 27.6,
+   "server_ms": 26
+  },
+  {
+   "probe": "LIKE AND REGEXP",
+   "rep": 0,
+   "wall_ms": 2496.0,
+   "server_ms": 2494
+  },
+  {
+   "probe": "LIKE AND REGEXP",
+   "rep": 1,
+   "wall_ms": 2498.7,
+   "server_ms": 2497
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "applied": "2026-11-28 19:15:36",
+ "statements": [
+  {
+   "dataset": "bird",
+   "table": "bird_text",
+   "stat": "_WA_Sys_00000003_48CFD27E",
+   "column": "content",
+   "seconds": 0.5,
+   "sql": "UPDATE STATISTICS [bird_text] ([_WA_Sys_00000003_48CFD27E]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "dblp",
+   "table": "dblp_large",
+   "stat": "_WA_Sys_00000003_48CFD27E",
+   "column": "title",
+   "seconds": 3.4,
+   "sql": "UPDATE STATISTICS [dblp_large] ([_WA_Sys_00000003_48CFD27E]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "enron",
+   "table": "emails",
+   "stat": "_WA_Sys_00000001_48CFD27E",
+   "column": "subject",
+   "seconds": 1.0,
+   "sql": "UPDATE STATISTICS [emails] ([_WA_Sys_00000001_48CFD27E]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "imdb",
+   "table": "name_basics",
+   "stat": "_WA_Sys_00000002_48CFD27E",
+   "column": "primaryname",
+   "seconds": 10.6,
+   "sql": "UPDATE STATISTICS [name_basics] ([_WA_Sys_00000002_48CFD27E]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "imdb",
+   "table": "title_basics",
+   "stat": "_WA_Sys_00000003_49C3F6B7",
+   "column": "primarytitle",
+   "seconds": 9.1,
+   "sql": "UPDATE STATISTICS [title_basics] ([_WA_Sys_00000003_49C3F6B7]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "prosite",
+   "table": "protein_seq",
+   "stat": "_WA_Sys_00000001_49C3F6B7",
+   "column": "sequence",
+   "seconds": 2.1,
+   "sql": "UPDATE STATISTICS [protein_seq] ([_WA_Sys_00000001_49C3F6B7]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "tpcds",
+   "table": "customer",
+   "stat": "ix_customer_c_email_address",
+   "column": "c_email_address",
+   "seconds": 0.9,
+   "sql": "UPDATE STATISTICS [customer] ([ix_customer_c_email_address]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "tpcds",
+   "table": "customer",
+   "stat": "ix_customer_c_last_name",
+   "column": "c_last_name",
+   "seconds": 0.6,
+   "sql": "UPDATE STATISTICS [customer] ([ix_customer_c_last_name]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "tpcds",
+   "table": "item",
+   "stat": "ix_item_i_item_desc",
+   "column": "i_item_desc",
+   "seconds": 0.4,
+   "sql": "UPDATE STATISTICS [item] ([ix_item_i_item_desc]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "tpcds",
+   "table": "item",
+   "stat": "ix_item_i_product_name",
+   "column": "i_product_name",
+   "seconds": 0.2,
+   "sql": "UPDATE STATISTICS [item] ([ix_item_i_product_name]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "us_acc",
+   "table": "us_accidents",
+   "stat": "_WA_Sys_0000000B_48CFD27E",
+   "column": "description",
+   "seconds": 10.7,
+   "sql": "UPDATE STATISTICS [us_accidents] ([_WA_Sys_0000000B_48CFD27E]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  },
+  {
+   "dataset": "webpages",
+   "table": "pages",
+   "stat": "_WA_Sys_00000001_48CFD27E",
+   "column": "content",
+   "seconds": 2.3,
+   "sql": "UPDATE STATISTICS [pages] ([_WA_Sys_00000001_48CFD27E]) WITH FULLSCAN, PERSIST_SAMPLE_PERCENT = ON"
+  }
+ ]
+}

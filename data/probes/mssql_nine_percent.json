@@ -1,0 +1,42 @@
+{
+ "tpch_10gb.lineitem.l_comment": {
+  "rows": 59986052,
+  "regexp_est": 5398740.0,
+  "like_est": 2499.42
+ },
+ "tpch_10gb.orders.o_comment": {
+  "rows": 15000000,
+  "regexp_est": 1350000.0,
+  "like_est": 1250.0
+ },
+ "us_acc.us_accidents.description": {
+  "rows": 7728394,
+  "regexp_est": 695555.0,
+  "like_est": 644.57
+ },
+ "imdb.name_basics.primaryname": {
+  "rows": 15542711,
+  "regexp_est": 1398840.0,
+  "like_est": 647.074
+ },
+ "dblp.dblp_large.title": {
+  "rows": 1614200,
+  "regexp_est": 145278.0,
+  "like_est": 134.517
+ },
+ "enron.emails.subject": {
+  "rows": 517401,
+  "regexp_est": 46566.1,
+  "like_est": 21.389
+ },
+ "prosite.protein_seq.sequence": {
+  "rows": 100000,
+  "regexp_est": 9000.0,
+  "like_est": 11.7096
+ },
+ "bird.bird_text.content": {
+  "rows": 98487,
+  "regexp_est": 8863.83,
+  "like_est": 9.6936
+ }
+}

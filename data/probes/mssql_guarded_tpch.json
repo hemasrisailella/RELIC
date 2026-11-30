@@ -1,0 +1,2972 @@
+[
+ {
+  "qid": "tpch_0334",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "^.*[abcdefghijklmnopqrstuvwxyz].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398740.0,
+   "cost": 1186.95,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398740.0,
+   "cost": 1186.95,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1178.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1178.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1184.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1184.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0335",
+  "table": "part",
+  "column": "p_name",
+  "regex": "^.*[abcdefghijklmnopqrstuvwyz].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.2874,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.2874,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.0124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.0124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.2124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.2124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0336",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "^.*[a-z].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398740.0,
+   "cost": 1186.95,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398740.0,
+   "cost": 1186.95,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1178.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1178.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1184.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398520.0,
+   "cost": 1184.7,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0337",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "^[a-z].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 288.499,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 288.499,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 286.436,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 286.436,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1050170.0,
+   "cost": 287.739,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1050170.0,
+   "cost": 287.739,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0340",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "^.*[a-z]$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1158750.0,
+   "cost": 288.535,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1158750.0,
+   "cost": 288.535,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1158750.0,
+   "cost": 286.473,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1158750.0,
+   "cost": 286.473,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1073540.0,
+   "cost": 287.789,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1073540.0,
+   "cost": 287.789,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0344",
+  "table": "part",
+  "column": "p_name",
+  "regex": "^(?:S|v).*$",
+  "plain_windex": {
+   "seek": true,
+   "index_scan": false,
+   "index": "[ix_part_p_name]",
+   "parallel": true,
+   "est_rows": 6502.71,
+   "cost": 20.6066,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Seek -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 6502.71,
+   "cost": 49.8412,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_part_p_name]",
+   "parallel": true,
+   "est_rows": 1950.81,
+   "cost": 22.558,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1950.81,
+   "cost": 49.5545,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": true,
+   "index_scan": false,
+   "index": "[ix_part_p_name]",
+   "parallel": false,
+   "est_rows": 203.089,
+   "cost": 0.923362,
+   "residual_parallel": false,
+   "ops": "Nested Loops -> Compute Scalar -> Index Seek -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 203.089,
+   "cost": 49.75,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0347",
+  "table": "part",
+  "column": "p_name",
+  "regex": "^.*(?:y|b).*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 159598.0,
+   "cost": 50.2349,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 159598.0,
+   "cost": 50.2349,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 141509.0,
+   "cost": 49.9134,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 141509.0,
+   "cost": 49.9134,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 125470.0,
+   "cost": 50.0721,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 125470.0,
+   "cost": 50.0721,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0348",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "^[abcdefghijklmnopqrstuvwxyz].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 288.499,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 288.499,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 286.436,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1141880.0,
+   "cost": 286.436,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1050170.0,
+   "cost": 287.739,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1050170.0,
+   "cost": 287.739,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0349",
+  "table": "part",
+  "column": "p_name",
+  "regex": "^.*[abcdefghijklmnopqrstuvwyz]$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.2874,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.2874,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.0124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.0124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.2124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 179993.0,
+   "cost": 50.2124,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0350",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "^[aceilnortu].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 4086380.0,
+   "cost": 1183.42,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 4086380.0,
+   "cost": 1183.42,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3093030.0,
+   "cost": 1172.49,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3093030.0,
+   "cost": 1172.49,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2341150.0,
+   "cost": 1176.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2341150.0,
+   "cost": 1176.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0361",
+  "table": "part",
+  "column": "p_name",
+  "regex": "\\#\\[.*(cream|medium|cyan|goldenrod).*\\((.*)\\)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.8374,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.8374,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 29174.4,
+   "cost": 49.6245,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 29174.4,
+   "cost": 49.6245,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 11745.4,
+   "cost": 50.3297,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 11745.4,
+   "cost": 50.3297,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0369",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "^(.*)$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1350000.0,
+   "cost": 288.946,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1350000.0,
+   "cost": 288.946,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 286.883,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 286.883,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 288.383,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 288.383,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0381",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "^<?(.*?)>?$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1350000.0,
+   "cost": 293.071,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1350000.0,
+   "cost": 293.071,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 286.883,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 286.883,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 292.508,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1349890.0,
+   "cost": 292.508,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0397",
+  "table": "part",
+  "column": "p_name",
+  "regex": "\\[(.*?)\\]",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 16200.0,
+   "cost": 49.5912,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 16200.0,
+   "cost": 49.5912,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_part_p_name]",
+   "parallel": true,
+   "est_rows": 4860.0,
+   "cost": 31.864,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 4860.0,
+   "cost": 49.762,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0403",
+  "table": "part",
+  "column": "p_name",
+  "regex": "\\[(.*?)\\](\\(.*?\\))",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 16200.0,
+   "cost": 49.5912,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 16200.0,
+   "cost": 49.5912,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_part_p_name]",
+   "parallel": true,
+   "est_rows": 4860.0,
+   "cost": 31.864,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 4860.0,
+   "cost": 49.762,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0423",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "<%=?(.+)%>",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 490322.0,
+   "cost": 288.599,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 490322.0,
+   "cost": 288.599,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 178086.0,
+   "cost": 284.365,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 178086.0,
+   "cost": 284.365,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 64681.0,
+   "cost": 287.121,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 64681.0,
+   "cost": 287.121,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0440",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "(\\^)|(\\\\)(!?.+[a-zA-Z])(\\\\.*)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398740.0,
+   "cost": 1198.2,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5398740.0,
+   "cost": 1198.2,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 712226.0,
+   "cost": 1166.08,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 712226.0,
+   "cost": 1166.08,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 258690.0,
+   "cost": 999.238,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 258690.0,
+   "cost": 1182.11,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0456",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "\\\\\">(.*?)<\\/td>",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1619620.0,
+   "cost": 1176.78,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1619620.0,
+   "cost": 1176.78,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 485887.0,
+   "cost": 1165.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 485887.0,
+   "cost": 1165.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 145766.0,
+   "cost": 881.208,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 145766.0,
+   "cost": 1170.56,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0469",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "{%(.+)%}",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1619620.0,
+   "cost": 1176.78,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1619620.0,
+   "cost": 1176.78,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 485887.0,
+   "cost": 1165.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 485887.0,
+   "cost": 1165.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 145766.0,
+   "cost": 881.208,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 145766.0,
+   "cost": 1170.56,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0578",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "accounts.*even",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 14625.0,
+   "cost": 211.45,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 14625.0,
+   "cost": 286.076,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 14625.0,
+   "cost": 212.577,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 14625.0,
+   "cost": 284.014,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 1522.22,
+   "cost": 171.883,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1522.22,
+   "cost": 285.486,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0583",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "(even.*to)|(es.*asymptotes)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 149965.0,
+   "cost": 889.303,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 149965.0,
+   "cost": 1178.82,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 44989.5,
+   "cost": 568.703,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 44989.5,
+   "cost": 1164.29,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 4106.96,
+   "cost": 448.341,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 4106.96,
+   "cost": 1176.17,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0638",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "the.*quickly.*final",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 7875.0,
+   "cost": 189.888,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 7875.0,
+   "cost": 286.062,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 7875.0,
+   "cost": 191.014,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 7875.0,
+   "cost": 283.999,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 601.463,
+   "cost": 168.866,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Parallelism -> Index Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 601.463,
+   "cost": 285.484,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0674",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "ironic.*quickly",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 13500.0,
+   "cost": 207.882,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 13500.0,
+   "cost": 286.074,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 13500.0,
+   "cost": 209.008,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 13500.0,
+   "cost": 284.011,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 1350.0,
+   "cost": 171.32,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1350.0,
+   "cost": 285.485,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0764",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "carefully.*packages",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 19125.0,
+   "cost": 225.624,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 19125.0,
+   "cost": 286.086,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 19125.0,
+   "cost": 226.751,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 19125.0,
+   "cost": 284.024,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 2276.33,
+   "cost": 174.35,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2276.33,
+   "cost": 285.487,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0968",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "slyly.*packages.*carefully",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 5625.0,
+   "cost": 182.619,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5625.0,
+   "cost": 286.057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 5625.0,
+   "cost": 183.745,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5625.0,
+   "cost": 283.995,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 363.092,
+   "cost": 168.084,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Parallelism -> Index Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 363.092,
+   "cost": 285.483,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0247",
+  "table": "part",
+  "column": "p_name",
+  "regex": "ar*a|4xf8[ex]",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 155700.0,
+   "cost": 50.4249,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 155700.0,
+   "cost": 50.4249,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 134681.0,
+   "cost": 49.8958,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 134681.0,
+   "cost": 49.8958,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 116499.0,
+   "cost": 50.2491,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 116499.0,
+   "cost": 50.2491,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0257",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "atelets[^jx]|507f926pg.*m64o69",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 239944.0,
+   "cost": 969.195,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 239944.0,
+   "cost": 1179.06,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 71983.3,
+   "cost": 654.302,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 71983.3,
+   "cost": 1164.36,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 8311.91,
+   "cost": 462.108,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 8311.91,
+   "cost": 1176.19,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0261",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "ly0?|^_ko[^yp].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1226200.0,
+   "cost": 290.36,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1226200.0,
+   "cost": 290.36,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1113750.0,
+   "cost": 286.539,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1113750.0,
+   "cost": 286.539,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1011610.0,
+   "cost": 289.305,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1011610.0,
+   "cost": 289.305,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0267",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "yo*y|5.p",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 977391.0,
+   "cost": 289.645,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 977391.0,
+   "cost": 289.645,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 707625.0,
+   "cost": 285.503,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 707625.0,
+   "cost": 285.503,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 512316.0,
+   "cost": 288.083,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 512316.0,
+   "cost": 288.083,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0273",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "hx*h|^8l[tu]$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 685050.0,
+   "cost": 289.017,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 685050.0,
+   "cost": 289.017,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 347625.0,
+   "cost": 284.729,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 347625.0,
+   "cost": 284.729,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 176400.0,
+   "cost": 287.362,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 176400.0,
+   "cost": 287.362,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0691",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "beans.*alongside|[^olp]ts.*boost",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 202453.0,
+   "cost": 963.147,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 202453.0,
+   "cost": 1178.96,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 60735.9,
+   "cost": 618.807,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 60735.9,
+   "cost": 1164.33,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 6442.01,
+   "cost": 455.991,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 6442.01,
+   "cost": 1176.18,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0745",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "dependencies.*sly|[^noy]re.*boost",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 142467.0,
+   "cost": 866.765,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 142467.0,
+   "cost": 1178.8,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 42740.1,
+   "cost": 561.506,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 42740.1,
+   "cost": 1164.28,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 3802.83,
+   "cost": 447.344,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3802.83,
+   "cost": 1176.17,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_0844",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "ac.*furious|[^nyl]expres.*fur",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 247442.0,
+   "cost": 970.404,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 247442.0,
+   "cost": 1179.08,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 74232.7,
+   "cost": 661.372,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 74232.7,
+   "cost": 1164.37,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 8704.56,
+   "cost": 463.392,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 8704.56,
+   "cost": 1176.19,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1006",
+  "table": "part",
+  "column": "p_name",
+  "regex": "(\\+?1[dst]\\s*)?8\\d{2}\\s*[dlm][abcdefghijklmnopqrstuvwyz]{3}[rt]?[abcdefghijklmnopqrstuvwyz][abcdefghijklmnopqrstuvwyz][abcdefghijklmnopqrstuvwyz][abcdefghijklmnopqrstuvwyz]",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 90000.0,
+   "cost": 49.7809,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 90000.0,
+   "cost": 49.7809,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 27000.0,
+   "cost": 49.8189,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 27000.0,
+   "cost": 49.8189,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1007",
+  "table": "part",
+  "column": "p_name",
+  "regex": "([abcdefghijklmnopqrstuvwyz][a-z][abcdefghijklmnopqrstuvwyz]{1,20}\\s*/\\s*)(([abcdefghijklmnopqrstuvwyz].{1,20}\\s*){1,2}/\\s*){1,2}([abcdefghijklmnopqrstuvwyz]){2,20}(@(.){2,20})?",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 54000.0,
+   "cost": 49.9634,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 90000.0,
+   "cost": 49.7809,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 90000.0,
+   "cost": 49.7809,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 27000.0,
+   "cost": 49.8189,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 27000.0,
+   "cost": 49.8189,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1009",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "(((courts|sleep)-?in)|(wake)|(p/c))\\s*((#|integrate)|(.{0,10}:))\\s*.{0,10}\\s*\\(?\\s*\\d{3,}(-|\\d|\\.| |\\)){0,10}",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 15000.0,
+   "cost": 222.575,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 15000.0,
+   "cost": 296.015,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 4500.0,
+   "cost": 190.22,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Filter -> Index Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 4500.0,
+   "cost": 283.992,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 259.808,
+   "cost": 187.807,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Parallelism -> Filter"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 259.808,
+   "cost": 295.421,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1010",
+  "table": "part",
+  "column": "p_name",
+  "regex": "(blue|hot|purple|goldenrod|medium|bisque|orange|metallic|steel|azure|grey|deep|dark|linen|burnished|firebrick|lavender|frosted|cream|tan|snow|maroon|coral)\\s+\\d{1,2}",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 158622.0,
+   "cost": 54.1074,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 158622.0,
+   "cost": 54.1074,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 139783.0,
+   "cost": 49.909,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 139783.0,
+   "cost": 49.909,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 123182.0,
+   "cost": 53.9413,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 123182.0,
+   "cost": 53.9413,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1017",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "(und|slo)\\s+(ose|at|on)?\\s*(([A-Za-z]+\\s*-?\\s*\\d+)|(\\d+\\s*-?\\s*[A-Za-z]+))",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 292432.0,
+   "cost": 1061.9,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 292432.0,
+   "cost": 1179.2,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 87729.6,
+   "cost": 703.588,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 87729.6,
+   "cost": 1164.4,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 11183.4,
+   "cost": 471.489,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 11183.4,
+   "cost": 1176.19,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1021",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "(platelets\\s+[abcdefghijklmnopqrstuvwxyz][a-z]+)([abcdefghijklmnopqrstuvwxyz])*",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 31500.0,
+   "cost": 263.789,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 31500.0,
+   "cost": 286.113,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 31500.0,
+   "cost": 264.918,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 31500.0,
+   "cost": 284.05,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 4811.7,
+   "cost": 182.607,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 4811.7,
+   "cost": 285.493,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1038",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "(packages\\s+final\\s+(([A-Za-z]+\\s*-?\\s*\\d+)|(\\d+\\s*-?\\s*[A-Za-z]+)))",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 24750.0,
+   "cost": 244.431,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 24750.0,
+   "cost": 287.411,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 24750.0,
+   "cost": 245.746,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 24750.0,
+   "cost": 284.036,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_orders_o_comment]",
+   "parallel": true,
+   "est_rows": 3351.17,
+   "cost": 180.669,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3351.17,
+   "cost": 286.802,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1043",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "\\n\\s*the\\s*(\\n|(\\W+(:|regular|To|slyly))([abcdefghijklmnopqrstuvwxyz]))*",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3192040.0,
+   "cost": 1181.01,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3192040.0,
+   "cost": 1181.01,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1887310.0,
+   "cost": 1169.25,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1887310.0,
+   "cost": 1169.25,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1115880.0,
+   "cost": 1173.17,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1115880.0,
+   "cost": 1173.17,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1049",
+  "table": "part",
+  "column": "p_name",
+  "regex": "(An cyan|An lemon|Am|am|deep|linen|chocolate|blue|violet|firebrick)?[ \\t]*(azure|thistle|peru|white)\\b\\s*,?\\s*([adhilnrst].\\-\\,])*\\d([aenos])*",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.8374,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 180000.0,
+   "cost": 50.8374,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 36840.4,
+   "cost": 49.6442,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 36840.4,
+   "cost": 49.6442,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 16666.7,
+   "cost": 50.3424,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 16666.7,
+   "cost": 50.3424,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1051",
+  "table": "orders",
+  "column": "o_comment",
+  "regex": "([abcdefghijklmnopqrstuvwxyz]\\.\\s*){1,5}",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 878625.0,
+   "cost": 287.933,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 878625.0,
+   "cost": 287.933,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 878625.0,
+   "cost": 285.871,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 878625.0,
+   "cost": 285.871,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 708824.0,
+   "cost": 287.006,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 708824.0,
+   "cost": 287.006,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1056",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "(slyly:)|(regular\\s*\\n)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1847310.0,
+   "cost": 1183.39,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1847310.0,
+   "cost": 1183.39,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 632103.0,
+   "cost": 1165.87,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 632103.0,
+   "cost": 1165.87,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 216289.0,
+   "cost": 981.896,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 216289.0,
+   "cost": 1176.75,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ },
+ {
+  "qid": "tpch_1062",
+  "table": "lineitem",
+  "column": "l_comment",
+  "regex": "\\d+(\\.\\d+)?\\%",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1619620.0,
+   "cost": 1176.78,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1619620.0,
+   "cost": 1176.78,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 485887.0,
+   "cost": 1165.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 485887.0,
+   "cost": 1165.47,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": true,
+   "index": "[ix_lineitem_l_comment]",
+   "parallel": true,
+   "est_rows": 145766.0,
+   "cost": 881.208,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Nested Loops -> Compute Scalar -> Index Scan -> RID Lookup"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 145766.0,
+   "cost": 1170.56,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Table Scan"
+  }
+ }
+]

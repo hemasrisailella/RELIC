@@ -1,0 +1,40 @@
+{
+ "db_collation": "Latin1_General_100_BIN2",
+ "code_page": 1252,
+ "cases": [
+  {
+   "pattern": "[oO][kKK]",
+   "plain": [
+    1
+   ],
+   "n_prefixed": [
+    1,
+    2
+   ],
+   "regexp": [
+    1,
+    2
+   ]
+  },
+  {
+   "pattern": "[sSſ]un",
+   "plain": [],
+   "n_prefixed": [
+    3
+   ],
+   "regexp": [
+    3
+   ]
+  },
+  {
+   "pattern": "αβ",
+   "plain": [],
+   "n_prefixed": [
+    4
+   ],
+   "regexp": [
+    4
+   ]
+  }
+ ]
+}

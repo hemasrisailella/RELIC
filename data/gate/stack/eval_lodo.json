@@ -1,0 +1,134 @@
+{
+ "XGBoost (paper)": {
+  "roc_auc": 0.9462387085749819,
+  "pr_auc": 0.6489767904347958,
+  "mcc": 0.5875629373911448,
+  "slower_left": 342,
+  "productive_declined": 198,
+  "regret_s": 1053.8960000000002,
+  "box_q1": {
+   "bird": 27.556,
+   "dblp": 6.188,
+   "dsb": 1.0,
+   "enron": 5.367,
+   "imdb": 17.789,
+   "prosite": 33.98,
+   "tpcds": 1.022,
+   "tpch": 1.417,
+   "us_acc": 6.467,
+   "webpages": 5.41
+  },
+  "slower_left_by_db": {
+   "bird": 1,
+   "dblp": 41,
+   "dsb": 69,
+   "enron": 14,
+   "imdb": 0,
+   "prosite": 4,
+   "tpcds": 75,
+   "tpch": 91,
+   "us_acc": 30,
+   "webpages": 17
+  }
+ },
+ "XGBoost (tuned)": {
+  "roc_auc": 0.9489831078887093,
+  "pr_auc": 0.6578499147519237,
+  "mcc": 0.5679176667952951,
+  "slower_left": 381,
+  "productive_declined": 164,
+  "regret_s": 1019.6780000000001,
+  "box_q1": {
+   "bird": 27.556,
+   "dblp": 6.188,
+   "dsb": 1.0,
+   "enron": 5.367,
+   "imdb": 17.789,
+   "prosite": 33.98,
+   "tpcds": 1.051,
+   "tpch": 1.413,
+   "us_acc": 6.467,
+   "webpages": 5.41
+  },
+  "slower_left_by_db": {
+   "bird": 1,
+   "dblp": 50,
+   "dsb": 85,
+   "enron": 12,
+   "imdb": 1,
+   "prosite": 8,
+   "tpcds": 79,
+   "tpch": 89,
+   "us_acc": 37,
+   "webpages": 19
+  }
+ },
+ "Qwen3-32B": {
+  "roc_auc": 0.9590494036955535,
+  "pr_auc": 0.681894249932356,
+  "mcc": 0.6432460892203777,
+  "slower_left": 247,
+  "productive_declined": 265,
+  "regret_s": 1973.909,
+  "box_q1": {
+   "bird": 27.556,
+   "dblp": 6.188,
+   "dsb": 1.0,
+   "enron": 5.367,
+   "imdb": 17.221,
+   "prosite": 33.98,
+   "tpcds": 1.0,
+   "tpch": 1.438,
+   "us_acc": 6.467,
+   "webpages": 5.41
+  },
+  "slower_left_by_db": {
+   "bird": 0,
+   "dblp": 40,
+   "dsb": 18,
+   "enron": 8,
+   "imdb": 0,
+   "prosite": 1,
+   "tpcds": 17,
+   "tpch": 110,
+   "us_acc": 38,
+   "webpages": 15
+  }
+ },
+ "Stack (XGBoost + Qwen3-32B)": {
+  "roc_auc": 0.9572944193950418,
+  "pr_auc": 0.695240080495697,
+  "mcc": 0.6853526940586351,
+  "slower_left": 230,
+  "productive_declined": 212,
+  "regret_s": 1600.1580000000001,
+  "box_q1": {
+   "bird": 27.556,
+   "dblp": 6.188,
+   "dsb": 1.0,
+   "enron": 5.367,
+   "imdb": 17.789,
+   "prosite": 33.98,
+   "tpcds": 1.0,
+   "tpch": 1.435,
+   "us_acc": 6.467,
+   "webpages": 5.41
+  },
+  "slower_left_by_db": {
+   "bird": 0,
+   "dblp": 43,
+   "dsb": 15,
+   "enron": 9,
+   "imdb": 0,
+   "prosite": 1,
+   "tpcds": 11,
+   "tpch": 103,
+   "us_acc": 33,
+   "webpages": 15
+  }
+ },
+ "_meta": {
+  "n": 10000,
+  "always_regret_s": 3503.5429999999997
+ }
+}

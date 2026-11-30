@@ -1,0 +1,134 @@
+[
+ {
+  "predicate": "regex, 2 chars",
+  "operator": "Table Scan",
+  "per_row": 1.1000053333333333e-06,
+  "estimate_cpu": 2.06251
+ },
+ {
+  "predicate": "regex, 7 chars",
+  "operator": "Table Scan",
+  "per_row": 1.1000053333333333e-06,
+  "estimate_cpu": 2.06251
+ },
+ {
+  "predicate": "regex, 29 chars",
+  "operator": "Table Scan",
+  "per_row": 1.1000053333333333e-06,
+  "estimate_cpu": 2.06251
+ },
+ {
+  "predicate": "regex, 63 chars",
+  "operator": "Table Scan",
+  "per_row": 1.1000053333333333e-06,
+  "estimate_cpu": 2.06251
+ },
+ {
+  "predicate": "OR of 1 LIKE",
+  "operator": "Index Scan",
+  "per_row": 1.1000106666666668e-06,
+  "estimate_cpu": 2.06252
+ },
+ {
+  "predicate": "OR of 2 LIKE",
+  "operator": "Index Scan",
+  "per_row": 1.1000106666666668e-06,
+  "estimate_cpu": 2.06252
+ },
+ {
+  "predicate": "OR of 3 LIKE",
+  "operator": "Index Scan",
+  "per_row": 1.1000106666666668e-06,
+  "estimate_cpu": 2.06252
+ },
+ {
+  "predicate": "OR of 4 LIKE",
+  "operator": "Index Scan",
+  "per_row": 1.1000106666666668e-06,
+  "estimate_cpu": 2.06252
+ },
+ {
+  "predicate": "OR of 5 LIKE",
+  "operator": "Index Scan",
+  "per_row": 1.1000106666666668e-06,
+  "estimate_cpu": 2.06252
+ },
+ {
+  "predicate": "OR of 6 LIKE",
+  "operator": "Index Scan",
+  "per_row": 1.1000106666666668e-06,
+  "estimate_cpu": 2.06252
+ },
+ {
+  "predicate": "OR of 7 LIKE",
+  "operator": "Filter",
+  "per_row": 5.18e-06,
+  "estimate_cpu": 9.7125
+ },
+ {
+  "predicate": "OR of 8 LIKE",
+  "operator": "Filter",
+  "per_row": 5.8800000000000005e-06,
+  "estimate_cpu": 11.025
+ },
+ {
+  "predicate": "OR of 9 LIKE",
+  "operator": "Filter",
+  "per_row": 6.5800000000000005e-06,
+  "estimate_cpu": 12.3375
+ },
+ {
+  "predicate": "OR of 10 LIKE",
+  "operator": "Filter",
+  "per_row": 7.280000000000001e-06,
+  "estimate_cpu": 13.65
+ },
+ {
+  "predicate": "OR of 12 LIKE",
+  "operator": "Filter",
+  "per_row": 8.68e-06,
+  "estimate_cpu": 16.275
+ },
+ {
+  "predicate": "OR of 16 LIKE",
+  "operator": "Filter",
+  "per_row": 1.1479999999999999e-05,
+  "estimate_cpu": 21.525
+ },
+ {
+  "predicate": "OR of 32 LIKE",
+  "operator": "Filter",
+  "per_row": 2.268e-05,
+  "estimate_cpu": 42.525
+ },
+ {
+  "predicate": "OR of 64 LIKE",
+  "operator": "Filter",
+  "per_row": 4.508e-05,
+  "estimate_cpu": 84.525
+ },
+ {
+  "predicate": "OR of 128 LIKE",
+  "operator": "Filter",
+  "per_row": 8.988e-05,
+  "estimate_cpu": 168.525
+ },
+ {
+  "predicate": "OR of 256 LIKE",
+  "operator": "Filter",
+  "per_row": 0.00017947999999999998,
+  "estimate_cpu": 336.525
+ },
+ {
+  "predicate": "OR of 512 LIKE",
+  "operator": "Filter",
+  "per_row": 0.00035868,
+  "estimate_cpu": 672.525
+ },
+ {
+  "predicate": "OR of 1024 LIKE",
+  "operator": "Filter",
+  "per_row": 0.0007170826666666666,
+  "estimate_cpu": 1344.53
+ }
+]

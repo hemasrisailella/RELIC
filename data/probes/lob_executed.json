@@ -1,0 +1,146 @@
+[
+ {
+  "qid": "dsb_0149",
+  "table": "item",
+  "base": {
+   "ncol": 23,
+   "plan": "Parallelism(par) > Table Scan(par)",
+   "cost": 10.5026,
+   "serial_cost": 10.4725,
+   "avg_row_size": 949.0,
+   "elapsed_s": 0.155,
+   "dop": 16,
+   "rows": 0
+  },
+  "max": {
+   "ncol": 24,
+   "plan": "Table Scan",
+   "cost": 10.4725,
+   "serial_cost": 10.4725,
+   "avg_row_size": 4975.0,
+   "elapsed_s": 0.194,
+   "dop": 1,
+   "rows": 0
+  }
+ },
+ {
+  "qid": "dsb_0598",
+  "table": "item",
+  "base": {
+   "ncol": 23,
+   "plan": "Parallelism(par) > Table Scan(par)",
+   "cost": 10.5026,
+   "serial_cost": 10.4725,
+   "avg_row_size": 949.0,
+   "elapsed_s": 0.267,
+   "dop": 16,
+   "rows": 29283
+  },
+  "max": {
+   "ncol": 24,
+   "plan": "Table Scan",
+   "cost": 10.4725,
+   "serial_cost": 10.4725,
+   "avg_row_size": 4975.0,
+   "elapsed_s": 0.226,
+   "dop": 1,
+   "rows": 29283
+  }
+ },
+ {
+  "qid": "tpcds_0959",
+  "table": "customer",
+  "base": {
+   "ncol": 18,
+   "plan": "Parallelism(par) > Table Scan(par)",
+   "cost": 17.7956,
+   "serial_cost": 17.9977,
+   "avg_row_size": 369.0,
+   "elapsed_s": 0.207,
+   "dop": 16,
+   "rows": 0
+  },
+  "max": {
+   "ncol": 19,
+   "plan": "Table Scan",
+   "cost": 17.9977,
+   "serial_cost": 17.9977,
+   "avg_row_size": 4395.0,
+   "elapsed_s": 0.688,
+   "dop": 1,
+   "rows": 0
+  }
+ },
+ {
+  "qid": "tpcds_0411",
+  "table": "customer",
+  "base": {
+   "ncol": 18,
+   "plan": "Parallelism(par) > Table Scan(par)",
+   "cost": 17.7956,
+   "serial_cost": 17.9977,
+   "avg_row_size": 369.0,
+   "elapsed_s": 1.583,
+   "dop": 16,
+   "rows": 482483
+  },
+  "max": {
+   "ncol": 19,
+   "plan": "Table Scan",
+   "cost": 17.9977,
+   "serial_cost": 17.9977,
+   "avg_row_size": 4395.0,
+   "elapsed_s": 1.041,
+   "dop": 1,
+   "rows": 482483
+  }
+ },
+ {
+  "qid": "tpch_0852",
+  "table": "part",
+  "base": {
+   "ncol": 9,
+   "plan": "Parallelism(par) > Table Scan(par)",
+   "cost": 50.0874,
+   "serial_cost": 51.3011,
+   "avg_row_size": 226.0,
+   "elapsed_s": 0.493,
+   "dop": 16,
+   "rows": 2388
+  },
+  "max": {
+   "ncol": 10,
+   "plan": "Table Scan",
+   "cost": 51.3011,
+   "serial_cost": 51.3011,
+   "avg_row_size": 4252.0,
+   "elapsed_s": 3.291,
+   "dop": 1,
+   "rows": 2388
+  }
+ },
+ {
+  "qid": "tpch_0597",
+  "table": "part",
+  "base": {
+   "ncol": 9,
+   "plan": "Parallelism(par) > Table Scan(par)",
+   "cost": 50.0874,
+   "serial_cost": 51.3011,
+   "avg_row_size": 226.0,
+   "elapsed_s": 0.474,
+   "dop": 16,
+   "rows": 0
+  },
+  "max": {
+   "ncol": 10,
+   "plan": "Table Scan",
+   "cost": 51.3011,
+   "serial_cost": 51.3011,
+   "avg_row_size": 4252.0,
+   "elapsed_s": 2.928,
+   "dop": 1,
+   "rows": 0
+  }
+ }
+]

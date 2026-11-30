@@ -1,0 +1,8019 @@
+{
+ "metrics": {
+  "n": 1000,
+  "acc": 0.946,
+  "prec": 0.9491353001017294,
+  "rec": 0.9957310565635006,
+  "f1": 0.971875,
+  "mcc": 0.379806811192687,
+  "auc": 0.9109705070217343,
+  "tn": 13,
+  "fp": 50,
+  "fn": 4,
+  "tp": 933
+ },
+ "n": 1000,
+ "seconds_per_card": 0.5235617692470551,
+ "rows": [
+  {
+   "idx": 1001,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0002",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1004,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0005",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1006,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0007",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1010,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0011",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1011,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0012",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1013,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0014",
+   "label": 1,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1014,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0015",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1015,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0016",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1016,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0017",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1017,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0018",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1018,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0019",
+   "label": 1,
+   "prob": 0.9669140577316284
+  },
+  {
+   "idx": 1019,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0020",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1020,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0021",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1021,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0022",
+   "label": 1,
+   "prob": 0.9324532747268677
+  },
+  {
+   "idx": 1022,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0023",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1023,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0024",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1024,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0025",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1025,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0026",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1026,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0027",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1027,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0028",
+   "label": 1,
+   "prob": 0.9999910593032837
+  },
+  {
+   "idx": 1028,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0029",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1029,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0030",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1030,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0031",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1031,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0032",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1032,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0033",
+   "label": 1,
+   "prob": 0.9992903470993042
+  },
+  {
+   "idx": 1033,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0034",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1034,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0035",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1037,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0040",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1039,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0042",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1040,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0043",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1041,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0044",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1042,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0045",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1043,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0046",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1045,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0048",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1048,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0051",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1049,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0052",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1050,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0053",
+   "label": 1,
+   "prob": 0.9999921321868896
+  },
+  {
+   "idx": 1051,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0054",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1053,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0056",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1054,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0057",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1055,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0058",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1058,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0061",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1059,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0062",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1060,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0063",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1061,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0064",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1062,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0065",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1063,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0066",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1064,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0067",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1069,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0072",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1070,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0073",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1071,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0074",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1072,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0075",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1073,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0076",
+   "label": 1,
+   "prob": 0.9999910593032837
+  },
+  {
+   "idx": 1075,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0078",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1076,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0079",
+   "label": 1,
+   "prob": 0.9999910593032837
+  },
+  {
+   "idx": 1078,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0081",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1079,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0082",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1080,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0083",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1083,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0086",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1085,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0088",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1086,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0089",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1087,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0090",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1089,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0092",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1090,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0093",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1091,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0094",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1092,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0095",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1093,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0096",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1095,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0098",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1096,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0099",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1097,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0100",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1098,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0101",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1100,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0103",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1101,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0104",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1102,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0105",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1104,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0107",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1106,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0109",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1107,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0110",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1108,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0111",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1109,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0112",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1113,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0116",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1114,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0117",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1115,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0118",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1116,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0119",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1117,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0120",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1118,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0121",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1120,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0123",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1121,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0124",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1122,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0125",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1123,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0126",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1124,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0127",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1125,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0128",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1126,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0129",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1127,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0130",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1129,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0132",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1130,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0133",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1131,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0134",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1132,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0135",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1133,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0136",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1135,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0138",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1136,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0139",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1138,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0141",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1139,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0142",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1141,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0144",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1142,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0145",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1143,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0146",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1145,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0148",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1146,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0149",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1147,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0150",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1148,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0151",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1150,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0153",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1153,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0156",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1154,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0157",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1155,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0158",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1156,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0159",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1158,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0161",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1159,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0162",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1160,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0163",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1161,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0164",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1163,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0166",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1164,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0167",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1166,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0169",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1168,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0171",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1169,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0172",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1170,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0173",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1172,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0175",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1173,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0176",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1175,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0178",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1176,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0179",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1177,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0180",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1178,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0181",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1179,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0182",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1180,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0183",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1181,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0184",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1182,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0185",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1183,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0186",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1184,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0187",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1185,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0188",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1186,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0189",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1187,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0190",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1188,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0191",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1189,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0192",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1190,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0193",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1191,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0194",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1192,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0195",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1194,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0197",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1195,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0198",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1196,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0199",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1199,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0202",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1200,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0203",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1202,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0205",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1203,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0206",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1204,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0207",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1206,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0209",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1208,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0211",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1210,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0213",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1211,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0214",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1212,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0215",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1213,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0216",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1215,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0218",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1218,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0221",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1220,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0223",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1224,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0227",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1225,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0228",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1229,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0232",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1230,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0233",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1231,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0234",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1232,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0235",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1233,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0236",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1235,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0238",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1239,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0242",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1241,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0244",
+   "label": 1,
+   "prob": 0.9465966820716858
+  },
+  {
+   "idx": 1243,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0246",
+   "label": 1,
+   "prob": 0.9992903470993042
+  },
+  {
+   "idx": 1247,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0250",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1248,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0251",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1249,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0252",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1250,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0253",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1252,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0255",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1253,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0256",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1254,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0257",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1256,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0259",
+   "label": 1,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1257,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0260",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1259,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0262",
+   "label": 1,
+   "prob": 0.9999417066574097
+  },
+  {
+   "idx": 1260,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0263",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1261,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0264",
+   "label": 1,
+   "prob": 0.9999485015869141
+  },
+  {
+   "idx": 1264,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0267",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1265,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0268",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1268,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0271",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1269,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0272",
+   "label": 1,
+   "prob": 0.9999417066574097
+  },
+  {
+   "idx": 1270,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0273",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1272,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0275",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1273,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0276",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1274,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0277",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1275,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0278",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1276,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0279",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1277,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0280",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1278,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0281",
+   "label": 1,
+   "prob": 0.9999417066574097
+  },
+  {
+   "idx": 1279,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0304",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1281,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0306",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1282,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0307",
+   "label": 1,
+   "prob": 0.6791787147521973
+  },
+  {
+   "idx": 1283,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0308",
+   "label": 1,
+   "prob": 0.4073334038257599
+  },
+  {
+   "idx": 1285,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0310",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1286,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0311",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1287,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0312",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1288,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0313",
+   "label": 1,
+   "prob": 0.4073334038257599
+  },
+  {
+   "idx": 1289,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0314",
+   "label": 1,
+   "prob": 0.7057850360870361
+  },
+  {
+   "idx": 1290,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0315",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1291,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0316",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1294,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0319",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1295,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0320",
+   "label": 1,
+   "prob": 0.6791787147521973
+  },
+  {
+   "idx": 1297,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0322",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1298,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0323",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1299,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0324",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1300,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0325",
+   "label": 1,
+   "prob": 0.7310585379600525
+  },
+  {
+   "idx": 1303,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0328",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1304,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0329",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1306,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0331",
+   "label": 1,
+   "prob": 0.4073334038257599
+  },
+  {
+   "idx": 1307,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0332",
+   "label": 1,
+   "prob": 0.999373733997345
+  },
+  {
+   "idx": 1308,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0333",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1309,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0334",
+   "label": 0,
+   "prob": 0.020332353189587593
+  },
+  {
+   "idx": 1313,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0338",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1314,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0339",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1315,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0340",
+   "label": 0,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1317,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0342",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1318,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0343",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1319,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0344",
+   "label": 1,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1320,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0345",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1321,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0346",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1322,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0347",
+   "label": 0,
+   "prob": 0.11920291930437088
+  },
+  {
+   "idx": 1325,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0350",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1326,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0351",
+   "label": 1,
+   "prob": 0.9995694756507874
+  },
+  {
+   "idx": 1327,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0352",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1328,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0353",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1330,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0355",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1332,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0357",
+   "label": 0,
+   "prob": 0.09534945338964462
+  },
+  {
+   "idx": 1333,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0358",
+   "label": 1,
+   "prob": 0.9840936064720154
+  },
+  {
+   "idx": 1335,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0360",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1337,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0362",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1339,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0364",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1340,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0365",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1341,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0366",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1342,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0367",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1345,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0370",
+   "label": 1,
+   "prob": 0.999373733997345
+  },
+  {
+   "idx": 1346,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0371",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1347,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0372",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1348,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0373",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1349,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0374",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1350,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0375",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1351,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0376",
+   "label": 1,
+   "prob": 0.9465966820716858
+  },
+  {
+   "idx": 1353,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0378",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1356,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0381",
+   "label": 0,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1357,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0382",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1359,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0384",
+   "label": 1,
+   "prob": 0.9999339580535889
+  },
+  {
+   "idx": 1361,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0386",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1362,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0387",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1364,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0389",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1368,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0393",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1369,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0394",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1371,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0396",
+   "label": 1,
+   "prob": 0.977022647857666
+  },
+  {
+   "idx": 1372,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0397",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1375,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0400",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1378,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0403",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1379,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0404",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1381,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0406",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1383,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0408",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1384,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0409",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1385,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0410",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1387,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0412",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1388,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0413",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1389,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0414",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1392,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0417",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1393,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0418",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1394,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0419",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1396,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0421",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1397,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0422",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1398,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0423",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1399,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0424",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1402,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0427",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1403,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0428",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1404,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0429",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1405,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0430",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1406,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0431",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1408,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0433",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1409,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0434",
+   "label": 1,
+   "prob": 0.9999417066574097
+  },
+  {
+   "idx": 1410,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0435",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1411,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0436",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1412,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0437",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1413,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0438",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1414,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0439",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1415,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0440",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1416,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0441",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1417,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0442",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1418,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0443",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1419,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0444",
+   "label": 1,
+   "prob": 0.9992903470993042
+  },
+  {
+   "idx": 1420,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0445",
+   "label": 1,
+   "prob": 0.9399133324623108
+  },
+  {
+   "idx": 1421,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0446",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1422,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0447",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1424,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0449",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1425,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0450",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1426,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0451",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1427,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0452",
+   "label": 1,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1428,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0453",
+   "label": 1,
+   "prob": 0.9999485015869141
+  },
+  {
+   "idx": 1434,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0459",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1436,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0461",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1437,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0462",
+   "label": 0,
+   "prob": 0.13296423852443695
+  },
+  {
+   "idx": 1438,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0463",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1439,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0464",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1442,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0467",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1443,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0468",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1444,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0469",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1448,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0473",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1449,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0474",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1450,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0475",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1452,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0477",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1456,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0481",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1457,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0482",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1458,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0483",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1461,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0486",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1463,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0488",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1464,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0489",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1467,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0492",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1469,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0494",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1470,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0495",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1471,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0496",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1472,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0497",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1473,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0498",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1474,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0499",
+   "label": 0,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1475,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0500",
+   "label": 0,
+   "prob": 0.7057850360870361
+  },
+  {
+   "idx": 1476,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0501",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1477,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0502",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1478,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0503",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1479,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0504",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1480,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0505",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1481,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0506",
+   "label": 0,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1483,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0508",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1485,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0510",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1486,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0511",
+   "label": 0,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1487,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0512",
+   "label": 1,
+   "prob": 0.622459352016449
+  },
+  {
+   "idx": 1488,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0513",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1489,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0514",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1491,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0516",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1493,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0518",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1495,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0520",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1496,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0521",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1498,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0523",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1499,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0524",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1500,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0525",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1502,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0527",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1503,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0528",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1505,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0530",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1508,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0533",
+   "label": 1,
+   "prob": 0.9324532747268677
+  },
+  {
+   "idx": 1509,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0534",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1510,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0535",
+   "label": 1,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1512,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0537",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1513,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0538",
+   "label": 1,
+   "prob": 0.8933094143867493
+  },
+  {
+   "idx": 1515,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0540",
+   "label": 1,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1517,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0542",
+   "label": 1,
+   "prob": 0.9840936064720154
+  },
+  {
+   "idx": 1518,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0543",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1519,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0544",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1521,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0546",
+   "label": 1,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1522,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0547",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1524,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0549",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1526,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0551",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1529,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0554",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1530,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0555",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1531,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0556",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1532,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0557",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1533,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0558",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1534,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0559",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1535,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0560",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1537,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0562",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1538,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0563",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1539,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0564",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1541,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0566",
+   "label": 1,
+   "prob": 0.9149009585380554
+  },
+  {
+   "idx": 1543,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0568",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1546,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0571",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1547,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0572",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1548,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0573",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1550,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0575",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1551,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0576",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1554,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0579",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1555,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0580",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1557,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0582",
+   "label": 1,
+   "prob": 0.9997040629386902
+  },
+  {
+   "idx": 1558,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0583",
+   "label": 0,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1559,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0584",
+   "label": 0,
+   "prob": 0.851952850818634
+  },
+  {
+   "idx": 1560,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0585",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1563,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0588",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1564,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0589",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1565,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0590",
+   "label": 0,
+   "prob": 0.9046505093574524
+  },
+  {
+   "idx": 1566,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0591",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1567,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0592",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1568,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0593",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1569,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0594",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1570,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0595",
+   "label": 0,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1571,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0596",
+   "label": 0,
+   "prob": 0.9820137619972229
+  },
+  {
+   "idx": 1572,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0597",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1573,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0598",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1574,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0599",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1576,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0601",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1578,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0603",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1579,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0604",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1580,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0605",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1581,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0606",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1583,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0608",
+   "label": 1,
+   "prob": 0.9324532747268677
+  },
+  {
+   "idx": 1584,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0609",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1585,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0610",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1586,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0611",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1587,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0612",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1588,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0613",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1589,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0614",
+   "label": 1,
+   "prob": 0.29421496391296387
+  },
+  {
+   "idx": 1590,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0615",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1591,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0616",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1592,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0617",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1596,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0621",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1597,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0622",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1598,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0623",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1599,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0624",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1601,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0626",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1602,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0627",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1603,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0628",
+   "label": 0,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1604,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0629",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1607,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0632",
+   "label": 0,
+   "prob": 0.9669140577316284
+  },
+  {
+   "idx": 1609,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0634",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1611,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0636",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1613,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0638",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1615,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0640",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1616,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0641",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1618,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0643",
+   "label": 1,
+   "prob": 0.9149009585380554
+  },
+  {
+   "idx": 1619,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0644",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1620,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0645",
+   "label": 0,
+   "prob": 0.5926666259765625
+  },
+  {
+   "idx": 1622,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0647",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1623,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0648",
+   "label": 1,
+   "prob": 0.9992903470993042
+  },
+  {
+   "idx": 1624,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0649",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1625,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0650",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1627,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0652",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1628,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0653",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1629,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0654",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1630,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0655",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1631,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0656",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1632,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0657",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1633,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0658",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1634,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0659",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1635,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0660",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1636,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0661",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1637,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0662",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1638,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0663",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1639,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0664",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1641,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0666",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1642,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0667",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1644,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0669",
+   "label": 0,
+   "prob": 0.622459352016449
+  },
+  {
+   "idx": 1645,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0670",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1646,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0671",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1647,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0672",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1649,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0674",
+   "label": 0,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1650,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0675",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1651,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0676",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1652,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0677",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1653,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0678",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1654,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0679",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1655,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0680",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1656,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0681",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1657,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0682",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1658,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0683",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1659,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0684",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1660,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0685",
+   "label": 0,
+   "prob": 0.9924227595329285
+  },
+  {
+   "idx": 1661,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0686",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1662,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0687",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1663,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0688",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1665,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0690",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1666,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0691",
+   "label": 0,
+   "prob": 0.9626730680465698
+  },
+  {
+   "idx": 1668,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0693",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1670,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0695",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1672,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0697",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1673,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0698",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1675,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0700",
+   "label": 1,
+   "prob": 0.8933094143867493
+  },
+  {
+   "idx": 1676,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0701",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1677,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0702",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1678,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0703",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1679,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0704",
+   "label": 1,
+   "prob": 0.851952850818634
+  },
+  {
+   "idx": 1680,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0705",
+   "label": 0,
+   "prob": 0.7310585379600525
+  },
+  {
+   "idx": 1681,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0706",
+   "label": 1,
+   "prob": 0.9996646642684937
+  },
+  {
+   "idx": 1682,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0707",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1684,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0709",
+   "label": 0,
+   "prob": 0.9796676635742188
+  },
+  {
+   "idx": 1686,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0711",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1688,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0713",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1689,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0714",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1690,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0715",
+   "label": 1,
+   "prob": 0.977022647857666
+  },
+  {
+   "idx": 1692,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0717",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1693,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0718",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1694,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0719",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1696,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0721",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1697,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0722",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1699,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0724",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1701,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0726",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1702,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0727",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1703,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0728",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1704,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0729",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1705,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0730",
+   "label": 1,
+   "prob": 0.9997040629386902
+  },
+  {
+   "idx": 1706,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0731",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1707,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0732",
+   "label": 1,
+   "prob": 0.9399133324623108
+  },
+  {
+   "idx": 1708,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0733",
+   "label": 0,
+   "prob": 0.7772998809814453
+  },
+  {
+   "idx": 1710,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0735",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1711,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0736",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1712,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0737",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1713,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0738",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1714,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0739",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1716,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0741",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1717,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0742",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1718,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0743",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1719,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0744",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1720,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0745",
+   "label": 0,
+   "prob": 0.9626730680465698
+  },
+  {
+   "idx": 1721,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0746",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1723,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0748",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1725,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0750",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1726,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0751",
+   "label": 1,
+   "prob": 0.9149009585380554
+  },
+  {
+   "idx": 1727,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0752",
+   "label": 1,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1728,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0753",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1729,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0754",
+   "label": 1,
+   "prob": 0.9996646642684937
+  },
+  {
+   "idx": 1730,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0755",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1731,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0756",
+   "label": 1,
+   "prob": 0.9994471669197083
+  },
+  {
+   "idx": 1732,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0757",
+   "label": 1,
+   "prob": 0.9820137619972229
+  },
+  {
+   "idx": 1733,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0758",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1734,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0759",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1739,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0764",
+   "label": 1,
+   "prob": 0.9995694756507874
+  },
+  {
+   "idx": 1740,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0765",
+   "label": 0,
+   "prob": 0.7057850360870361
+  },
+  {
+   "idx": 1741,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0766",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1742,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0767",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1744,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0769",
+   "label": 1,
+   "prob": 0.8670357465744019
+  },
+  {
+   "idx": 1745,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0770",
+   "label": 1,
+   "prob": 0.9796676635742188
+  },
+  {
+   "idx": 1746,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0771",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1748,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0773",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1749,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0774",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1751,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0776",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1754,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0779",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1755,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0780",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1756,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0781",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1757,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0782",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1758,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0783",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1759,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0784",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1760,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0785",
+   "label": 1,
+   "prob": 0.9999339580535889
+  },
+  {
+   "idx": 1762,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0787",
+   "label": 1,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1763,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0789",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1765,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0791",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1766,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0792",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1767,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0794",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1768,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0795",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1770,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0797",
+   "label": 1,
+   "prob": 0.9796676635742188
+  },
+  {
+   "idx": 1771,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0798",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1772,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0799",
+   "label": 1,
+   "prob": 0.7981867790222168
+  },
+  {
+   "idx": 1774,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0802",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1775,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0803",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1776,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0804",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1779,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0807",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1780,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0808",
+   "label": 1,
+   "prob": 0.9999545812606812
+  },
+  {
+   "idx": 1781,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0809",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1782,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0810",
+   "label": 1,
+   "prob": 0.9796676635742188
+  },
+  {
+   "idx": 1783,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0811",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1785,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0813",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1787,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0815",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1788,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0816",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1789,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0817",
+   "label": 0,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1790,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0818",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1792,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0820",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1793,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0821",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1794,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0822",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1796,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0824",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1798,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0826",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1801,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0829",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1802,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0830",
+   "label": 0,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1803,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0832",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1804,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0833",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1807,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0839",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1808,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0841",
+   "label": 0,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1809,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0842",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1810,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0844",
+   "label": 1,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1811,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0845",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1812,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0846",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1816,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0851",
+   "label": 0,
+   "prob": 0.7057850360870361
+  },
+  {
+   "idx": 1821,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0860",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1822,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0861",
+   "label": 0,
+   "prob": 0.9924227595329285
+  },
+  {
+   "idx": 1823,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0862",
+   "label": 1,
+   "prob": 0.9996646642684937
+  },
+  {
+   "idx": 1825,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0864",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1826,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0865",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1827,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0866",
+   "label": 1,
+   "prob": 0.977022647857666
+  },
+  {
+   "idx": 1829,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0869",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1830,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0870",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1831,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0871",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1832,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0872",
+   "label": 1,
+   "prob": 0.9840936064720154
+  },
+  {
+   "idx": 1833,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0873",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1834,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0875",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1835,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0877",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1837,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0879",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1838,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0880",
+   "label": 1,
+   "prob": 0.9996646642684937
+  },
+  {
+   "idx": 1839,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0881",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1841,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0884",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1842,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0887",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1843,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0888",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1846,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0893",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1849,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0898",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1850,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0901",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1855,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0906",
+   "label": 1,
+   "prob": 0.999373733997345
+  },
+  {
+   "idx": 1857,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0908",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1859,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0912",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1860,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0914",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1861,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0915",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1862,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0916",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1863,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0917",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1864,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0918",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1865,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0919",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1866,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0920",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1869,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0924",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1870,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0925",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1871,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0927",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1872,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0928",
+   "label": 1,
+   "prob": 0.9796676635742188
+  },
+  {
+   "idx": 1874,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0931",
+   "label": 0,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1876,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0933",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1877,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0934",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1878,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0940",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1880,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0946",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1881,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0947",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1882,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0948",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1884,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0952",
+   "label": 0,
+   "prob": 0.622459352016449
+  },
+  {
+   "idx": 1885,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0953",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1888,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0957",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1890,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0959",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1891,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0961",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1894,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0965",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1895,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0966",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1896,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0968",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1897,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0969",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1898,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0970",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1899,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0971",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1900,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0972",
+   "label": 1,
+   "prob": 0.9999039173126221
+  },
+  {
+   "idx": 1901,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0974",
+   "label": 1,
+   "prob": 0.9995694756507874
+  },
+  {
+   "idx": 1902,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0976",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1903,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0977",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1904,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0978",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1905,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0979",
+   "label": 0,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1906,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0980",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1908,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0982",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1910,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0984",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1913,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0987",
+   "label": 0,
+   "prob": 0.562176525592804
+  },
+  {
+   "idx": 1916,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0992",
+   "label": 0,
+   "prob": 0.8670357465744019
+  },
+  {
+   "idx": 1917,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0993",
+   "label": 1,
+   "prob": 0.9796676635742188
+  },
+  {
+   "idx": 1918,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0994",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1919,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0995",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1920,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0997",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1921,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0998",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1922,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0999",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1923,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1000",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1924,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1001",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1925,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1002",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1927,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1004",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1929,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1006",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1930,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1007",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1931,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1008",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1932,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1009",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1934,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1011",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1935,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1012",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1936,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1013",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1937,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1014",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1938,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1015",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1941,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1018",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1943,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1020",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1946,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1023",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1947,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1024",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1948,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1025",
+   "label": 1,
+   "prob": 0.9995121955871582
+  },
+  {
+   "idx": 1949,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1026",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1950,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1027",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1951,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1028",
+   "label": 0,
+   "prob": 0.46879062056541443
+  },
+  {
+   "idx": 1952,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1029",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1953,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1030",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1954,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1031",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1955,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1032",
+   "label": 0,
+   "prob": 0.3775406777858734
+  },
+  {
+   "idx": 1958,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1035",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1959,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1036",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1961,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1038",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1962,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1039",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1963,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1040",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1965,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1042",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1968,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1045",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1970,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1047",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1971,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1048",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1973,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1050",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1976,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1053",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1979,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1056",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1980,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1057",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1981,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1058",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1982,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1059",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1983,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1060",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1984,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1061",
+   "label": 1,
+   "prob": 0.7772998809814453
+  },
+  {
+   "idx": 1985,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1062",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1986,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1063",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1988,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1065",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1989,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1066",
+   "label": 1,
+   "prob": 0.562176525592804
+  },
+  {
+   "idx": 1990,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1067",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1991,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1068",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1993,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1070",
+   "label": 1,
+   "prob": 0.957912266254425
+  },
+  {
+   "idx": 1994,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1071",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1996,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1073",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1997,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1074",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1000,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0001",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1005,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0006",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1008,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0009",
+   "label": 0,
+   "prob": 0.8933094143867493
+  },
+  {
+   "idx": 1009,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0010",
+   "label": 1,
+   "prob": 0.8670357465744019
+  },
+  {
+   "idx": 1012,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0013",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1044,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0047",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1047,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0050",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1057,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0060",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1065,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0068",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1077,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0080",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1088,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0091",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1105,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0108",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1112,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0115",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1134,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0137",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1137,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0140",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1162,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0165",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1165,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0168",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1167,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0170",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1174,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0177",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1193,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0196",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1197,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0200",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1201,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0204",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1214,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0217",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1217,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0220",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1219,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0222",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1226,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0229",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1251,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0254",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1255,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0258",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1258,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0261",
+   "label": 0,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1263,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0266",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1266,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0269",
+   "label": 1,
+   "prob": 0.9999485015869141
+  },
+  {
+   "idx": 1284,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0309",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1312,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0337",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1316,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0341",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1324,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0349",
+   "label": 1,
+   "prob": 0.9840936064720154
+  },
+  {
+   "idx": 1344,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0369",
+   "label": 0,
+   "prob": 0.10669060051441193
+  },
+  {
+   "idx": 1355,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0380",
+   "label": 1,
+   "prob": 0.8807970285415649
+  },
+  {
+   "idx": 1358,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0383",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1363,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0388",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1377,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0402",
+   "label": 0,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1380,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0405",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1395,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0420",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1401,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0426",
+   "label": 1,
+   "prob": 0.9991958737373352
+  },
+  {
+   "idx": 1429,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0454",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1431,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0456",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1445,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0470",
+   "label": 1,
+   "prob": 0.9996646642684937
+  },
+  {
+   "idx": 1465,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0490",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1484,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0509",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1494,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0519",
+   "label": 0,
+   "prob": 0.977022647857666
+  },
+  {
+   "idx": 1506,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0531",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1507,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0532",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1511,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0536",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1516,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0541",
+   "label": 0,
+   "prob": 0.9992903470993042
+  },
+  {
+   "idx": 1527,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0552",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1528,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0553",
+   "label": 1,
+   "prob": 0.9999485015869141
+  },
+  {
+   "idx": 1536,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0561",
+   "label": 1,
+   "prob": 0.9992903470993042
+  },
+  {
+   "idx": 1542,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0567",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1545,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0570",
+   "label": 1,
+   "prob": 0.9978172779083252
+  },
+  {
+   "idx": 1552,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0577",
+   "label": 0,
+   "prob": 0.9820137619972229
+  },
+  {
+   "idx": 1553,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0578",
+   "label": 0,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1556,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0581",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1561,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0586",
+   "label": 1,
+   "prob": 0.9996199607849121
+  },
+  {
+   "idx": 1562,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0587",
+   "label": 1,
+   "prob": 0.9820137619972229
+  },
+  {
+   "idx": 1575,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0600",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1582,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0607",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1594,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0619",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1595,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0620",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1621,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0646",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1685,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0710",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1698,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0723",
+   "label": 1,
+   "prob": 0.7549149990081787
+  },
+  {
+   "idx": 1715,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0740",
+   "label": 0,
+   "prob": 0.9046505093574524
+  },
+  {
+   "idx": 1737,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0762",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1761,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0786",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1764,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0790",
+   "label": 1,
+   "prob": 0.977022647857666
+  },
+  {
+   "idx": 1778,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0806",
+   "label": 0,
+   "prob": 0.9149009585380554
+  },
+  {
+   "idx": 1786,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0814",
+   "label": 1,
+   "prob": 0.9997040629386902
+  },
+  {
+   "idx": 1791,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0819",
+   "label": 1,
+   "prob": 0.9999485015869141
+  },
+  {
+   "idx": 1797,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0825",
+   "label": 1,
+   "prob": 0.9999251365661621
+  },
+  {
+   "idx": 1800,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0828",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1813,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0848",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1814,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0849",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1818,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0853",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1844,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0889",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1847,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0896",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1851,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0902",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1858,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0910",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1867,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0921",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1868,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0923",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1873,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0929",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1887,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0956",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1893,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0964",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1940,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1017",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1956,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1033",
+   "label": 1,
+   "prob": 0.9995694756507874
+  },
+  {
+   "idx": 1960,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1037",
+   "label": 1,
+   "prob": 0.9999485015869141
+  },
+  {
+   "idx": 1964,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1041",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1966,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1043",
+   "label": 1,
+   "prob": 0.8175744414329529
+  },
+  {
+   "idx": 1967,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1044",
+   "label": 1,
+   "prob": 0.9997040629386902
+  },
+  {
+   "idx": 1969,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1046",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1975,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1052",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1992,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1069",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1002,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0003",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1003,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0004",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1007,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0008",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1035,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0036",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1036,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0039",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1038,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0041",
+   "label": 1,
+   "prob": 0.8670357465744019
+  },
+  {
+   "idx": 1046,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0049",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1052,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0055",
+   "label": 1,
+   "prob": 0.9999898672103882
+  },
+  {
+   "idx": 1056,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0059",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1066,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0069",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1067,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0070",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1068,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0071",
+   "label": 1,
+   "prob": 0.9968273043632507
+  },
+  {
+   "idx": 1074,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0077",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1081,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0084",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1082,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0085",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1084,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0087",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1094,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0097",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1099,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0102",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1103,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0106",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1110,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0113",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1111,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0114",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1119,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0122",
+   "label": 1,
+   "prob": 0.9999910593032837
+  },
+  {
+   "idx": 1128,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0131",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1140,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0143",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1144,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0147",
+   "label": 1,
+   "prob": 0.9999417066574097
+  },
+  {
+   "idx": 1149,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0152",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1151,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0154",
+   "label": 1,
+   "prob": 0.9999910593032837
+  },
+  {
+   "idx": 1152,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0155",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1157,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0160",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1171,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0174",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1198,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0201",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1205,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0208",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1207,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0210",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1209,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0212",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1216,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0219",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1221,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0224",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1222,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0225",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1223,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0226",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1227,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0230",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1228,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0231",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1234,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0237",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1236,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0239",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1237,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0240",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1238,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0241",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1240,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0243",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1242,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0245",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1244,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0247",
+   "label": 0,
+   "prob": 0.622459352016449
+  },
+  {
+   "idx": 1245,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0248",
+   "label": 1,
+   "prob": 0.9820137619972229
+  },
+  {
+   "idx": 1246,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0249",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1262,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0265",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1267,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0270",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1271,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0274",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1280,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0305",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1292,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0317",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1293,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0318",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1296,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0321",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1301,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0326",
+   "label": 1,
+   "prob": 0.6791787147521973
+  },
+  {
+   "idx": 1302,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0327",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1305,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0330",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1310,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0335",
+   "label": 0,
+   "prob": 0.03308597952127457
+  },
+  {
+   "idx": 1311,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0336",
+   "label": 0,
+   "prob": 0.042087726294994354
+  },
+  {
+   "idx": 1323,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0348",
+   "label": 1,
+   "prob": 0.9988304972648621
+  },
+  {
+   "idx": 1329,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0354",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1331,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0356",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1334,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0359",
+   "label": 1,
+   "prob": 0.9996646642684937
+  },
+  {
+   "idx": 1336,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0361",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1338,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0363",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1343,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0368",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1352,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0377",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1354,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0379",
+   "label": 1,
+   "prob": 0.970687747001648
+  },
+  {
+   "idx": 1360,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0385",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1365,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0390",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1366,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0391",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1367,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0392",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1370,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0395",
+   "label": 1,
+   "prob": 0.9241418242454529
+  },
+  {
+   "idx": 1373,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0398",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1374,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0399",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1376,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0401",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1382,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0407",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1386,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0411",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1390,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0415",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1391,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0416",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1400,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0425",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1407,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0432",
+   "label": 1,
+   "prob": 0.9940890073776245
+  },
+  {
+   "idx": 1423,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0448",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1430,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0455",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1432,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0457",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1433,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0458",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1435,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0460",
+   "label": 1,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1440,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0465",
+   "label": 1,
+   "prob": 0.9875683188438416
+  },
+  {
+   "idx": 1441,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0466",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1446,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0471",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1447,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0472",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1451,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0476",
+   "label": 0,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1453,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0478",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1454,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0479",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1455,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0480",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1459,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0484",
+   "label": 0,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1460,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0485",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1462,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0487",
+   "label": 0,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1466,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0491",
+   "label": 1,
+   "prob": 0.9999417066574097
+  },
+  {
+   "idx": 1468,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0493",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1482,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0507",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1490,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0515",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1492,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0517",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1497,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0522",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1501,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0526",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1504,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0529",
+   "label": 0,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1514,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0539",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1520,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0545",
+   "label": 1,
+   "prob": 0.9947799444198608
+  },
+  {
+   "idx": 1523,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0548",
+   "label": 1,
+   "prob": 0.9924227595329285
+  },
+  {
+   "idx": 1525,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0550",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1540,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0565",
+   "label": 1,
+   "prob": 0.9924227595329285
+  },
+  {
+   "idx": 1544,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0569",
+   "label": 1,
+   "prob": 0.9399133324623108
+  },
+  {
+   "idx": 1549,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0574",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1577,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0602",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1593,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0618",
+   "label": 1,
+   "prob": 0.9980732202529907
+  },
+  {
+   "idx": 1600,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0625",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1605,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0630",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1606,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0631",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1608,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0633",
+   "label": 1,
+   "prob": 0.9999339580535889
+  },
+  {
+   "idx": 1610,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0635",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1612,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0637",
+   "label": 1,
+   "prob": 0.9149009585380554
+  },
+  {
+   "idx": 1614,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0639",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1617,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0642",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1626,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0651",
+   "label": 1,
+   "prob": 0.9840936064720154
+  },
+  {
+   "idx": 1640,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0665",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1643,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0668",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1648,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0673",
+   "label": 0,
+   "prob": 0.4073334038257599
+  },
+  {
+   "idx": 1664,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0689",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1667,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0692",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1669,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0694",
+   "label": 1,
+   "prob": 0.9998601675033569
+  },
+  {
+   "idx": 1671,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0696",
+   "label": 1,
+   "prob": 0.9997040629386902
+  },
+  {
+   "idx": 1674,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0699",
+   "label": 1,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1683,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0708",
+   "label": 1,
+   "prob": 0.9982993006706238
+  },
+  {
+   "idx": 1687,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0712",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1691,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0716",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1695,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0720",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1700,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0725",
+   "label": 1,
+   "prob": 0.9999785423278809
+  },
+  {
+   "idx": 1709,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0734",
+   "label": 1,
+   "prob": 0.9999645948410034
+  },
+  {
+   "idx": 1722,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0747",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1724,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0749",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1735,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0760",
+   "label": 1,
+   "prob": 0.9999852180480957
+  },
+  {
+   "idx": 1736,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0761",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1738,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0763",
+   "label": 0,
+   "prob": 0.9990890026092529
+  },
+  {
+   "idx": 1743,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0768",
+   "label": 1,
+   "prob": 0.9998910427093506
+  },
+  {
+   "idx": 1747,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0772",
+   "label": 1,
+   "prob": 0.9997695088386536
+  },
+  {
+   "idx": 1750,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0775",
+   "label": 1,
+   "prob": 0.9933071732521057
+  },
+  {
+   "idx": 1752,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0777",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1753,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0778",
+   "label": 1,
+   "prob": 0.9999756813049316
+  },
+  {
+   "idx": 1769,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0796",
+   "label": 1,
+   "prob": 0.9902915358543396
+  },
+  {
+   "idx": 1773,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0801",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1777,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0805",
+   "label": 0,
+   "prob": 0.531209409236908
+  },
+  {
+   "idx": 1784,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0812",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1795,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0823",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1799,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0827",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1805,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0836",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1806,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0837",
+   "label": 1,
+   "prob": 0.9840936064720154
+  },
+  {
+   "idx": 1815,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0850",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1817,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0852",
+   "label": 1,
+   "prob": 0.9997387528419495
+  },
+  {
+   "idx": 1819,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0854",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1820,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0855",
+   "label": 1,
+   "prob": 0.998498797416687
+  },
+  {
+   "idx": 1824,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0863",
+   "label": 1,
+   "prob": 0.9999810457229614
+  },
+  {
+   "idx": 1828,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0868",
+   "label": 1,
+   "prob": 0.9999724626541138
+  },
+  {
+   "idx": 1836,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0878",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1840,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0882",
+   "label": 1,
+   "prob": 0.999987006187439
+  },
+  {
+   "idx": 1845,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0891",
+   "label": 1,
+   "prob": 0.9859364032745361
+  },
+  {
+   "idx": 1848,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0897",
+   "label": 1,
+   "prob": 0.9999599456787109
+  },
+  {
+   "idx": 1852,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0903",
+   "label": 1,
+   "prob": 0.9999687671661377
+  },
+  {
+   "idx": 1853,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0904",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1854,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0905",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1856,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0907",
+   "label": 1,
+   "prob": 0.9959298968315125
+  },
+  {
+   "idx": 1875,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0932",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1879,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0944",
+   "label": 1,
+   "prob": 0.9999833106994629
+  },
+  {
+   "idx": 1883,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0950",
+   "label": 0,
+   "prob": 0.9914224743843079
+  },
+  {
+   "idx": 1886,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0954",
+   "label": 1,
+   "prob": 0.9998766183853149
+  },
+  {
+   "idx": 1889,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0958",
+   "label": 1,
+   "prob": 0.9971990585327148
+  },
+  {
+   "idx": 1892,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0963",
+   "label": 1,
+   "prob": 0.9999885559082031
+  },
+  {
+   "idx": 1907,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0981",
+   "label": 1,
+   "prob": 0.9999151229858398
+  },
+  {
+   "idx": 1909,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0983",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1911,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0985",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1912,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0986",
+   "label": 1,
+   "prob": 0.9953904151916504
+  },
+  {
+   "idx": 1914,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0988",
+   "label": 1,
+   "prob": 0.9998205304145813
+  },
+  {
+   "idx": 1915,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_0990",
+   "label": 1,
+   "prob": 0.9989677667617798
+  },
+  {
+   "idx": 1926,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1003",
+   "label": 1,
+   "prob": 0.9975274205207825
+  },
+  {
+   "idx": 1928,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1005",
+   "label": 1,
+   "prob": 0.9840936064720154
+  },
+  {
+   "idx": 1933,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1010",
+   "label": 1,
+   "prob": 0.977022647857666
+  },
+  {
+   "idx": 1939,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1016",
+   "label": 1,
+   "prob": 0.999841570854187
+  },
+  {
+   "idx": 1942,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1019",
+   "label": 1,
+   "prob": 0.9964063763618469
+  },
+  {
+   "idx": 1944,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1021",
+   "label": 1,
+   "prob": 0.9992903470993042
+  },
+  {
+   "idx": 1945,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1022",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1957,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1034",
+   "label": 1,
+   "prob": 0.562176525592804
+  },
+  {
+   "idx": 1972,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1049",
+   "label": 1,
+   "prob": 0.9986749291419983
+  },
+  {
+   "idx": 1974,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1051",
+   "label": 0,
+   "prob": 0.14804719388484955
+  },
+  {
+   "idx": 1977,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1054",
+   "label": 0,
+   "prob": 0.16451646387577057
+  },
+  {
+   "idx": 1978,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1055",
+   "label": 0,
+   "prob": 0.3486451208591461
+  },
+  {
+   "idx": 1987,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1064",
+   "label": 1,
+   "prob": 0.9997965693473816
+  },
+  {
+   "idx": 1995,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1072",
+   "label": 1,
+   "prob": 0.9997040629386902
+  },
+  {
+   "idx": 1998,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1075",
+   "label": 1,
+   "prob": 0.9890130758285522
+  },
+  {
+   "idx": 1999,
+   "dataset": "dblp",
+   "index_state": "windex",
+   "qid": "dblp_1076",
+   "label": 1,
+   "prob": 0.9997040629386902
+  }
+ ]
+}

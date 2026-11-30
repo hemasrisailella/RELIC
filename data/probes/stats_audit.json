@@ -1,0 +1,532 @@
+{
+ "databases": {
+  "bird": {
+   "db": "bird",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "dblp": {
+   "db": "dblp",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "dsb": {
+   "db": "dsb_10gb",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "enron": {
+   "db": "enron",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "imdb": {
+   "db": "imdb",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "prosite": {
+   "db": "prosite",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "tpcds": {
+   "db": "tpc_ds_10gb",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "tpch": {
+   "db": "tpch_10gb",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "us_acc": {
+   "db": "us_acc",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  },
+  "webpages": {
+   "db": "webpages",
+   "auto_create": true,
+   "auto_update": true,
+   "auto_update_async": false,
+   "compat": 170
+  }
+ },
+ "columns": [
+  {
+   "dataset": "bird",
+   "table": "bird_text",
+   "column": "content",
+   "type": "nvarchar",
+   "max_length": -1,
+   "indexed": false,
+   "stats": [
+    {
+     "name": "_WA_Sys_00000003_48CFD27E",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 98487,
+     "rows_sampled": 98487,
+     "steps": 73,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:14:54",
+     "is_index": false
+    }
+   ]
+  },
+  {
+   "dataset": "dblp",
+   "table": "dblp_large",
+   "column": "title",
+   "type": "nvarchar",
+   "max_length": 1400,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "_WA_Sys_00000003_48CFD27E",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 1614200,
+     "rows_sampled": 1614200,
+     "steps": 97,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:14:57",
+     "is_index": false
+    },
+    {
+     "name": "ix_dblp_large_title",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 1614200,
+     "rows_sampled": 1614200,
+     "steps": 87,
+     "modifications": 0,
+     "last_updated": "2026-11-10 11:12:49",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "dsb",
+   "table": "item",
+   "column": "i_item_desc",
+   "type": "nvarchar",
+   "max_length": 400,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_item_i_item_desc",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 101978,
+     "rows_sampled": 101978,
+     "steps": 75,
+     "modifications": 0,
+     "last_updated": "2026-08-29 06:55:49",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "enron",
+   "table": "emails",
+   "column": "subject",
+   "type": "nvarchar",
+   "max_length": 600,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "_WA_Sys_00000001_48CFD27E",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 517401,
+     "rows_sampled": 517401,
+     "steps": 158,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:14:59",
+     "is_index": false
+    },
+    {
+     "name": "ix_emails_subject",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 517401,
+     "rows_sampled": 517401,
+     "steps": 84,
+     "modifications": 0,
+     "last_updated": "2026-11-10 11:12:11",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "imdb",
+   "table": "name_basics",
+   "column": "primaryname",
+   "type": "nvarchar",
+   "max_length": 300,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "_WA_Sys_00000002_48CFD27E",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 15542711,
+     "rows_sampled": 15542711,
+     "steps": 201,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:09",
+     "is_index": false
+    },
+    {
+     "name": "ix_name_basics_primaryname",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 15542711,
+     "rows_sampled": 15542711,
+     "steps": 201,
+     "modifications": 0,
+     "last_updated": "2026-11-10 11:22:03",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "imdb",
+   "table": "title_basics",
+   "column": "primarytitle",
+   "type": "nvarchar",
+   "max_length": 1000,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "_WA_Sys_00000003_49C3F6B7",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 12687304,
+     "rows_sampled": 12687304,
+     "steps": 174,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:18",
+     "is_index": false
+    },
+    {
+     "name": "ix_title_basics_primarytitle",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 12687304,
+     "rows_sampled": 12687304,
+     "steps": 158,
+     "modifications": 0,
+     "last_updated": "2026-11-10 11:19:20",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "prosite",
+   "table": "protein_seq",
+   "column": "sequence",
+   "type": "nvarchar",
+   "max_length": -1,
+   "indexed": false,
+   "stats": [
+    {
+     "name": "_WA_Sys_00000001_49C3F6B7",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 100000,
+     "rows_sampled": 100000,
+     "steps": 72,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:21",
+     "is_index": false
+    }
+   ]
+  },
+  {
+   "dataset": "tpcds",
+   "table": "customer",
+   "column": "c_email_address",
+   "type": "nchar",
+   "max_length": 100,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_customer_c_email_address",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 500000,
+     "rows_sampled": 500000,
+     "steps": 193,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:22",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "tpcds",
+   "table": "customer",
+   "column": "c_last_name",
+   "type": "nchar",
+   "max_length": 60,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_customer_c_last_name",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 500000,
+     "rows_sampled": 500000,
+     "steps": 201,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:22",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "tpcds",
+   "table": "item",
+   "column": "i_item_desc",
+   "type": "nvarchar",
+   "max_length": 400,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_item_i_item_desc",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 102000,
+     "rows_sampled": 102000,
+     "steps": 73,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:23",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "tpcds",
+   "table": "item",
+   "column": "i_product_name",
+   "type": "nchar",
+   "max_length": 100,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_item_i_product_name",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 102000,
+     "rows_sampled": 102000,
+     "steps": 199,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:23",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "tpch",
+   "table": "customer",
+   "column": "c_phone",
+   "type": "nchar",
+   "max_length": 30,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_customer_c_phone",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 1500000,
+     "rows_sampled": 1500000,
+     "steps": 173,
+     "modifications": 0,
+     "last_updated": "2026-09-28 13:46:21",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "tpch",
+   "table": "lineitem",
+   "column": "l_comment",
+   "type": "nvarchar",
+   "max_length": 88,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_lineitem_l_comment",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 59986052,
+     "rows_sampled": 59986052,
+     "steps": 200,
+     "modifications": 0,
+     "last_updated": "2026-08-28 17:07:00",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "tpch",
+   "table": "orders",
+   "column": "o_comment",
+   "type": "nvarchar",
+   "max_length": 158,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_orders_o_comment",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 15000000,
+     "rows_sampled": 15000000,
+     "steps": 182,
+     "modifications": 0,
+     "last_updated": "2026-08-28 17:07:27",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "tpch",
+   "table": "part",
+   "column": "p_name",
+   "type": "nvarchar",
+   "max_length": 110,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "ix_part_p_name",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 2000000,
+     "rows_sampled": 2000000,
+     "steps": 196,
+     "modifications": 0,
+     "last_updated": "2026-08-28 17:07:31",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "us_acc",
+   "table": "us_accidents",
+   "column": "description",
+   "type": "nvarchar",
+   "max_length": 1400,
+   "indexed": true,
+   "stats": [
+    {
+     "name": "_WA_Sys_0000000B_48CFD27E",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 7728394,
+     "rows_sampled": 7728394,
+     "steps": 80,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:34",
+     "is_index": false
+    },
+    {
+     "name": "ix_us_accidents_description",
+     "auto_created": false,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 7728394,
+     "rows_sampled": 7728394,
+     "steps": 60,
+     "modifications": 0,
+     "last_updated": "2026-11-10 11:15:36",
+     "is_index": true
+    }
+   ]
+  },
+  {
+   "dataset": "webpages",
+   "table": "pages",
+   "column": "content",
+   "type": "nvarchar",
+   "max_length": -1,
+   "indexed": false,
+   "stats": [
+    {
+     "name": "_WA_Sys_00000001_48CFD27E",
+     "auto_created": true,
+     "user_created": false,
+     "filtered": false,
+     "no_recompute": false,
+     "rows": 53362,
+     "rows_sampled": 53362,
+     "steps": 73,
+     "modifications": 0,
+     "last_updated": "2026-11-28 19:15:36",
+     "is_index": false
+    }
+   ]
+  }
+ ]
+}

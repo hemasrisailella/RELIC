@@ -1,0 +1,94 @@
+{
+ "cap": null,
+ "budget": 0.0,
+ "stage1_only": false,
+ "started": "2026-11-27 20:22:55",
+ "finished": "2026-11-27 20:35:22",
+ "columns": {
+  "bird.bird_text.content": {
+   "profile_s": 0.7437880523502827,
+   "sample_s": 0.419056985527277,
+   "sample_n": 5000
+  },
+  "dblp.dblp_large.title": {
+   "profile_s": 0.20429210737347603,
+   "sample_s": 0.313579685986042,
+   "sample_n": 5000
+  },
+  "dsb.item.i_item_desc": {
+   "profile_s": 0.21539569646120071,
+   "sample_s": 0.37063323706388474,
+   "sample_n": 5000
+  },
+  "enron.emails.subject": {
+   "profile_s": 0.22376834973692894,
+   "sample_s": 0.18770499899983406,
+   "sample_n": 5000
+  },
+  "imdb.title_basics.primarytitle": {
+   "profile_s": 0.5697499662637711,
+   "sample_s": 0.10264361277222633,
+   "sample_n": 5000
+  },
+  "imdb.name_basics.primaryname": {
+   "profile_s": 0.6971894316375256,
+   "sample_s": 0.06684844940900803,
+   "sample_n": 5000
+  },
+  "prosite.protein_seq.sequence": {
+   "profile_s": 0.9308070167899132,
+   "sample_s": 0.9659020006656647,
+   "sample_n": 5000
+  },
+  "tpcds.item.i_item_desc": {
+   "profile_s": 0.3406802527606487,
+   "sample_s": 0.48461563512682915,
+   "sample_n": 5000
+  },
+  "tpcds.item.i_product_name": {
+   "profile_s": 0.32983285188674927,
+   "sample_s": 0.41430745273828506,
+   "sample_n": 5000
+  },
+  "tpcds.customer.c_last_name": {
+   "profile_s": 0.8419932797551155,
+   "sample_s": 0.0788092128932476,
+   "sample_n": 5000
+  },
+  "tpcds.customer.c_email_address": {
+   "profile_s": 1.2463775128126144,
+   "sample_s": 0.3104323036968708,
+   "sample_n": 5000
+  },
+  "tpch.lineitem.l_comment": {
+   "profile_s": 2.5270874574780464,
+   "sample_s": 0.13847805187106133,
+   "sample_n": 5000
+  },
+  "tpch.part.p_name": {
+   "profile_s": 0.1473781242966652,
+   "sample_s": 0.11616768687963486,
+   "sample_n": 5000
+  },
+  "tpch.orders.o_comment": {
+   "profile_s": 8.080538775771856,
+   "sample_s": 0.2600100189447403,
+   "sample_n": 5000
+  },
+  "tpch.customer.c_phone": {
+   "profile_s": 0.34477391093969345,
+   "sample_s": 0.06148228794336319,
+   "sample_n": 5000
+  },
+  "us_acc.us_accidents.description": {
+   "profile_s": 0.4829346016049385,
+   "sample_s": 0.3206334635615349,
+   "sample_n": 5000
+  },
+  "webpages.pages.content": {
+   "profile_s": 5.060572594404221,
+   "sample_s": 6.575274962931871,
+   "sample_n": 5000
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "corpus": 16031,
+ "patterns": 1000,
+ "agree": 1000,
+ "differ": 0,
+ "errors": 0,
+ "status": {
+  "complete": 402,
+  "partial": 598,
+  "other": 0
+ },
+ "failures": []
+}

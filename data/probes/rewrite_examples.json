@@ -1,0 +1,74 @@
+[
+ {
+  "qid": "prosite_0044",
+  "source": "training-data",
+  "src_dataset": "prosite",
+  "table": "protein_seq",
+  "column": "sequence",
+  "pattern": "[KRHQSA][DENQ]EL$",
+  "status": "complete",
+  "where": "(sequence LIKE N'%[KRHQSA][DENQ]EL')",
+  "printed": "(sequence LIKE '%[KRHQSA][DENQ]EL')",
+  "rows": 22
+ },
+ {
+  "qid": "enron_1063",
+  "source": "enron_ie",
+  "src_dataset": "enron",
+  "table": "emails",
+  "column": "subject",
+  "pattern": "(\\d{1,2}:\\d{2}(:\\d{2})?)\\s*",
+  "status": "complete",
+  "where": "(subject LIKE N'%[0-9]:[0-9][0-9]%')",
+  "printed": "(subject LIKE '%[0-9]:[0-9][0-9]%')",
+  "rows": 2768
+ },
+ {
+  "qid": "dblp_0447",
+  "source": "hf-regex101",
+  "src_dataset": "",
+  "table": "dblp_large",
+  "column": "title",
+  "pattern": "\\(|\\)",
+  "status": "complete",
+  "where": "(title LIKE N'%[()]%')",
+  "printed": "(title LIKE '%[()]%')",
+  "rows": 39709
+ },
+ {
+  "qid": "webpages_0454",
+  "source": "hf-regex101",
+  "src_dataset": "",
+  "table": "pages",
+  "column": "content",
+  "pattern": "<.*?>",
+  "status": "partial",
+  "where": "((content LIKE N'%<%>%')) AND REGEXP_LIKE(content, N'<.*?>')",
+  "printed": "(content LIKE '%<%>%') AND REGEXP_LIKE(content, '<.*?>')",
+  "rows": 2579
+ },
+ {
+  "qid": "us_acc_0242",
+  "source": "training-data",
+  "src_dataset": "us_acc",
+  "table": "us_accidents",
+  "column": "description",
+  "pattern": "on (.+) at (.+)",
+  "status": "partial",
+  "where": "((description LIKE N'%on _% at _%')) AND REGEXP_LIKE(description, N'on (.+) at (.+)')",
+  "printed": "(description LIKE '%on _% at _%') AND REGEXP_LIKE(description, 'on (.+) at (.+)')",
+  "rows": 2675767
+ },
+ {
+  "qid": "dblp_0342",
+  "source": "structured-regex",
+  "src_dataset": "",
+  "table": "dblp_large",
+  "column": "title",
+  "pattern": "^RP.*$",
+  "status": "partial",
+  "where": "((title LIKE N'RP%')) AND REGEXP_LIKE(title, N'^RP.*$')",
+  "printed": "(title LIKE 'RP%') AND REGEXP_LIKE(title, '^RP.*$')",
+  "rows": 56
+ }
+]

@@ -1,0 +1,21 @@
+id,dataset,kind,sample_n,est_rows,n_tokens,alphabet_size,avg_len,bins
+tpch_l_comment,tpch,prose,202769,59986052,1387,35,26.5,unique=4; ultra_rare=428; rare=482; low=414; medium=56; common=3
+tpch_o_comment,tpch,prose,207337,15000000,1383,35,48.5,unique=6; ultra_rare=399; rare=499; low=414; medium=51; common=14
+tpcds_item_desc,tpcds,prose,101745,102000,9764,55,100.5,unique=1235; ultra_rare=3663; rare=2615; low=1984; medium=256; common=11
+dsb_item_desc,dsb,prose,101732,101978,9780,55,101.1,unique=1215; ultra_rare=3685; rare=2618; low=1997; medium=253; common=12
+usacc_desc,us_acc,prose,203270,7728394,32469,93,68.5,unique=14333; ultra_rare=13847; rare=3543; low=630; medium=95; common=19; very_common=2
+enron_body,enron,prose,201873,517401,311541,97,1502.2,ultra_rare=13148; rare=27271; low=7758; medium=1665; common=148; very_common=10
+webpages_content,webpages,prose,53362,53362,1325038,9685,5205.3,rare=23828; low=21313; medium=4386; common=448; very_common=25
+bird_content,bird,prose,98487,98487,97419,852,306.6,unique=9257; ultra_rare=27381; rare=10283; low=2617; medium=432; common=30
+dblp_title,dblp,title,198324,1614200,62796,173,68.5,unique=21475; ultra_rare=22002; rare=5220; low=1211; medium=86; common=6
+imdb_title,imdb,title,201019,12687304,82404,162,20.1,unique=19258; ultra_rare=27502; rare=2977; low=252; medium=10; common=1
+dblp_authors,dblp,name,198356,1614200,133334,119,38.0,ultra_rare=43232; rare=6124; low=616; medium=28
+imdb_name,imdb,name,200571,15542711,116497,172,13.5,unique=17814; ultra_rare=29539; rare=2445; low=202
+tpcds_lastname,tpcds,name,193875,500000,4999,53,30.0,unique=7; ultra_rare=2979; rare=1864; low=146; medium=3
+tpch_p_name,tpch,vocab,199013,2000039,92,26,32.7,medium=92
+tpcds_prod_name,tpcds,vocab,101751,102000,75258,17,50.0,unique=48343; ultra_rare=756; rare=730; low=160; medium=10; common=1
+tpcds_email,tpcds,email,192680,500000,182304,65,50.0,unique=39272; ultra_rare=7722; rare=2605; low=387; medium=11; common=3
+tpch_c_phone,tpch,phone,193387,1500000,9925,11,15.0,ultra_rare=3157; rare=5843; low=900; medium=25
+enron_subject,enron,prose,199569,517401,28280,97,28.3,unique=9092; ultra_rare=15000; rare=3505; low=638; medium=44; common=1
+prosite_seq,prosite,protein,100000,100000,172740,23,458.0,low=34225; medium=14801; common=974
+dna_seq,dna,dna,23209,23209,320,4,200.0,medium=1; common=109; very_common=210

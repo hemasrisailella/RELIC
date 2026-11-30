@@ -1,0 +1,78 @@
+{
+ "Latin1_General_100_BIN2": {
+  "lengths": {
+   "a + U+1F600 + b": {
+    "len": 4,
+    "bytes": 8
+   },
+   "axb": {
+    "len": 3,
+    "bytes": 6
+   },
+   "ab": {
+    "len": 2,
+    "bytes": 4
+   }
+  },
+  "matches": {
+   "LIKE a_b": [
+    "axb"
+   ],
+   "LIKE a__b": [
+    "a + U+1F600 + b"
+   ],
+   "LIKE a[^x]b": [],
+   "LIKE a[^x][^x]b": [
+    "a + U+1F600 + b"
+   ],
+   "LIKE %_%_% (2+ chars)": [
+    "a + U+1F600 + b",
+    "axb",
+    "ab"
+   ],
+   "REGEXP ^a.b$": [
+    "a + U+1F600 + b",
+    "axb"
+   ],
+   "REGEXP ^a..b$": []
+  }
+ },
+ "Latin1_General_100_BIN2_UTF8": {
+  "lengths": {
+   "a + U+1F600 + b": {
+    "len": 4,
+    "bytes": 8
+   },
+   "axb": {
+    "len": 3,
+    "bytes": 6
+   },
+   "ab": {
+    "len": 2,
+    "bytes": 4
+   }
+  },
+  "matches": {
+   "LIKE a_b": [
+    "axb"
+   ],
+   "LIKE a__b": [
+    "a + U+1F600 + b"
+   ],
+   "LIKE a[^x]b": [],
+   "LIKE a[^x][^x]b": [
+    "a + U+1F600 + b"
+   ],
+   "LIKE %_%_% (2+ chars)": [
+    "a + U+1F600 + b",
+    "axb",
+    "ab"
+   ],
+   "REGEXP ^a.b$": [
+    "a + U+1F600 + b",
+    "axb"
+   ],
+   "REGEXP ^a..b$": []
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "_source": "Read on the GPU box on 2026-11-28 (modeling/gpu_run.py exec): library versions from the training venv; nvidia-smi -L; lscpu; free -g; train_runtime from <gpu_workdir>/lodo_cur.log and train_cur.log; recipe from lodo_cur.sh / train_cur.sh and finetune_mss.py; other users' jobs seen on GPUs 0, 1-3 and 7 during the runs (nvidia-smi).",
+ "server": {
+  "cpu": "AMD EPYC 7713 64-Core Processor",
+  "logical_cpus": 256,
+  "memory_gib": 1007,
+  "gpus": 8,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "shared_with_other_users": true
+ },
+ "software": {
+  "torch": "2.5.1",
+  "cuda": "12.1",
+  "transformers": "4.57.6",
+  "peft": "0.21.2",
+  "bitsandbytes": "0.50.2",
+  "accelerate": "1.15.0"
+ },
+ "recipe": {
+  "base": "Qwen/Qwen3-32B",
+  "quant": "4-bit NF4, double quantization, bfloat16 compute",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lora_targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "epochs": 2,
+  "lr": 0.0001,
+  "schedule": "linear decay, no warmup (Trainer default)",
+  "optimizer": "AdamW (Trainer default)",
+  "max_len_tokens": 4096,
+  "loss": "answer tokens only",
+  "gradient_checkpointing": true,
+  "per_device_batch": 1,
+  "lodo": {
+   "gpus": 4,
+   "effective_batch": 16
+  },
+  "held_out_patterns": {
+   "gpus": 3,
+   "effective_batch": 15
+  }
+ },
+ "train_runtime_s": {
+  "lodo_bird": 8233.793,
+  "lodo_dblp": 8201.5724,
+  "lodo_dsb": 8227.1997,
+  "lodo_enron": 8212.8638,
+  "lodo_imdb": 8245.7256,
+  "lodo_prosite": 8239.8237,
+  "lodo_tpcds": 8230.0929,
+  "lodo_tpch": 8232.5776,
+  "lodo_us_acc": 8252.1739,
+  "lodo_webpages": 8288.5972,
+  "held_out_patterns": 9234.5216
+ },
+ "train_cards": {
+  "lodo_fold": 8100,
+  "held_out_patterns": 7000
+ },
+ "scoring": "score_mss.py: batch size 1, one process per GPU, prefix '{\"beneficial\": ' teacher-forced, sigmoid(logit_true - logit_false); seconds_per_card recorded in stack_cur/lodo/<fold>.<split>.json"
+}

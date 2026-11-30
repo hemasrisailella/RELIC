@@ -1,0 +1,70 @@
+{
+ "cap": 10000,
+ "split_alternatives_cap": 4096,
+ "split_work_cap": 2000,
+ "length_cap": 4000,
+ "workload": {
+  "n": 9122,
+  "weighted": 10000,
+  "exact": {
+   "exact": 6720,
+   "F:unbounded-dot": 2640,
+   "F:unbounded-repeat": 580,
+   "cap:paths": 50,
+   "F:boundary": 10
+  },
+  "max_paths_exact": 990,
+  "max_split_work": 1356,
+  "paths_exceeded": 50,
+  "paths_decisive": 0,
+  "length": 0,
+  "split_work": 0,
+  "split_alternatives": 0,
+  "timeout_4s": 0
+ },
+ "library": {
+  "n": 988,
+  "weighted": 988,
+  "exact": {
+   "exact": 661,
+   "F:unbounded-dot": 264,
+   "F:unbounded-repeat": 57,
+   "cap:paths": 5,
+   "F:boundary": 1
+  },
+  "max_paths_exact": 990,
+  "max_split_work": 1356,
+  "paths_exceeded": 5,
+  "paths_decisive": 0,
+  "length": 0,
+  "split_work": 0,
+  "split_alternatives": 0,
+  "timeout_4s": 0
+ },
+ "raw_accepted": {
+  "n": 9050,
+  "weighted": 9050,
+  "exact": {
+   "exact": 5471,
+   "F:unbounded-dot": 766,
+   "F:unbounded-repeat": 2520,
+   "empty": 36,
+   "F:boundary": 153,
+   "cap:paths": 99,
+   "pre:declined": 2,
+   "pre:lines": 1,
+   "pre:syntax": 1,
+   "cap:length": 1
+  },
+  "max_paths_exact": 10000,
+  "max_split_work": 1356,
+  "paths_exceeded": 99,
+  "paths_decisive": 34,
+  "length": 1,
+  "split_work": 4,
+  "split_alternatives": 0,
+  "timeout_4s": 19,
+  "raw_entries": 11537,
+  "raw_distinct": 11227
+ }
+}

@@ -1,0 +1,138 @@
+[
+ {
+  "dataset": "prosite",
+  "table": "protein_seq",
+  "column": "sequence",
+  "rows": 100000,
+  "supplementary_rows": 0,
+  "seconds": 0.2
+ },
+ {
+  "dataset": "bird",
+  "table": "bird_text",
+  "column": "content",
+  "rows": 98487,
+  "supplementary_rows": 0,
+  "seconds": 0.1
+ },
+ {
+  "dataset": "webpages",
+  "table": "pages",
+  "column": "content",
+  "rows": 53362,
+  "supplementary_rows": 65,
+  "seconds": 0.6
+ },
+ {
+  "dataset": "dsb",
+  "table": "item",
+  "column": "i_item_desc",
+  "rows": 101978,
+  "supplementary_rows": 0,
+  "seconds": 0.8
+ },
+ {
+  "dataset": "tpcds",
+  "table": "item",
+  "column": "i_item_desc",
+  "rows": 102000,
+  "supplementary_rows": 0,
+  "seconds": 0.5
+ },
+ {
+  "dataset": "tpcds",
+  "table": "customer",
+  "column": "c_last_name",
+  "rows": 500000,
+  "supplementary_rows": 0,
+  "seconds": 1.0
+ },
+ {
+  "dataset": "tpcds",
+  "table": "item",
+  "column": "i_product_name",
+  "rows": 102000,
+  "supplementary_rows": 0,
+  "seconds": 0.3
+ },
+ {
+  "dataset": "tpcds",
+  "table": "customer",
+  "column": "c_email_address",
+  "rows": 500000,
+  "supplementary_rows": 0,
+  "seconds": 0.5
+ },
+ {
+  "dataset": "enron",
+  "table": "emails",
+  "column": "subject",
+  "rows": 517401,
+  "supplementary_rows": 0,
+  "seconds": 1.0
+ },
+ {
+  "dataset": "dblp",
+  "table": "dblp_large",
+  "column": "title",
+  "rows": 1614200,
+  "supplementary_rows": 0,
+  "seconds": 0.8
+ },
+ {
+  "dataset": "us_acc",
+  "table": "us_accidents",
+  "column": "description",
+  "rows": 7728394,
+  "supplementary_rows": 0,
+  "seconds": 4.3
+ },
+ {
+  "dataset": "imdb",
+  "table": "title_basics",
+  "column": "primarytitle",
+  "rows": 12687304,
+  "supplementary_rows": 0,
+  "seconds": 1.6
+ },
+ {
+  "dataset": "imdb",
+  "table": "name_basics",
+  "column": "primaryname",
+  "rows": 15542711,
+  "supplementary_rows": 1,
+  "seconds": 1.0
+ },
+ {
+  "dataset": "tpch",
+  "table": "lineitem",
+  "column": "l_comment",
+  "rows": 59986052,
+  "supplementary_rows": 0,
+  "seconds": 9.5
+ },
+ {
+  "dataset": "tpch",
+  "table": "orders",
+  "column": "o_comment",
+  "rows": 15000000,
+  "supplementary_rows": 0,
+  "seconds": 9.8
+ },
+ {
+  "dataset": "tpch",
+  "table": "customer",
+  "column": "c_phone",
+  "rows": 1500000,
+  "supplementary_rows": 0,
+  "seconds": 0.3
+ },
+ {
+  "dataset": "tpch",
+  "table": "part",
+  "column": "p_name",
+  "rows": 2000000,
+  "supplementary_rows": 0,
+  "seconds": 0.9
+ }
+]

@@ -1,0 +1,1388 @@
+[
+ {
+  "qid": "prosite_0338",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "^.*SS.*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5325.36,
+   "cost": 9.49231,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5325.36,
+   "cost": 9.49231,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3151.05,
+   "cost": 9.40133,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3151.05,
+   "cost": 9.40133,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1864.5,
+   "cost": 9.36638,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1864.5,
+   "cost": 9.36638,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0344",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "^(?:S|v).*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 245.902,
+   "cost": 9.31482,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 245.902,
+   "cost": 9.31482,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 73.7705,
+   "cost": 9.29381,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 73.7705,
+   "cost": 9.29381,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 6.67887,
+   "cost": 9.30151,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 6.67887,
+   "cost": 9.30151,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0350",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "^[ADEGLPRSTV].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2564.4,
+   "cost": 9.39584,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2564.4,
+   "cost": 9.39584,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 769.321,
+   "cost": 9.31811,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 769.321,
+   "cost": 9.31811,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 224.926,
+   "cost": 9.30909,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 224.926,
+   "cost": 9.30909,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0361",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "\\#\\[.*(GLS|RSL|ALR|ASP).*\\((.*)\\)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3623.32,
+   "cost": 9.46034,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3623.32,
+   "cost": 9.46034,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1458.72,
+   "cost": 9.3422,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1458.72,
+   "cost": 9.3422,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 587.268,
+   "cost": 9.34925,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 587.268,
+   "cost": 9.34925,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0397",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "\\[(.*?)\\]",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0403",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "\\[(.*?)\\](\\(.*?\\))",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0414",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "^(a|A)WGF(\\.<.+>)?$|^(.+)\\[\\]$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.41935,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.41935,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.31955,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.31955,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.32848,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.32848,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0423",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "<%=?(.+)%>",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3268.81,
+   "cost": 9.43045,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3268.81,
+   "cost": 9.43045,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1187.24,
+   "cost": 9.33272,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1187.24,
+   "cost": 9.33272,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 431.207,
+   "cost": 9.3263,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 431.207,
+   "cost": 9.3263,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0440",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "(\\^)|(\\\\)(!?.+[ACDEFGHIKLMNPQRSTVWY])(\\\\.*)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3269.13,
+   "cost": 9.43921,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 3269.13,
+   "cost": 9.43921,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1187.47,
+   "cost": 9.33272,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1187.47,
+   "cost": 9.33272,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 431.331,
+   "cost": 9.33505,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 431.331,
+   "cost": 9.33505,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0456",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "\\\\\">(.*?)<\\/td>",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0469",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "{%(.+)%}",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0931",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "(SAL.*PVL)|(VAA.*TEE)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 386.417,
+   "cost": 9.32973,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 386.417,
+   "cost": 9.32973,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 115.925,
+   "cost": 9.29528,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 115.925,
+   "cost": 9.29528,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 13.1566,
+   "cost": 9.31169,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 13.1566,
+   "cost": 9.31169,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0261",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "ly0?|^_ko[^KR].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.33832,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.33832,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.29786,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.29786,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.31322,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.31322,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0263",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "1.0|^_9wz_AANI[^GT].*$",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.33832,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.33832,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.29786,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.29786,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.31322,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.31322,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_0487",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "(ASE|DVL).*VTE|LAL[GAT]{2,5}",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 245.902,
+   "cost": 9.33357,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 245.902,
+   "cost": 9.33357,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 73.7705,
+   "cost": 9.29381,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 73.7705,
+   "cost": 9.29381,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 6.67887,
+   "cost": 9.32026,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 6.67887,
+   "cost": 9.32026,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_1030",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "(RPDQ:\\s*.{1,40}\\s*\\[IKIS:.{5,50}\\])|(SESF:\\s*.{1,50}\\s*\\n\\s*To:)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.4106,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.8,
+   "cost": 9.4106,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.31955,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.48,
+   "cost": 9.31955,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.31973,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.216,
+   "cost": 9.31973,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_1043",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "\\n\\s*SGR\\s*(\\n|(\\W+(:|KEL|To|VAV))([ACDEFGHIKLMNPQRSTVWY]))*",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 737.705,
+   "cost": 9.33201,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 737.705,
+   "cost": 9.33201,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 221.311,
+   "cost": 9.29896,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 221.311,
+   "cost": 9.29896,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 34.7044,
+   "cost": 9.30244,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 34.7044,
+   "cost": 9.30244,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_1047",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "((VTRG|(T/L)|TL|PC|DVDP|KAYE|RKC|EASP|VSLQ|FGGD-in\\s+(NPSI|LVNE)|QTSQ|FFDQ|FGSK))(.{0,10}\\s*(-|\\d|\\.| |\\(|\\)){4,15})*",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5144.17,
+   "cost": 9.61223,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 5144.17,
+   "cost": 9.61223,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2940.28,
+   "cost": 9.39397,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2940.28,
+   "cost": 9.39397,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1680.59,
+   "cost": 9.4862,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1680.59,
+   "cost": 9.4862,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_1049",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "(An GGK|An DAK|Am|am|SGR|SLI|GDV|LAE|ALG|RAL)?[PT]*(SIS|TTD|GGR|SGE)\\b\\s*,?\\s*([AEGLPRSTV].\\-\\,])*\\d([ADILT])*",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2737.33,
+   "cost": 9.42938,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2737.33,
+   "cost": 9.42938,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 832.553,
+   "cost": 9.32032,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 832.553,
+   "cost": 9.32032,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 253.219,
+   "cost": 9.33758,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 253.219,
+   "cost": 9.33758,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_1056",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "(FAA:)|(RKR\\s*\\n)",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1159.25,
+   "cost": 9.35674,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 1159.25,
+   "cost": 9.35674,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 347.775,
+   "cost": 9.30338,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 347.775,
+   "cost": 9.30338,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 68.3639,
+   "cost": 9.31362,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 68.3639,
+   "cost": 9.31362,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ },
+ {
+  "qid": "prosite_1062",
+  "table": "protein_seq",
+  "column": "sequence",
+  "regex": "\\d+(\\.\\d+)?\\%",
+  "plain_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "plain_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 2700.0,
+   "cost": 9.40057,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "case_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 810.0,
+   "cost": 9.31953,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_windex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  },
+  "guard_woindex": {
+   "seek": false,
+   "index_scan": false,
+   "index": null,
+   "parallel": true,
+   "est_rows": 243.0,
+   "cost": 9.30972,
+   "residual_parallel": true,
+   "ops": "Parallelism -> Filter -> Compute Scalar -> Table Scan"
+  }
+ }
+]

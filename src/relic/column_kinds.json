@@ -1,0 +1,78 @@
+{
+ "bird.bird_text.content": {
+  "kind": "prose",
+  "db": "bird"
+ },
+ "dblp.dblp_large.title": {
+  "kind": "title",
+  "db": "dblp"
+ },
+ "dblp.dblp_large.authors": {
+  "kind": "name",
+  "db": "dblp"
+ },
+ "dsb.item.i_item_desc": {
+  "kind": "prose",
+  "db": "dsb_10gb"
+ },
+ "enron.emails.body": {
+  "kind": "prose",
+  "db": "enron"
+ },
+ "enron.emails.subject": {
+  "kind": "prose",
+  "db": "enron"
+ },
+ "imdb.title_basics.primarytitle": {
+  "kind": "title",
+  "db": "imdb"
+ },
+ "imdb.name_basics.primaryname": {
+  "kind": "name",
+  "db": "imdb"
+ },
+ "prosite.protein_seq.sequence": {
+  "kind": "protein",
+  "db": "prosite"
+ },
+ "tpcds.item.i_item_desc": {
+  "kind": "prose",
+  "db": "tpc_ds_10gb"
+ },
+ "tpcds.customer.c_last_name": {
+  "kind": "name",
+  "db": "tpc_ds_10gb"
+ },
+ "tpcds.item.i_product_name": {
+  "kind": "vocab",
+  "db": "tpc_ds_10gb"
+ },
+ "tpcds.customer.c_email_address": {
+  "kind": "email",
+  "db": "tpc_ds_10gb"
+ },
+ "tpch.lineitem.l_comment": {
+  "kind": "prose",
+  "db": "tpch_10gb"
+ },
+ "tpch.orders.o_comment": {
+  "kind": "prose",
+  "db": "tpch_10gb"
+ },
+ "tpch.part.p_name": {
+  "kind": "vocab",
+  "db": "tpch_10gb"
+ },
+ "tpch.customer.c_phone": {
+  "kind": "phone",
+  "db": "tpch_10gb"
+ },
+ "us_acc.us_accidents.description": {
+  "kind": "prose",
+  "db": "us_acc"
+ },
+ "webpages.pages.content": {
+  "kind": "prose",
+  "db": "webpages"
+ }
+}

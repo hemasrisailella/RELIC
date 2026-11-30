@@ -1,0 +1,100 @@
+{
+ "bird": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 716,
+  "rewrite plan shape changed": 6,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 0.9864850948815943,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 0.9163744522239577,
+  "complete rewrites: estimate closer after / farther / same": [
+   453,
+   166,
+   53
+  ]
+ },
+ "dblp": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 893,
+  "rewrite plan shape changed": 60,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 1.0148338208022043,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 0.9815629885054014,
+  "complete rewrites: estimate closer after / farther / same": [
+   484,
+   164,
+   24
+  ]
+ },
+ "enron": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 936,
+  "rewrite plan shape changed": 39,
+  "deployed rewrite changed": 7,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 1.0291604848105842,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 1.030959798272642,
+  "complete rewrites: estimate closer after / farther / same": [
+   176,
+   485,
+   11
+  ]
+ },
+ "imdb": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 935,
+  "rewrite plan shape changed": 31,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 2.1119839455041443,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 2.110719642542925,
+  "complete rewrites: estimate closer after / farther / same": [
+   353,
+   302,
+   17
+  ]
+ },
+ "prosite": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 962,
+  "rewrite plan shape changed": 8,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 1.0685420598238722,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 0.9244529691203466,
+  "complete rewrites: estimate closer after / farther / same": [
+   467,
+   185,
+   20
+  ]
+ },
+ "tpcds": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 880,
+  "deployed rewrite changed": 17,
+  "rewrite plan shape changed": 37,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 1.0958455566895908,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 0.6742668333836782,
+  "complete rewrites: estimate closer after / farther / same": [
+   500,
+   118,
+   54
+  ]
+ },
+ "us_acc": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 927,
+  "rewrite plan shape changed": 49,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 2.809270088427866,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 2.8074626396226647,
+  "complete rewrites: estimate closer after / farther / same": [
+   525,
+   135,
+   12
+  ]
+ },
+ "webpages": {
+  "queries": 1000,
+  "rewrite: only the estimate moved": 964,
+  "rewrite plan shape changed": 3,
+  "complete rewrites: median |log10(LIKE estimate / actual)| before": 1.0730544904655335,
+  "complete rewrites: median |log10(LIKE estimate / actual)| after": 0.6462448806850531,
+  "complete rewrites: estimate closer after / farther / same": [
+   414,
+   241,
+   17
+  ]
+ }
+}

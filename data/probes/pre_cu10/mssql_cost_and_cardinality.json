@@ -1,0 +1,59 @@
+{
+ "rows": 15000000,
+ "cases": {
+  "REGEXP_LIKE 'quickly'": {
+   "est_rows": 1350000.0,
+   "sel_pct": 9.0,
+   "subtree_cost": 287.446,
+   "scan_cpu": 2.06251
+  },
+  "REGEXP_LIKE '^quickly'": {
+   "est_rows": 1350000.0,
+   "sel_pct": 9.0,
+   "subtree_cost": 287.446,
+   "scan_cpu": 2.06251
+  },
+  "REGEXP_LIKE 'zzzzzzzznotfound'": {
+   "est_rows": 1350000.0,
+   "sel_pct": 9.0,
+   "subtree_cost": 287.446,
+   "scan_cpu": 2.06251
+  },
+  "LIKE '%quickly%'": {
+   "est_rows": 1800000.0,
+   "sel_pct": 12.0,
+   "subtree_cost": 288.413,
+   "scan_cpu": 2.06251
+  },
+  "LIKE '%zzzzzzzznotfound%'": {
+   "est_rows": 1250.0,
+   "sel_pct": 0.008333333333333333,
+   "subtree_cost": 166.867,
+   "scan_cpu": 2.06252
+  },
+  "LIKE 2-arm OR": {
+   "est_rows": 4800000.0,
+   "sel_pct": 32.0,
+   "subtree_cost": 296.36,
+   "scan_cpu": 2.06251
+  },
+  "LIKE 4-arm OR": {
+   "est_rows": 4675000.0,
+   "sel_pct": 31.166666666666668,
+   "subtree_cost": 298.716,
+   "scan_cpu": 2.06251
+  },
+  "LIKE AND REGEXP_LIKE": {
+   "est_rows": 162000.0,
+   "sel_pct": 1.08,
+   "subtree_cost": 286.393,
+   "scan_cpu": 2.06251
+  },
+  "CASE(LIKE then REGEXP)": {
+   "est_rows": 162000.0,
+   "sel_pct": 1.08,
+   "subtree_cost": 284.331,
+   "scan_cpu": 2.06251
+  }
+ }
+}

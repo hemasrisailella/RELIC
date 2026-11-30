@@ -1,0 +1,333 @@
+{
+ "seed_sets": [
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   6,
+   7,
+   8
+  ]
+ ],
+ "groups": {
+  "regex": [
+   "lib_length",
+   "lib_alternation_count",
+   "lib_charclass_count",
+   "lib_max_literal_run",
+   "lib_has_backref",
+   "lib_has_lookahead",
+   "lib_has_neg_class",
+   "lib_has_bounded_repeat",
+   "lib_anchored_start",
+   "lib_anchored_end",
+   "lib_complexity_ord"
+  ],
+  "outcome": [
+   "like_terms",
+   "is_partial"
+  ],
+  "plan": [
+   "pd_o_n_ops",
+   "pd_o_parallel",
+   "pd_o_seek",
+   "pd_o_lookup",
+   "pd_o_filter_op",
+   "pd_o_batch",
+   "pd_o_log_cost",
+   "pd_o_avail_dop",
+   "pd_o_log_desired_mem",
+   "pd_o_rows_read_frac",
+   "pd_o_site_in_scan",
+   "pd_o_site_seek",
+   "pd_o_site_filter",
+   "pd_o_site_above_exchange",
+   "pd_o_est_sel",
+   "pd_o_n_like_terms",
+   "pd_o_has_regex",
+   "pd_o_n_warnings",
+   "pd_r_n_ops",
+   "pd_r_parallel",
+   "pd_r_seek",
+   "pd_r_lookup",
+   "pd_r_filter_op",
+   "pd_r_batch",
+   "pd_r_log_cost",
+   "pd_r_avail_dop",
+   "pd_r_log_desired_mem",
+   "pd_r_rows_read_frac",
+   "pd_r_site_in_scan",
+   "pd_r_site_seek",
+   "pd_r_site_filter",
+   "pd_r_site_above_exchange",
+   "pd_r_est_sel",
+   "pd_r_n_like_terms",
+   "pd_r_has_regex",
+   "pd_r_n_warnings",
+   "pd_log_cost_ratio",
+   "pd_log_sel_ratio",
+   "pd_delta_parallel",
+   "pd_delta_seek",
+   "pd_delta_site_above_exchange",
+   "pd_delta_rows_read_frac"
+  ],
+  "sequencing": [
+   "mech_case",
+   "mech_offset0",
+   "mech_plain"
+  ],
+  "table": [
+   "col_reltuples",
+   "col_avg_len",
+   "col_max_len",
+   "col_null_frac"
+  ],
+  "sample": [
+   "col_alphabet",
+   "col_char_entropy",
+   "col_n_distinct",
+   "min_trigram_freq",
+   "mean_trigram_freq",
+   "n_pattern_trigrams"
+  ]
+ },
+ "slower_share": 0.0769,
+ "engine_distinct": {
+  "prosite.protein_seq.sequence": 85265,
+  "bird.bird_text.content": 79123,
+  "webpages.pages.content": 50600,
+  "dsb.item.i_item_desc": 75063,
+  "tpcds.item.i_item_desc": 75212,
+  "tpcds.customer.c_last_name": 5001,
+  "tpcds.item.i_product_name": 101752,
+  "tpcds.customer.c_email_address": 482455,
+  "enron.emails.subject": 159289,
+  "dblp.dblp_large.title": 1588802,
+  "us_acc.us_accidents.description": 3761573,
+  "imdb.title_basics.primarytitle": 5661379,
+  "imdb.name_basics.primaryname": 11834044,
+  "tpch.lineitem.l_comment": 33614598,
+  "tpch.orders.o_comment": 14024013,
+  "tpch.customer.c_phone": 1499963,
+  "tpch.part.p_name": 1999828
+ },
+ "results": {
+  "all": {
+   "n_features": 68,
+   "pr_auc": 0.6422110199899995,
+   "roc_auc": 0.9436407457823958,
+   "pr_auc_sets": [
+    0.6416105037228704,
+    0.6364111758629916,
+    0.6486113803841366
+   ],
+   "roc_auc_sets": [
+    0.9427720581367781,
+    0.9434109834293588,
+    0.9447391957810505
+   ]
+  },
+  "without regex": {
+   "n_features": 57,
+   "pr_auc": 0.5181991726825408,
+   "roc_auc": 0.9239002011512348,
+   "pr_auc_sets": [
+    0.515846850217748,
+    0.5228971361338637,
+    0.5158535316960106
+   ],
+   "roc_auc_sets": [
+    0.923150620844362,
+    0.9253543531372703,
+    0.923195629472072
+   ]
+  },
+  "without outcome": {
+   "n_features": 66,
+   "pr_auc": 0.6390548186841364,
+   "roc_auc": 0.9430637572451096,
+   "pr_auc_sets": [
+    0.6319748611935228,
+    0.6410154906740659,
+    0.6441741041848204
+   ],
+   "roc_auc_sets": [
+    0.9418009564932095,
+    0.9432060145613829,
+    0.9441843006807362
+   ]
+  },
+  "without plan": {
+   "n_features": 26,
+   "pr_auc": 0.4693636844867332,
+   "roc_auc": 0.8661404202505109,
+   "pr_auc_sets": [
+    0.4757319663177251,
+    0.46353366793644946,
+    0.46882541920602494
+   ],
+   "roc_auc_sets": [
+    0.8686286906546452,
+    0.8638946846008088,
+    0.8658978854960788
+   ]
+  },
+  "without sequencing": {
+   "n_features": 65,
+   "pr_auc": 0.6417649192506739,
+   "roc_auc": 0.9439620749836694,
+   "pr_auc_sets": [
+    0.6406861869256514,
+    0.6441578786298678,
+    0.6404506921965025
+   ],
+   "roc_auc_sets": [
+    0.9428133336545217,
+    0.9453029658220399,
+    0.9437699254744467
+   ]
+  },
+  "without table": {
+   "n_features": 64,
+   "pr_auc": 0.6333580725351887,
+   "roc_auc": 0.942642761051332,
+   "pr_auc_sets": [
+    0.6324257620107225,
+    0.6333380218281291,
+    0.6343104337667144
+   ],
+   "roc_auc_sets": [
+    0.942131653687418,
+    0.9427092291916803,
+    0.9430874002748977
+   ]
+  },
+  "without sample": {
+   "n_features": 62,
+   "pr_auc": 0.6540087107235202,
+   "roc_auc": 0.9483672621376201,
+   "pr_auc_sets": [
+    0.6537208444919256,
+    0.6538316012631107,
+    0.6544736864155242
+   ],
+   "roc_auc_sets": [
+    0.9487410896652162,
+    0.9475843890638755,
+    0.9487763076837685
+   ]
+  },
+  "only regex": {
+   "n_features": 11,
+   "pr_auc": 0.27128433475482816,
+   "roc_auc": 0.746200527547135,
+   "pr_auc_sets": [
+    0.27068997831242964,
+    0.2719074048952706,
+    0.2712556210567842
+   ],
+   "roc_auc_sets": [
+    0.7461618346840853,
+    0.7465657853568832,
+    0.7458739626004365
+   ]
+  },
+  "only outcome": {
+   "n_features": 2,
+   "pr_auc": 0.20873928337215633,
+   "roc_auc": 0.615502398887073,
+   "pr_auc_sets": [
+    0.20944485560616063,
+    0.20881599838704612,
+    0.20795699612326227
+   ],
+   "roc_auc_sets": [
+    0.6154723461779082,
+    0.616459014185677,
+    0.614575836297634
+   ]
+  },
+  "only plan": {
+   "n_features": 42,
+   "pr_auc": 0.46729837378553835,
+   "roc_auc": 0.918655557307065,
+   "pr_auc_sets": [
+    0.4697915972637465,
+    0.470033783063848,
+    0.4620697410290206
+   ],
+   "roc_auc_sets": [
+    0.9182150268523304,
+    0.9198475933203534,
+    0.9179040517485112
+   ]
+  },
+  "only sequencing": {
+   "n_features": 3,
+   "pr_auc": 0.14981811413513377,
+   "roc_auc": 0.535747603636885,
+   "pr_auc_sets": [
+    0.14966058655200265,
+    0.1498996375451485,
+    0.14989411830825017
+   ],
+   "roc_auc_sets": [
+    0.5341850036323864,
+    0.5365932117410112,
+    0.5364645955372572
+   ]
+  },
+  "only table": {
+   "n_features": 4,
+   "pr_auc": 0.18721986420348538,
+   "roc_auc": 0.7297410109177266,
+   "pr_auc_sets": [
+    0.1902510484048303,
+    0.18384476723323145,
+    0.18756377697239446
+   ],
+   "roc_auc_sets": [
+    0.7337488214290092,
+    0.7268260859581674,
+    0.7286481253660033
+   ]
+  },
+  "only sample": {
+   "n_features": 6,
+   "pr_auc": 0.23348291665159845,
+   "roc_auc": 0.7714826273975429,
+   "pr_auc_sets": [
+    0.23540375522601167,
+    0.23610859636612802,
+    0.2289363983626556
+   ],
+   "roc_auc_sets": [
+    0.7732798498416387,
+    0.7755577512816189,
+    0.7656102810693712
+   ]
+  },
+  "all, engine distinct count": {
+   "n_features": 68,
+   "pr_auc": 0.6400485085140177,
+   "roc_auc": 0.9436506068275904,
+   "pr_auc_sets": [
+    0.6406466329768943,
+    0.6329715111778401,
+    0.6465273813873188
+   ],
+   "roc_auc_sets": [
+    0.942930116604042,
+    0.9431938291269637,
+    0.9448278747517658
+   ]
+  }
+ }
+}

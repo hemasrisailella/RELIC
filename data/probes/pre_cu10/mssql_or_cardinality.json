@@ -1,0 +1,78 @@
+{
+ "arm": {
+  "quickly": 0.12,
+  "slyly": 0.21666666666666667,
+  "furiously": 0.2075,
+  "carefully": 0.20083333333333334,
+  "blithely": 0.15833333333333333,
+  "ironic": 0.1775
+ },
+ "absent": 8.333333333333333e-05,
+ "ors": [
+  {
+   "arms": [
+    "quickly"
+   ],
+   "estimate": 0.12,
+   "sum": 0.12,
+   "independence": 0.12
+  },
+  {
+   "arms": [
+    "quickly",
+    "slyly"
+   ],
+   "estimate": 0.32,
+   "sum": 0.33666666666666667,
+   "independence": 0.31066666666666665
+  },
+  {
+   "arms": [
+    "quickly",
+    "slyly",
+    "furiously"
+   ],
+   "estimate": 0.4725,
+   "sum": 0.5441666666666667,
+   "independence": 0.45370333333333335
+  },
+  {
+   "arms": [
+    "quickly",
+    "slyly",
+    "furiously",
+    "carefully"
+   ],
+   "estimate": 0.5991666666666666,
+   "sum": 0.745,
+   "independence": 0.5634179138888888
+  },
+  {
+   "arms": [
+    "quickly",
+    "slyly",
+    "furiously",
+    "carefully",
+    "blithely"
+   ],
+   "estimate": 0.6908333333333333,
+   "sum": 0.9033333333333333,
+   "independence": 0.6325434108564815
+  },
+  {
+   "arms": [
+    "quickly",
+    "slyly",
+    "furiously",
+    "carefully",
+    "blithely",
+    "ironic"
+   ],
+   "estimate": 0.7358333333333333,
+   "sum": 1.0808333333333333,
+   "independence": 0.697766955429456
+  }
+ ],
+ "probe04_prefilter": 0.1975,
+ "probe04_residual": 0.09
+}

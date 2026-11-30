@@ -1,0 +1,82 @@
+{
+ "columns": {
+  "bird_text.content": true,
+  "dblp_large.title": false,
+  "item.i_item_desc": false,
+  "emails.subject": true,
+  "title_basics.primarytitle": true,
+  "name_basics.primaryname": false,
+  "protein_seq.sequence": false,
+  "customer.c_last_name": false,
+  "item.i_product_name": false,
+  "customer.c_email_address": false,
+  "lineitem.l_comment": false,
+  "orders.o_comment": false,
+  "part.p_name": false,
+  "customer.c_phone": false,
+  "us_accidents.description": false,
+  "pages.content": true
+ },
+ "per_dataset": [
+  {
+   "ds": "bird",
+   "complete": 671,
+   "partial": 324,
+   "impossible": 5
+  },
+  {
+   "ds": "dblp",
+   "complete": 931,
+   "impossible": 5,
+   "partial": 64
+  },
+  {
+   "ds": "dsb",
+   "complete": 931,
+   "impossible": 5,
+   "partial": 64
+  },
+  {
+   "ds": "enron",
+   "complete": 671,
+   "partial": 324,
+   "impossible": 5
+  },
+  {
+   "ds": "imdb",
+   "complete": 808,
+   "partial": 187,
+   "impossible": 5
+  },
+  {
+   "ds": "prosite",
+   "complete": 931,
+   "impossible": 5,
+   "partial": 64
+  },
+  {
+   "ds": "tpcds",
+   "complete": 931,
+   "impossible": 5,
+   "partial": 64
+  },
+  {
+   "ds": "tpch",
+   "complete": 931,
+   "impossible": 5,
+   "partial": 64
+  },
+  {
+   "ds": "us_acc",
+   "complete": 931,
+   "impossible": 5,
+   "partial": 64
+  },
+  {
+   "ds": "webpages",
+   "complete": 671,
+   "partial": 324,
+   "impossible": 5
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "no predicate": {
+  "est_rows": 15000000.0,
+  "cost": 297.304,
+  "ops": [
+   "Table Scan"
+  ],
+  "scan_cpu": [
+   16.5002
+  ]
+ },
+ "regexp quickly": {
+  "est_rows": 1350000.0,
+  "cost": 287.446,
+  "ops": [
+   "Parallelism",
+   "Table Scan"
+  ],
+  "scan_cpu": [
+   2.06251
+  ]
+ },
+ "like %quickly%": {
+  "est_rows": 1800000.0,
+  "cost": 288.413,
+  "ops": [
+   "Parallelism",
+   "Table Scan"
+  ],
+  "scan_cpu": [
+   2.06251
+  ]
+ },
+ "like %quick[a-z]y%": {
+  "est_rows": 1800000.0,
+  "cost": 288.413,
+  "ops": [
+   "Parallelism",
+   "Table Scan"
+  ],
+  "scan_cpu": [
+   2.06251
+  ]
+ },
+ "like quickly%": {
+  "est_rows": 37500.0,
+  "cost": 118.042,
+  "ops": [
+   "Parallelism",
+   "Nested Loops",
+   "Compute Scalar",
+   "Index Seek",
+   "RID Lookup"
+  ],
+  "scan_cpu": []
+ },
+ "like quickl[xyz]%": {
+  "est_rows": 37500.0,
+  "cost": 118.042,
+  "ops": [
+   "Parallelism",
+   "Nested Loops",
+   "Compute Scalar",
+   "Index Seek",
+   "RID Lookup"
+  ],
+  "scan_cpu": []
+ },
+ "like quickl[^NCHAR10]%": {
+  "est_rows": 37500.0,
+  "cost": 118.042,
+  "ops": [
+   "Parallelism",
+   "Nested Loops",
+   "Compute Scalar",
+   "Index Seek",
+   "RID Lookup"
+  ],
+  "scan_cpu": []
+ },
+ "rows": 15000000,
+ "quickly_matches": 1932422,
+ "regexp_anchor_seek": {
+  "covering ^quickly": {
+   "index_seek": true,
+   "table_scan": false
+  },
+  "select * ^quickly": {
+   "index_seek": false,
+   "table_scan": true
+  }
+ }
+}

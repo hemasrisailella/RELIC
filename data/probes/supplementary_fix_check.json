@@ -1,0 +1,22 @@
+{
+ "webpages": {
+  "rows": 65,
+  "queries": 1000,
+  "statuses": {
+   "complete": 398,
+   "partial": 602
+  },
+  "checked": 1000,
+  "differing": []
+ },
+ "imdb": {
+  "rows": 1,
+  "queries": 495,
+  "statuses": {
+   "complete": 191,
+   "partial": 304
+  },
+  "checked": 495,
+  "differing": []
+ }
+}

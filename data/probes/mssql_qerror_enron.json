@@ -1,0 +1,1632 @@
+[
+ {
+  "qid": "enron_0005",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0006",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0029",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0040",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0240",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0241",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0338",
+  "actual": 2105,
+  "plain_est": 834.173,
+  "plain_q": 2.5234573643596714,
+  "case_est": 250.252,
+  "case_q": 8.411521186643864,
+  "guard_est": 18.3456,
+  "guard_q": 114.74140938426652
+ },
+ {
+  "qid": "enron_0339",
+  "actual": 4780,
+  "plain_est": 1475.84,
+  "plain_q": 3.2388334778837815,
+  "case_est": 442.753,
+  "case_q": 10.796087208895253,
+  "guard_est": 43.1726,
+  "guard_q": 110.71837230095014
+ },
+ {
+  "qid": "enron_0341",
+  "actual": 22295,
+  "plain_est": 8213.39,
+  "plain_q": 2.7144699082839123,
+  "case_est": 2464.02,
+  "case_q": 9.048222011184974,
+  "guard_est": 566.801,
+  "guard_q": 39.33479298730948
+ },
+ {
+  "qid": "enron_0347",
+  "actual": 156510,
+  "plain_est": 26846.0,
+  "plain_q": 5.829918796096253,
+  "case_est": 15477.1,
+  "case_q": 10.112359550561797,
+  "guard_est": 8922.78,
+  "guard_q": 17.540497468277824
+ },
+ {
+  "qid": "enron_0354",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0355",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0361",
+  "actual": 0,
+  "plain_est": 18747.1,
+  "plain_q": 18747.1,
+  "case_est": 7547.43,
+  "case_q": 7547.43,
+  "guard_est": 3038.53,
+  "guard_q": 3038.53
+ },
+ {
+  "qid": "enron_0364",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0367",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0373",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0378",
+  "actual": 0,
+  "plain_est": 13969.8,
+  "plain_q": 13969.8,
+  "case_est": 23283.0,
+  "case_q": 23283.0,
+  "guard_est": 6984.91,
+  "guard_q": 6984.91
+ },
+ {
+  "qid": "enron_0382",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0386",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0389",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0391",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0392",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0394",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0397",
+  "actual": 2615,
+  "plain_est": 13969.8,
+  "plain_q": 5.342179732313575,
+  "case_est": 4190.95,
+  "case_q": 1.6026577437858507,
+  "guard_est": 1257.28,
+  "guard_q": 2.0798867396284044
+ },
+ {
+  "qid": "enron_0403",
+  "actual": 0,
+  "plain_est": 13969.8,
+  "plain_q": 13969.8,
+  "case_est": 4190.95,
+  "case_q": 4190.95,
+  "guard_est": 1257.28,
+  "guard_q": 1257.28
+ },
+ {
+  "qid": "enron_0404",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0413",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0414",
+  "actual": 2,
+  "plain_est": 13971.3,
+  "plain_q": 6985.65,
+  "case_est": 4191.82,
+  "case_q": 2095.91,
+  "guard_est": 1257.68,
+  "guard_q": 628.84
+ },
+ {
+  "qid": "enron_0421",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0423",
+  "actual": 0,
+  "plain_est": 8004.71,
+  "plain_q": 8004.71,
+  "case_est": 6142.78,
+  "case_q": 6142.78,
+  "guard_est": 2231.07,
+  "guard_q": 2231.07
+ },
+ {
+  "qid": "enron_0424",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0435",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0440",
+  "actual": 96,
+  "plain_est": 16913.4,
+  "plain_q": 176.18125,
+  "case_est": 6143.2,
+  "case_q": 63.99166666666667,
+  "guard_est": 2231.3,
+  "guard_q": 23.242708333333336
+ },
+ {
+  "qid": "enron_0441",
+  "actual": 2438,
+  "plain_est": 770.006,
+  "plain_q": 3.1662090944745884,
+  "case_est": 231.002,
+  "case_q": 10.554021177305824,
+  "guard_est": 16.27,
+  "guard_q": 149.8463429625077
+ },
+ {
+  "qid": "enron_0442",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0444",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0446",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0448",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0451",
+  "actual": 18959,
+  "plain_est": 1655.51,
+  "plain_q": 11.452060090244094,
+  "case_est": 1655.51,
+  "case_q": 11.452060090244094,
+  "guard_est": 312.15,
+  "guard_q": 60.73682524427359
+ },
+ {
+  "qid": "enron_0454",
+  "actual": 7033,
+  "plain_est": 2310.02,
+  "plain_q": 3.0445623847412575,
+  "case_est": 693.005,
+  "case_q": 10.148555926724915,
+  "guard_est": 84.5415,
+  "guard_q": 83.18991264645175
+ },
+ {
+  "qid": "enron_0456",
+  "actual": 0,
+  "plain_est": 13969.8,
+  "plain_q": 13969.8,
+  "case_est": 4190.95,
+  "case_q": 4190.95,
+  "guard_est": 1257.28,
+  "guard_q": 1257.28
+ },
+ {
+  "qid": "enron_0458",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0459",
+  "actual": 13340,
+  "plain_est": 3721.69,
+  "plain_q": 3.584393111731498,
+  "case_est": 1116.51,
+  "case_q": 11.947944935558123,
+  "guard_est": 172.885,
+  "guard_q": 77.16111866269486
+ },
+ {
+  "qid": "enron_0461",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0467",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0469",
+  "actual": 0,
+  "plain_est": 13969.8,
+  "plain_q": 13969.8,
+  "case_est": 4190.95,
+  "case_q": 4190.95,
+  "guard_est": 1257.28,
+  "guard_q": 1257.28
+ },
+ {
+  "qid": "enron_0475",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0481",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0486",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0490",
+  "actual": 17,
+  "plain_est": 6.41671,
+  "plain_q": 2.6493327577528047,
+  "case_est": 1.92493,
+  "case_q": 8.831489976258878,
+  "guard_est": 1.0,
+  "guard_q": 17.0
+ },
+ {
+  "qid": "enron_0493",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0497",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0499",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0503",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0504",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0520",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0524",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0527",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0530",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0531",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0555",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0559",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0560",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0567",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0568",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0572",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0578",
+  "actual": 10,
+  "plain_est": 6.41671,
+  "plain_q": 1.558431033972238,
+  "case_est": 1.92493,
+  "case_q": 5.194994103681692,
+  "guard_est": 1.0,
+  "guard_q": 10.0
+ },
+ {
+  "qid": "enron_0589",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0599",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0601",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0610",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0616",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0623",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0629",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0634",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0638",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0641",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0652",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0656",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0661",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0663",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0664",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0674",
+  "actual": 86,
+  "plain_est": 6.41671,
+  "plain_q": 13.402506892161247,
+  "case_est": 1.92493,
+  "case_q": 44.67694929166255,
+  "guard_est": 1.0,
+  "guard_q": 86.0
+ },
+ {
+  "qid": "enron_0682",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0683",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0687",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0688",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0694",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0710",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0712",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0714",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0716",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0719",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0724",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0726",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0731",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0747",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0755",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0762",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0763",
+  "actual": 10,
+  "plain_est": 6.41671,
+  "plain_q": 1.558431033972238,
+  "case_est": 1.92493,
+  "case_q": 5.194994103681692,
+  "guard_est": 1.0,
+  "guard_q": 10.0
+ },
+ {
+  "qid": "enron_0764",
+  "actual": 33,
+  "plain_est": 6.41671,
+  "plain_q": 5.142822412108385,
+  "case_est": 1.92493,
+  "case_q": 17.143480542149586,
+  "guard_est": 1.0,
+  "guard_q": 33.0
+ },
+ {
+  "qid": "enron_0768",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0781",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0783",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0785",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0786",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0792",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0809",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0811",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0823",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0826",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0828",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0829",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0841",
+  "actual": 10,
+  "plain_est": 6.41671,
+  "plain_q": 1.558431033972238,
+  "case_est": 1.92493,
+  "case_q": 5.194994103681692,
+  "guard_est": 1.0,
+  "guard_q": 10.0
+ },
+ {
+  "qid": "enron_0849",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0873",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0881",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0893",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0905",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0908",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0917",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0920",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0921",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0934",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0948",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0950",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0954",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0968",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0971",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0972",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0978",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0982",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0985",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0988",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0999",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_0247",
+  "actual": 4500,
+  "plain_est": 18152.9,
+  "plain_q": 4.033977777777778,
+  "case_est": 18152.9,
+  "case_q": 4.033977777777778,
+  "guard_est": 11334.0,
+  "guard_q": 2.518666666666667
+ },
+ {
+  "qid": "enron_0261",
+  "actual": 19318,
+  "plain_est": 1713.26,
+  "plain_q": 11.275579888633366,
+  "case_est": 1713.26,
+  "case_q": 11.275579888633366,
+  "guard_est": 328.626,
+  "guard_q": 58.78414976295242
+ },
+ {
+  "qid": "enron_0263",
+  "actual": 6551,
+  "plain_est": 577.506,
+  "plain_q": 11.343605088085665,
+  "case_est": 577.505,
+  "case_q": 11.343624730521814,
+  "guard_est": 64.313,
+  "guard_q": 101.86121001974718
+ },
+ {
+  "qid": "enron_0267",
+  "actual": 97,
+  "plain_est": 2002.01,
+  "plain_q": 20.639278350515465,
+  "case_est": 2002.01,
+  "case_q": 20.639278350515465,
+  "guard_est": 415.113,
+  "guard_q": 4.279515463917526
+ },
+ {
+  "qid": "enron_0273",
+  "actual": 115,
+  "plain_est": 3445.78,
+  "plain_q": 29.96330434782609,
+  "case_est": 3445.78,
+  "case_q": 29.96330434782609,
+  "guard_est": 937.337,
+  "guard_q": 8.15075652173913
+ },
+ {
+  "qid": "enron_0596",
+  "actual": 3862,
+  "plain_est": 442.753,
+  "plain_q": 8.72269640183127,
+  "case_est": 442.753,
+  "case_q": 8.72269640183127,
+  "guard_est": 43.1726,
+  "guard_q": 89.45488573771327
+ },
+ {
+  "qid": "enron_0806",
+  "actual": 7321,
+  "plain_est": 616.005,
+  "plain_q": 11.884643793475702,
+  "case_est": 616.005,
+  "case_q": 11.884643793475702,
+  "guard_est": 70.8502,
+  "guard_q": 103.3306892570522
+ },
+ {
+  "qid": "enron_1001",
+  "actual": 2177,
+  "plain_est": 770.006,
+  "plain_q": 2.8272506967478175,
+  "case_est": 231.002,
+  "case_q": 9.424160829776365,
+  "guard_est": 16.27,
+  "guard_q": 133.80454824830977
+ },
+ {
+  "qid": "enron_1002",
+  "actual": 71634,
+  "plain_est": 13969.8,
+  "plain_q": 5.127775630288193,
+  "case_est": 23283.0,
+  "case_q": 3.076665378172916,
+  "guard_est": 6984.91,
+  "guard_q": 10.255536578137729
+ },
+ {
+  "qid": "enron_1004",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_1005",
+  "actual": 0,
+  "plain_est": 8534.23,
+  "plain_q": 8534.23,
+  "case_est": 2560.27,
+  "case_q": 2560.27,
+  "guard_est": 600.335,
+  "guard_q": 600.335
+ },
+ {
+  "qid": "enron_1006",
+  "actual": 3,
+  "plain_est": 13969.8,
+  "plain_q": 4656.599999999999,
+  "case_est": 23283.0,
+  "case_q": 7761.0,
+  "guard_est": 6984.91,
+  "guard_q": 2328.3033333333333
+ },
+ {
+  "qid": "enron_1007",
+  "actual": 127,
+  "plain_est": 13969.8,
+  "plain_q": 109.99842519685039,
+  "case_est": 23283.0,
+  "case_q": 183.33070866141733,
+  "guard_est": 6984.91,
+  "guard_q": 54.99929133858267
+ },
+ {
+  "qid": "enron_1008",
+  "actual": 5,
+  "plain_est": 770.006,
+  "plain_q": 154.00119999999998,
+  "case_est": 231.002,
+  "case_q": 46.2004,
+  "guard_est": 16.27,
+  "guard_q": 3.254
+ },
+ {
+  "qid": "enron_1010",
+  "actual": 332,
+  "plain_est": 11614.3,
+  "plain_q": 34.982831325301206,
+  "case_est": 3484.28,
+  "case_q": 10.494819277108434,
+  "guard_est": 953.09,
+  "guard_q": 2.8707530120481928
+ },
+ {
+  "qid": "enron_1012",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_1020",
+  "actual": 178,
+  "plain_est": 1860.85,
+  "plain_q": 10.454213483146066,
+  "case_est": 558.254,
+  "case_q": 3.1362584269662923,
+  "guard_est": 61.1242,
+  "guard_q": 2.9121035530935373
+ },
+ {
+  "qid": "enron_1021",
+  "actual": 1827,
+  "plain_est": 2117.52,
+  "plain_q": 1.1590147783251232,
+  "case_est": 635.255,
+  "case_q": 2.8760104210120345,
+  "guard_est": 74.1971,
+  "guard_q": 24.623603887483473
+ },
+ {
+  "qid": "enron_1030",
+  "actual": 0,
+  "plain_est": 4192.7,
+  "plain_q": 4192.7,
+  "case_est": 4191.82,
+  "case_q": 4191.82,
+  "guard_est": 1257.68,
+  "guard_q": 1257.68
+ },
+ {
+  "qid": "enron_1031",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_1041",
+  "actual": 0,
+  "plain_est": 6.41671,
+  "plain_q": 6.41671,
+  "case_est": 1.92493,
+  "case_q": 1.92493,
+  "guard_est": 1.0,
+  "guard_q": 1.0
+ },
+ {
+  "qid": "enron_1047",
+  "actual": 40659,
+  "plain_est": 39569.7,
+  "plain_q": 1.027528639337675,
+  "case_est": 3561.28,
+  "case_q": 11.416962440470842,
+  "guard_est": 984.858,
+  "guard_q": 41.284124208769185
+ },
+ {
+  "qid": "enron_1049",
+  "actual": 2093,
+  "plain_est": 12063.4,
+  "plain_q": 5.763688485427616,
+  "case_est": 3619.03,
+  "case_q": 1.7291113234591498,
+  "guard_est": 1008.91,
+  "guard_q": 2.074516061888573
+ },
+ {
+  "qid": "enron_1051",
+  "actual": 34706,
+  "plain_est": 10266.7,
+  "plain_q": 3.380443569988409,
+  "case_est": 3080.02,
+  "case_q": 11.26810864864514,
+  "guard_est": 792.129,
+  "guard_q": 43.813570769407505
+ },
+ {
+  "qid": "enron_1056",
+  "actual": 62,
+  "plain_est": 904.757,
+  "plain_q": 14.592854838709677,
+  "case_est": 904.757,
+  "case_q": 14.592854838709677,
+  "guard_est": 126.114,
+  "guard_q": 2.0340967741935483
+ },
+ {
+  "qid": "enron_1062",
+  "actual": 834,
+  "plain_est": 13969.8,
+  "plain_q": 16.750359712230214,
+  "case_est": 4190.95,
+  "case_q": 5.025119904076738,
+  "guard_est": 1257.28,
+  "guard_q": 1.5075299760191847
+ },
+ {
+  "qid": "enron_1067",
+  "actual": 40074,
+  "plain_est": 37634.0,
+  "plain_q": 1.0648349896370304,
+  "case_est": 30415.2,
+  "case_q": 1.3175649017596465,
+  "guard_est": 24581.1,
+  "guard_q": 1.630276920072739
+ },
+ {
+  "qid": "enron_1071",
+  "actual": 340,
+  "plain_est": 7700.06,
+  "plain_q": 22.64723529411765,
+  "case_est": 2310.02,
+  "case_q": 6.794176470588235,
+  "guard_est": 514.503,
+  "guard_q": 1.513244117647059
+ }
+]

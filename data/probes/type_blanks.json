@@ -1,0 +1,177 @@
+{
+ "VARCHAR(10)": [
+  {
+   "regex": "REGEXP_LIKE(c,'^...$')",
+   "like": "c LIKE '___'",
+   "regex_rows": [
+    1,
+    3
+   ],
+   "like_rows": [
+    1,
+    3
+   ],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab$')",
+   "like": "c LIKE 'ab'",
+   "regex_rows": [
+    2
+   ],
+   "like_rows": [
+    1,
+    2
+   ],
+   "agree": false
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'b $')",
+   "like": "c LIKE '%b '",
+   "regex_rows": [
+    1
+   ],
+   "like_rows": [
+    1
+   ],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab.$')",
+   "like": "c LIKE 'ab_'",
+   "regex_rows": [
+    1,
+    3
+   ],
+   "like_rows": [
+    1,
+    3
+   ],
+   "agree": true
+  }
+ ],
+ "CHAR(10)": [
+  {
+   "regex": "REGEXP_LIKE(c,'^...$')",
+   "like": "c LIKE '___'",
+   "regex_rows": [],
+   "like_rows": [
+    1,
+    2,
+    3
+   ],
+   "agree": false
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab$')",
+   "like": "c LIKE 'ab'",
+   "regex_rows": [],
+   "like_rows": [
+    1,
+    2
+   ],
+   "agree": false
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'b $')",
+   "like": "c LIKE '%b '",
+   "regex_rows": [],
+   "like_rows": [
+    1,
+    2
+   ],
+   "agree": false
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab.$')",
+   "like": "c LIKE 'ab_'",
+   "regex_rows": [],
+   "like_rows": [
+    1,
+    2,
+    3
+   ],
+   "agree": false
+  }
+ ],
+ "NVARCHAR(10)": [
+  {
+   "regex": "REGEXP_LIKE(c,'^...$')",
+   "like": "c LIKE '___'",
+   "regex_rows": [
+    1,
+    3
+   ],
+   "like_rows": [
+    1,
+    3
+   ],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab$')",
+   "like": "c LIKE 'ab'",
+   "regex_rows": [
+    2
+   ],
+   "like_rows": [
+    2
+   ],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'b $')",
+   "like": "c LIKE '%b '",
+   "regex_rows": [
+    1
+   ],
+   "like_rows": [
+    1
+   ],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab.$')",
+   "like": "c LIKE 'ab_'",
+   "regex_rows": [
+    1,
+    3
+   ],
+   "like_rows": [
+    1,
+    3
+   ],
+   "agree": true
+  }
+ ],
+ "NCHAR(10)": [
+  {
+   "regex": "REGEXP_LIKE(c,'^...$')",
+   "like": "c LIKE '___'",
+   "regex_rows": [],
+   "like_rows": [],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab$')",
+   "like": "c LIKE 'ab'",
+   "regex_rows": [],
+   "like_rows": [],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'b $')",
+   "like": "c LIKE '%b '",
+   "regex_rows": [],
+   "like_rows": [],
+   "agree": true
+  },
+  {
+   "regex": "REGEXP_LIKE(c,'^ab.$')",
+   "like": "c LIKE 'ab_'",
+   "regex_rows": [],
+   "like_rows": [],
+   "agree": true
+  }
+ ]
+}
